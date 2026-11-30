@@ -1,7 +1,7 @@
 # Documentation tooling
 
 Runs the Prisma web app locally and captures the figures used in the how-to pages
-under [`workflow/`](../workflow). The app runs in **Research mode**: no Equinor login,
+under [`src/content/docs/workflow/`](../src/content/docs/workflow). The app runs in **Research mode**: no Equinor login,
 SQLite database, everything on your machine. Nothing here is deployed.
 
 See [documentation creation prompts](./documentation-prompts.md) for the
@@ -20,7 +20,7 @@ tools/setup.sh status     # versions, whether figures are stale, which services 
 tools/setup.sh check      # only ask upstream for new commits, change nothing
 tools/setup.sh stop       # stop web and API (SQLite data is kept)
 
-node tools/capture.mjs                                 # all pages, project from workflow/projects/
+node tools/capture.mjs                                 # all pages, project from src/content/docs/workflow/projects/
 node tools/capture.mjs --pages issues,strategies
 node tools/capture.mjs --project other.json --theme dark --viewport 1920x1080
 ```
@@ -45,11 +45,11 @@ call hang otherwise.
 ## Capturing figures
 
 `capture.mjs` imports the project JSON (a Prisma project export, kept in
-`workflow/projects/`; used automatically when there is exactly one) into the local API,
+`src/content/docs/workflow/projects/`; used automatically when there is exactly one) into the local API,
 opens every page listed in [`pages.mjs`](./pages.mjs), saves the screenshots and
 then deletes the imported project again (pass `--keep` to keep it).
 
-Figures go to `workflow/figures/<page>/`, one folder per web app page:
+Figures go to `src/content/docs/workflow/figures/<page>/`, one folder per web app page:
 
 | Folder | Web app page |
 |---|---|
@@ -91,20 +91,20 @@ to the canvas; the full tree is too dense to read at the standard viewport.
 
 Every figure has an editable Markdown sidecar with the same basename, for example
 `issues/button - Create Issue.png` and `issues/button - Create Issue.md`.
-Create the sidecar in `workflow/figures/<page>/` before adding a new `shot()`.
+Create the sidecar in `src/content/docs/workflow/figures/<page>/` before adding a new `shot()`.
 Use a heading, a short description of the action or visible state, and a relative
-image link; see the [figure source layout](../workflow/figures/README.md).
+image link; see the [figure source layout](../src/content/docs/workflow/figures/README.md).
 These fragments are merged into page guides using an explicit editorial order.
 
 Capture reads the sidecar before taking each screenshot and fails if it is missing
 or empty. It never regenerates the source prose, so recapturing preserves edits.
 With `--out`, the matching sidecars are copied alongside the screenshots; edit the
-source files under `workflow/figures/`, not the output copies.
+source files under `src/content/docs/workflow/figures/`, not the output copies.
 
 ## Merging page guides
 
 ```bash
-node tools/merge-guides.mjs          # rebuild the 12 page guides under workflow/
+node tools/merge-guides.mjs          # rebuild the 12 page guides under src/content/docs/workflow/
 node tools/merge-guides.mjs --check  # fail if a guide differs from its sources
 ```
 
@@ -117,7 +117,7 @@ The merger preserves the source fragments, adjusts heading levels, rebases image
 links for the page guides, and adds previous/next navigation. It fails on missing,
 duplicate, or unmerged figure fragments. It needs no running app or API.
 
-[`workflow/workflow.md`](../workflow/workflow.md) is the manually maintained process
+[`src/content/docs/workflow/workflow.md`](../src/content/docs/workflow/workflow.md) is the manually maintained process
 index. The [assessment method](./assessment_method.md) is merged into the
 generated Assessments guide alongside the Prisma workflow and figure descriptions.
 
@@ -127,6 +127,6 @@ Check figure/description pairs, generated guides, and their links:
 node --test tools/figure-descriptions.test.mjs tools/merge-guides.test.mjs
 ```
 
-`workflow/figures/versions.json` records the web/API commits, project file, theme
+`src/content/docs/workflow/figures/versions.json` records the web/API commits, project file, theme
 and viewport the figures were captured from. `setup.sh status` compares the
 checked-out sources against it and warns when the figures are stale.

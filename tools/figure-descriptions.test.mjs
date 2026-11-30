@@ -4,7 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import test from 'node:test';
 
-const root = fileURLToPath(new URL('../workflow/figures/', import.meta.url));
+const root = fileURLToPath(new URL('../src/content/docs/workflow/figures/', import.meta.url));
 
 test('every figure has a reusable Markdown description and a matching image link', async () => {
 	let figures = 0;

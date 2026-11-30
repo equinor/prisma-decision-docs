@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { guides } from './guides.mjs';
 import { pages } from './pages.mjs';
 
-const workflow = fileURLToPath(new URL('../workflow/', import.meta.url));
+const workflow = fileURLToPath(new URL('../src/content/docs/workflow/', import.meta.url));
 const output = path.join(workflow, 'pages');
 const check = process.argv.includes('--check');
 const filename = guide => guide.file ?? `${guide.page}.md`;
@@ -41,6 +41,7 @@ for (const [index, guide] of guides.entries()) {
 		for (const name of section.figures ?? []) {
 			const fragment = await readFile(path.join(source, `${name}.md`), 'utf8');
 			parts.push(fragment.trim()
+				.replace(/\]\(\.\.\/\.\.\/\.\.\/methodology\//g, '](../../methodology/')
 				.replace(/^## (.+)\n\n(!\[[^\]]*\]\(<\.\/[^>]+>\))\n\n/, (match, title, image) =>
 					section.figures.length > 1 && title !== section.title
 						? `${image}\n\n### ${title}\n\n`

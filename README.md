@@ -6,7 +6,7 @@ Decisions are the only way we can change our future life and for a company the b
 
 <br>
 <p align="center">
-<img src="./domain/figures/hierarchy_of_decisions.png" 
+<img src="./src/content/docs/methodology/figures/hierarchy_of_decisions.png" 
     alt="Hierarchy of decisions"
     title="Hierarchy of decisions"
     width="400">
@@ -30,9 +30,9 @@ Making good decisions is challenging, among others due to
 - Lack of decision-making culture
 - Not innate process
 
-Decision analysis can be seen as a dialogue between the [decision makers and the analysts](./domain/decision_roles.md), aiming first at providing insight and clarity. Decision makers can then choose the best course of action[^2].
+Decision analysis can be seen as a dialogue between the [decision makers and the analysts](./src/content/docs/methodology/decision_roles.md), aiming first at providing insight and clarity. Decision makers can then choose the best course of action[^2].
 
-prisma-decision is an application that follows the principles of [decision analysis (DA)](./domain/decision_analysis.md) and of [decision quality (DQ)](./domain/decision_quality.md). It is designed as a collaborative tool and consists of
+prisma-decision is an application that follows the principles of [decision analysis (DA)](./src/content/docs/methodology/decision_analysis.md) and of [decision quality (DQ)](./src/content/docs/methodology/decision_quality.md). It is designed as a collaborative tool and consists of
 
 1. A frontend enabling
     - Framing the decision opportunity
@@ -43,7 +43,7 @@ prisma-decision is an application that follows the principles of [decision analy
     - Computations on the decision models
 
 
-On the computational part, the decision model is expressed as an [influence diagram](./domain/influence_diagram.md) which is solved using the [pyagrum package](./domain/pyagrum.md). The influence diagram can be converted into a [decision tree](./domain/decision_tree.md) for interpretation purpose.
+On the computational part, the decision model is expressed as an [influence diagram](./src/content/docs/methodology/influence_diagram.md) which is solved using the [pyagrum package](./src/content/docs/methodology/pyagrum.md). The influence diagram can be converted into a [decision tree](./src/content/docs/methodology/decision_tree.md) for interpretation purpose.
  
 
 ## Documentation
@@ -52,15 +52,15 @@ On the computational part, the decision model is expressed as an [influence diag
 
 | User question           |  Folder          | 
 |-------------------------|------------------| 
-| How do I do?            |  workflow        | 
-| What does this mean?    |  domain          | 
-| Why won't it work?      |  troubleshooting |
+| How do I do?            |  src/content/docs/workflow        | 
+| What does this mean?    |  src/content/docs/methodology     | 
+| Why won't it work?      |  src/content/docs/troubleshooting |
 | How are figures made?   |  tools           |
 
 
 ### Workflow
 
-See the [page-by-page workflow guides](./workflow/workflow.md) for illustrated instructions.
+See the [page-by-page workflow guides](./src/content/docs/workflow/workflow.md) for illustrated instructions.
 
 1. Define Decision Context
 1. Define Objectives
@@ -70,7 +70,7 @@ See the [page-by-page workflow guides](./workflow/workflow.md) for illustrated i
 1. Convert an Influence Diagram into a Decision Tree
 1. Assess Decision Quality
 
-### Domain
+### Methodology
 
 - Decision Analysis
 - Opportunity

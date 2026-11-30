@@ -70,7 +70,7 @@ repository overview rather than maintaining duplicate instructions.
 
 > accept all changes except the ones in the domain subdirectory
 
-The preceding Word-document review excluded changes to `domain/` at the user's
+The preceding Word-document review excluded changes to `src/content/docs/methodology/` at the user's
 request. Treat that as the scope of that review, not as a permanent prohibition
 on future domain updates; check the scope of each future request.
 
@@ -79,7 +79,7 @@ on future domain updates; check the scope of each future request.
 1. Review the requested scope, existing documentation, current app behavior, and
    any supplied source material. Check the worktree and preserve unrelated edits.
 2. If figures need to change, update [pages.mjs](./pages.mjs) and the matching
-   Markdown sidecars under [workflow/figures](../workflow/figures/). Use the
+   Markdown sidecars under [workflow/figures](../src/content/docs/workflow/figures/). Use the
    naming and capture conventions in the [tooling guide](./README.md).
 3. Capture affected pages with `node tools/capture.mjs --pages <page>` after
    starting the required local services. Use `--out <dir>` for a non-destructive
@@ -87,13 +87,13 @@ on future domain updates; check the scope of each future request.
 4. Update figure prose in its sidecar, and update page introductions, grouping,
    or ordering in [guides.mjs](./guides.mjs). Regenerate with
    `node tools/merge-guides.mjs`; do not edit generated page guides directly.
-5. Update the manually maintained [workflow index](../workflow/workflow.md),
+5. Update the manually maintained [workflow index](../src/content/docs/workflow/workflow.md),
    [assessment method source](./assessment_method.md), or
-   [troubleshooting](../troubleshooting/troubleshooting.md) when relevant. Avoid
+   [troubleshooting](../src/content/docs/troubleshooting/troubleshooting.md) when relevant. Avoid
    changing unrelated domain content.
 6. Run `node --test tools/figure-descriptions.test.mjs tools/merge-guides.test.mjs`
    and `node tools/merge-guides.mjs --check`. Verify factual claims against
    current sources and report any captures or checks that could not be run.
 
-See the [figure source layout](../workflow/figures/README.md) for composition
+See the [figure source layout](../src/content/docs/workflow/figures/README.md) for composition
 details and the [tooling guide](./README.md) for setup, options, and requirements.

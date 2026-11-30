@@ -48,7 +48,7 @@ When opening an issue, include:
 - Write for an audience familiar with decision analysis concepts.
 - Use headings, lists, and tables to structure content for readability.
 - Include references where appropriate, using Markdown footnotes.
-- Keep figures and images in the relevant subdirectory (e.g., `domain/figures/`).
+- Keep figures and images in the relevant subdirectory (e.g., `src/content/docs/methodology/figures/`).
 
 ## Commits
 

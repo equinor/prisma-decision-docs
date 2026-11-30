@@ -17,7 +17,7 @@
 //   waitForApiIdle(), fitCanvas()
 // Figure names follow "<element> - <description>" with the elements
 // page, button, popup, window, card, field, menu.
-// Each shot needs a matching Markdown description in workflow/figures/<folder>/.
+// Each shot needs a matching Markdown description in src/content/docs/workflow/figures/<folder>/.
 // Steps should leave the page (and the project data) as they found it.
 
 import { composeSidebarFigure } from './compose-sidebar-figure.mjs';

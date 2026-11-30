@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises';
 import { pages } from './pages.mjs';
 const API='http://localhost:7075', WEB='http://127.0.0.1:5004';
 const api = async (m, r, b) => { const res = await fetch(API+r,{method:m,headers:{'Content-Type':'application/json','X-Username':'docs-bot'},body:b===undefined?undefined:JSON.stringify(b)}); if(!res.ok) throw new Error(m+r+res.status+await res.text()); return res.status===204?null:res.json(); };
-const data = JSON.parse(await readFile('/workspaces/prisma-decision-docs/workflow/projects/[Backup_-_DQ_Conference_-_Workshop]_Team_building.json','utf8'));
+const data = JSON.parse(await readFile('/workspaces/prisma-decision-docs/src/content/docs/workflow/projects/[Backup_-_DQ_Conference_-_Workshop]_Team_building.json','utf8'));
 const [p] = await api('POST','/projects/import',[data]);
 const only = process.argv[2] ? new Set(process.argv[2].split(',')) : null;
 const browser = await chromium.launch();

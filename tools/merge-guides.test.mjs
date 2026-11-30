@@ -8,6 +8,7 @@ import { guides } from './guides.mjs';
 import { pages } from './pages.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
+const workflow = fileURLToPath(new URL('../src/content/docs/workflow/', import.meta.url));
 
 test('all captured pages have current merged guides', () => {
 	assert.deepEqual(new Set(guides.map(guide => guide.page)), new Set(pages.map(page => page.folder)));
@@ -19,8 +20,8 @@ test('merged guides and the process index have working local links', async () =>
 	const files = ['workflow.md', ...guides.map(guide => guide.file ?? `${guide.page}.md`)];
 	for (const file of files) {
 		const fullPath = file === 'workflow.md'
-			? path.join(root, 'workflow', file)
-			: path.join(root, 'workflow', 'pages', file);
+			? path.join(workflow, file)
+			: path.join(workflow, 'pages', file);
 		const content = await readFile(fullPath, 'utf8');
 		const links = new Set();
 		const pageLinks = [];

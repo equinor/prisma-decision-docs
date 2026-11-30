@@ -6,10 +6,10 @@
 //
 // Options:
 //   --project <file>    project export (JSON) imported into the local API before capturing
-//                       (default: the single file in workflow/projects/)
+//                       (default: the single file in src/content/docs/workflow/projects/)
 //   --project-id <id>   use an already imported project instead of importing
 //   --pages a,b,c       only capture these folders (see pages.mjs); default: all
-//   --out <dir>         figures root (default: workflow/figures)
+//   --out <dir>         figures root (default: src/content/docs/workflow/figures)
 //   --theme light|dark  (default: light)
 //   --viewport WxH      (default: 1440x900)
 //   --keep              keep the imported project in the local database afterwards
@@ -32,20 +32,21 @@ const WEB_URL = process.env.PRISMA_WEB_URL ?? 'http://127.0.0.1:5004';
 
 const args = parseArgs(process.argv.slice(2));
 const user = args.user ?? 'docs-bot';
-const outDir = path.resolve(DOCS_DIR, args.out ?? 'workflow/figures');
+const workflowDir = path.join(DOCS_DIR, 'src/content/docs/workflow');
+const outDir = path.resolve(DOCS_DIR, args.out ?? 'src/content/docs/workflow/figures');
 const [width, height] = (args.viewport ?? '1440x900').split('x').map(Number);
 const dark = args.theme === 'dark';
 const selected = args.pages ? new Set(args.pages.split(',')) : null;
 
 if (!args.project && !args['project-id']) {
-	const dir = path.join(DOCS_DIR, 'workflow/projects');
+	const dir = path.join(workflowDir, 'projects');
 	const files = (await readdir(dir).catch(() => [])).filter(f => f.endsWith('.json'));
 	if (files.length === 1) args.project = path.join(dir, files[0]);
 	else {
 		console.error(
 			files.length === 0
 				? 'Provide --project <export.json> or --project-id <id>'
-				: `Several exports in workflow/projects/, pick one with --project:\n  ${files.join('\n  ')}`,
+				: `Several exports in src/content/docs/workflow/projects/, pick one with --project:\n  ${files.join('\n  ')}`,
 		);
 		process.exit(1);
 	}
@@ -123,7 +124,7 @@ try {
 		// shot(name, locator, {pad}) the element plus `pad` px of context around it
 		const shot = async (name, locator, { pad = 12, image } = {}) => {
 			const file = path.join(folder, `${name}.png`);
-			const descriptionFile = path.join(DOCS_DIR, 'workflow/figures', def.figureFolder ?? def.folder, `${name}.md`);
+			const descriptionFile = path.join(workflowDir, 'figures', def.figureFolder ?? def.folder, `${name}.md`);
 			const description = await readFile(descriptionFile, 'utf8');
 			if (!description.trim()) throw new Error(`Empty figure description: ${descriptionFile}`);
 			if (image) {
