@@ -37,7 +37,10 @@ export default defineConfig({
 			description: 'Domain documentation for the prisma-decision decision analysis application.',
 			logo: { src: './src/assets/prisma-logo.png', alt: 'Prisma logo' },
 			favicon: '/favicon.png',
-			components: { ThemeProvider: './src/components/ThemeProvider.astro' },
+			components: {
+				Hero: './src/components/Hero.astro',
+				ThemeProvider: './src/components/ThemeProvider.astro',
+			},
 			social: [{ icon: 'github', label: 'GitHub', href: PRISMA_REPO }],
 			editLink: { baseUrl: `${DOCS_REPO}/edit/main/` },
 			lastUpdated: true,
