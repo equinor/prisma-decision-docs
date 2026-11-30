@@ -1,4 +1,10 @@
+<<<<<<<< HEAD:src/content/docs/methodology/partial_order.md
 # Partial order
+========
+---
+title: "Partial order"
+---
+>>>>>>>> origin/test:src/content/docs/methodology/technical_notes/partial_order.md
 
 ## Definition
 
@@ -39,22 +45,11 @@ This leads to the algorithm (notice the elimination order is the reversed versio
 > 1. **Return** $\preceq$
 > ---
 
-<br>
-
 The figure below represents the influence diagram for the used car buyer problem.
 
-<br>
-<br>
-
-<p align="center">
-<img src="./figures/used_car_buyer.png" 
-    alt="Influence diagram of the used car buyer problem"
-    title="Influence diagram of the used car buyer problem"
-    width="400">
-</p>
+![Influence diagram of the used car buyer problem](./figures/used_car_buyer.png)
 
 *Influence diagram of the used car buyer problem. T is the decision of testing or not, A is the decision of purchasing, R is the result of the test, O is the initial state of the car, and V<sub>1</sub>, V<sub>2</sub>, and V<sub>3</sub> are the cost of the test, the profit of the car and the maintenance costs.*
-
 
 The decisions windows are
 
@@ -68,7 +63,10 @@ $$
 T \preceq R \preceq A \preceq O
 $$  
 
+<<<<<<<< HEAD:src/content/docs/methodology/partial_order.md
 
+========
+>>>>>>>> origin/test:src/content/docs/methodology/technical_notes/partial_order.md
 ## See also
 - [Influence diagram](./influence_diagram.md)
 - [Asymmetry in decision problems](./asymmetry.md)
@@ -76,7 +74,10 @@ $$
 - [Decision tree](./decision_tree.md)
 - Junction tree
 
+<<<<<<<< HEAD:src/content/docs/methodology/partial_order.md
 
+========
+>>>>>>>> origin/test:src/content/docs/methodology/technical_notes/partial_order.md
 ## References
 
 [^1]: Shachter, Ross. (1990). An Ordered Examination of Influence Diagrams. Networks. 20. 535 - 563. 10.1002/net.3230200505.
