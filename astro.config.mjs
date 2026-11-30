@@ -7,7 +7,8 @@ import { satteri } from '@astrojs/markdown-satteri';
 import { markdownLinks } from './src/plugins/markdown-links.mjs';
 import { mathKatex } from './src/plugins/math-katex.mjs';
 
-const GITHUB_REPO = 'https://github.com/equinor/prisma-decision-docs';
+const DOCS_REPO = 'https://github.com/equinor/prisma-decision-docs';
+const PRISMA_REPO = 'https://github.com/equinor/prisma-decision';
 
 // Allow overriding site/base for forks or previews:
 //   SITE=https://example.com BASE=/ npm run build
@@ -37,8 +38,8 @@ export default defineConfig({
 			logo: { src: './src/assets/prisma-logo.png', alt: 'Prisma logo' },
 			favicon: '/favicon.png',
 			components: { ThemeProvider: './src/components/ThemeProvider.astro' },
-			social: [{ icon: 'github', label: 'GitHub', href: GITHUB_REPO }],
-			editLink: { baseUrl: `${GITHUB_REPO}/edit/main/` },
+			social: [{ icon: 'github', label: 'GitHub', href: PRISMA_REPO }],
+			editLink: { baseUrl: `${DOCS_REPO}/edit/main/` },
 			lastUpdated: true,
 			customCss: ['katex/dist/katex.min.css', './src/styles/custom.css'],
 			// Each top-level section is a "topic" with its own sidebar; only the
