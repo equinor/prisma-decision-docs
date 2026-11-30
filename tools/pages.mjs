@@ -809,14 +809,44 @@ const solutionTreeSteps = async ({ page, shot, waitForApiIdle }) => {
 
 // --------------------------------------------------------------- assessments
 
-const assessmentScores = [
-	{ frame: 3, alternatives: 3, information: 3, values: 3, reasoning: 3, commitment: 3 },
-	{ frame: 4, alternatives: 4, information: 1, values: 2, reasoning: 3, commitment: 4 },
+const assessmentRounds = [
+	{
+		name: 'step 1',
+		submissions: [
+			{
+				scores: [3, 3, 3, 3, 3, 3],
+				comment: 'The decision is clear, but I would like to see more evidence before choosing.',
+			},
+			{
+				scores: [4, 2, 4, 2, 3, 4],
+				comment: 'The framing is strong. A few alternatives still need feasibility checks.',
+			},
+		],
+	},
+	{
+		name: 'step 2',
+		submissions: [
+			{
+				scores: [4, 4, 2, 2, 3, 4],
+				comment: 'The updated analysis improved my confidence, though information reliability remains a concern.',
+			},
+			{
+				scores: [5, 0, 5, 4, 1, 5],
+				comment: 'The options are stronger, but we still disagree about the trade-offs and evidence.',
+			},
+		],
+	},
 ];
 
 const assessmentsSteps = async ctx => {
-	const { page, shot, api, waitForApiIdle, projectId } = ctx;
+	const { page, shot, api, waitForApiIdle, projectId, user } = ctx;
 	await shotSidebarLink(ctx, 'button - evaluation', 'assessments');
+
+	const project = await api('GET', `/projects/${projectId}`);
+	const teamMember = project.users.find(({ name }) => name !== user)?.name;
+	if (!teamMember) {
+		throw new Error('Assessment capture requires a project team member besides the capture user');
+	}
 
 	const createButton = page.getByRole('button', { name: 'Create Assessment' });
 	await shot('button - Create Assessment', createButton);
@@ -844,10 +874,20 @@ const assessmentsSteps = async ctx => {
 	const form = name => page.locator('form').filter({
 		has: page.getByRole('heading', { name, exact: true }),
 	});
-	const submit = async (name, scores) => {
+	const fillSubmission = async (name, submission) => {
 		const inputs = form(name).getByRole('spinbutton');
-		for (const [i, value] of Object.values(scores).entries()) await inputs.nth(i).fill(String(value));
+		for (const [i, value] of submission.scores.entries()) await inputs.nth(i).fill(String(value));
+		await form(name).getByRole('textbox', { name: 'Comment (optional)' }).fill(submission.comment);
+	};
+	const submit = async name => {
 		await form(name).getByRole('button', { name: 'Submit Evaluation' }).click();
+		await waitForApiIdle();
+		await settle(page);
+	};
+	const switchUser = async username => {
+		if ((await page.evaluate(() => localStorage.getItem('username'))) === username) return;
+		await page.evaluate(name => localStorage.setItem('username', name), username);
+		await page.reload({ waitUntil: 'load' });
 		await waitForApiIdle();
 		await settle(page);
 	};
@@ -857,27 +897,33 @@ const assessmentsSteps = async ctx => {
 		await waitForApiIdle();
 		await settle(page);
 	};
+	const captureRound = async (round, figure, captureForm = false, capturePending = false) => {
+		await create(round.name);
+		if (capturePending) await shotSidebarLink(ctx, 'button - Incomplete evaluation', 'assessments');
+		await fillSubmission(round.name, round.submissions[0]);
+		if (captureForm) await shot('window - Create Assessment', form(round.name));
+		await submit(round.name);
+
+		await switchUser(teamMember);
+		await fillSubmission(round.name, round.submissions[1]);
+		await submit(round.name);
+
+		await switchUser(user);
+		await shot(figure, card(round.name));
+		await complete(round.name);
+	};
 
 	page.on('request', trackCreated);
 	try {
-		// Facilitator creates an assessment (popup), every user then gets a form
+		// The facilitator creates an assessment; each team member submits separately.
 		await createButton.click();
 		await settle(page);
 		await shot('popup - Create Assessment', popover(page));
 		await escape(page);
-		await create('step 1');
-		await shot('window - Create Assessment', form('step 1'));
-		// Red dot: this user has not submitted yet
-		await shotSidebarLink(ctx, 'button - Incomplete evaluation', 'assessments');
-		await submit('step 1', assessmentScores[0]);
-		await shot('window - Complete assessment', card('step 1'));
-		await complete('step 1');
+		await captureRound(assessmentRounds[0], 'window - Complete assessment', true, true);
+		await captureRound(assessmentRounds[1], 'window - Complete assessment update');
 
-		// A second round shows the change per element and the trend chart
-		await create('step 2');
-		await submit('step 2', assessmentScores[1]);
-		await shot('window - Complete assessment update', card('step 2'));
-		await complete('step 2');
+		// A second round shows the change per element and the trend chart.
 		const trend = page.getByRole('heading', { name: 'Metric Trends' }).locator('..');
 		await trend.scrollIntoViewIfNeeded();
 		await settle(page);

@@ -1,4 +1,4 @@
-## Notice a pending evaluation
+## Score and submit your evaluation
 
 A red dot beside **Assessments** indicates that an assessment is awaiting your submission.
 

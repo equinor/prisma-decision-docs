@@ -75,7 +75,7 @@ const browser = await chromium.launch();
 const context = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: 1 });
 await context.addInitScript(
 	([u, d]) => {
-		localStorage.setItem('username', u);
+		if (!localStorage.getItem('username')) localStorage.setItem('username', u);
 		localStorage.setItem('useDarkMode', JSON.stringify(d));
 	},
 	[user, dark],
@@ -164,6 +164,7 @@ try {
 				page,
 				shot,
 				projectId,
+				user,
 				projectFile: args.project ? path.resolve(args.project) : undefined,
 				api,
 				waitForApiIdle,

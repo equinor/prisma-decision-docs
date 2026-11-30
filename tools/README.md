@@ -118,8 +118,8 @@ links for the page guides, and adds previous/next navigation. It fails on missin
 duplicate, or unmerged figure fragments. It needs no running app or API.
 
 [`workflow/workflow.md`](../workflow/workflow.md) is the manually maintained process
-index. The detailed [decision-quality guidance](../workflow/pages/decision_quality.md)
-is also maintained separately; the generated assessments guide links to it.
+index. The [assessment method](./assessment_method.md) is merged into the
+generated Assessments guide alongside the Prisma workflow and figure descriptions.
 
 Check figure/description pairs, generated guides, and their links:
 

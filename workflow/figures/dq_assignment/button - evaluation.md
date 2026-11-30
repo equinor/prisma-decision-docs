@@ -1,5 +1,5 @@
 ## Open assessments
 
-Select **Assessments** in the sidebar to score or review the quality of the decision-making process.
+Select **Assessments** in the sidebar to complete an evaluation or review the team's assessment rounds.
 
 ![Assessments sidebar entry](<./button - evaluation.png>)

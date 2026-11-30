@@ -6,6 +6,12 @@ sequence below as a starting point, not a mandatory checklist: revisit earlier
 work as new insights emerge, and use only the tools relevant to your decision.
 Assess decision quality throughout the process, not just at the end.
 
+> [!WARNING]
+> **Prisma has no undo function.** Think carefully before changing project data:
+> saved changes may be difficult or impossible to reverse. Take extra care when
+> testing; use a separate test project when available, and verify what you are
+> changing before saving.
+
 ## Before you start
 
 Use the sign-in method configured for your Prisma deployment and confirm that
@@ -45,12 +51,12 @@ model-building steps.
 
 ## Assess and iterate
 
-- [Assessments](./pages/assessments.md): create evaluation rounds, submit scores,
-    review responses, and track progress.
+- [Assessments](./pages/assessments.md): use the six decision-quality elements
+  and scoring guidance, then create evaluation rounds, submit scores, review
+  responses, and track progress.
 
-Use [Assess decision quality](./pages/decision_quality.md) for the six elements,
-discussion prompts, and scoring guidance. Return to framing or model development
-when an assessment identifies weaknesses that could change the decision.
+Return to framing or model development when an assessment identifies weaknesses
+that could change the decision.
 
 ## Before sharing a decision record
 

@@ -129,7 +129,7 @@ export const guides = [
 	{
 		page: 'influence_diagram',
 		title: 'Influence diagram',
-		intro: 'Structure the decision model using decisions, uncertainties, utilities, and their relationships. In Prisma, the influence diagram is a [LIMID](../../domain/limid.md), solved with the Single Policy Update method using [pyAgrum](../../domain/pyagrum.md). See [how to set arcs](../../domain/influence_diagram.md#building-a-diagram-deciding-where-the-arcs-go) for guidance on relationships, information timing, and input checks. Inspect model inputs before interpreting calculated results.',
+		intro: 'Structure the decision model using decisions, uncertainties, utilities, and their relationships. In Prisma, the influence diagram is a [LIMID](../../domain/limid.md), solved with the Single Policy Update method using [pyAgrum](../../domain/pyagrum.md). See [how to set arcs](../../domain/influence_diagram.md#building-a-diagram-deciding-where-the-arcs-go) for guidance on relationships, information timing, and input checks. Inspect model inputs before interpreting calculated results. See the [references](../../domain/_references.md) for sources cited across the domain notes and open-access links.',
 		sections: [
 			{ title: 'Overview and navigation', figures: ['button - Influence Diagram', 'page - Influence diagram'] },
 			{ title: 'Choose how to work with the diagram', figures: [
@@ -195,9 +195,10 @@ export const guides = [
 	{
 		page: 'assessments',
 		title: 'Assessments',
-		intro: 'Assess the quality of the decision-making process, not the eventual outcome. See [Assess decision quality](./decision_quality.md) for the six elements, discussion prompts, and scoring guidance. Repeat assessments as the decision work progresses, not only at the end.',
+		intro: 'Assess decision quality before the outcome is known. Discuss the six elements, calibrate scores, and use Prisma to collect and review the team\'s assessments. For an overview of the six elements, see [Decision quality](../../domain/decision_quality.md). Repeat assessments as the decision work progresses, not only at the end.',
 		sections: [
-			{ title: 'Overview and navigation', figures: ['button - evaluation', 'page - Assessments'] },
+			{ title: 'Assessment method', contentFile: './assessment_method.md', figures: [] },
+			{ title: 'Using assessments in Prisma', figures: ['button - evaluation', 'page - Assessments'] },
 			{ title: 'Start an assessment round', figures: ['button - Create Assessment', 'popup - Create Assessment'] },
 			{ title: 'Score and submit your evaluation', figures: [
 				'button - Incomplete evaluation', 'window - Create Assessment',

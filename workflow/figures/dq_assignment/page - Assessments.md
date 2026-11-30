@@ -1,5 +1,5 @@
-## Assess decision quality
+## Review assessment rounds
 
-Use assessments to score the six elements of decision quality and review how the team's evaluations evolve over time.
+Use assessments to collect scores for the six decision-quality elements, review team responses, and track changes across rounds.
 
 ![Assessments page](<./page - Assessments.png>)

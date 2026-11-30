@@ -16,7 +16,7 @@ for (const [index, guide] of guides.entries()) {
 	if (!page) throw new Error(`Unknown guide page: ${guide.page}`);
 	const figureFolder = page.figureFolder ?? page.folder;
 	const source = path.join(workflow, 'figures', figureFolder);
-	const selected = guide.sections.flatMap(section => section.figures);
+	const selected = guide.sections.flatMap(section => section.figures ?? []);
 	if (new Set(selected).size !== selected.length) throw new Error(`Duplicate figure in guide: ${guide.page}`);
 	const available = (await readdir(source)).filter(file => file.endsWith('.md')).map(file => file.slice(0, -3));
 	const missing = available.filter(name => !selected.includes(name));
@@ -35,7 +35,10 @@ for (const [index, guide] of guides.entries()) {
 	];
 	for (const section of guide.sections) {
 		parts.push(`## ${section.title}`);
-		for (const name of section.figures) {
+		if (section.contentFile) {
+			parts.push((await readFile(new URL(section.contentFile, import.meta.url), 'utf8')).trim());
+		}
+		for (const name of section.figures ?? []) {
 			const fragment = await readFile(path.join(source, `${name}.md`), 'utf8');
 			parts.push(fragment.trim()
 				.replace(/^## (.+)\n\n(!\[[^\]]*\]\(<\.\/[^>]+>\))\n\n/, (match, title, image) =>

@@ -6,8 +6,7 @@ Each screenshot has a Markdown sidecar in the same page folder:
 workflow/
   README.md                          # Process index linking all page guides
   project_information.md             # Page guide
-  assessments.md                     # Assessment page guide
-  decision_quality.md                # Detailed scoring and discussion guidance
+  assessments.md                     # Assessment method and Prisma guide
   figures/
     project_information/
       button - Download.png
@@ -53,8 +52,10 @@ See the [tooling guide](../../tools/README.md) for capture and validation comman
 Run `node tools/merge-guides.mjs` from the repository root to rebuild page guides.
 Edit [guides.mjs](../../tools/guides.mjs) for the task order and guide introductions;
 edit these fragments for individual figure descriptions. Generated guides are
-replaced on each merge; the process index and detailed decision-quality guidance
-are maintained separately. Capture order is not the final reading order.
+replaced on each merge; the process index is maintained separately. The
+assessment method source in
+[tools/assessment_method.md](../../tools/assessment_method.md) is merged into
+the Assessments guide. Capture order is not the final reading order.
 
 ## Page folders
 
