@@ -1,4 +1,6 @@
-# Assumptions of classical influence diagrams
+---
+title: Assumptions of classical influence diagrams
+---
 
 An [influence diagram](./influence_diagram.md) supports the representation and solution of sequential decision problems with multiple local utility functions under the **no-forgetting assumption**: perfect recall is assumed of all observations and decisions made in the past[^1]. Together with a few structural requirements on the graph, this defines the **classical single-decision-maker, no-forgetting formulation**. Zhang, Qi and Poole summarize the requirements as five constraints that one can impose on an influence diagram[^2]:
 

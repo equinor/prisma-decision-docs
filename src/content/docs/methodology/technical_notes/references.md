@@ -1,4 +1,6 @@
-# References
+---
+title: References
+---
 
 This index collects the unique references cited across the technical notes in this folder, in alphabetical order by first author or organization. Open-access copies are identified where available; DOI links lead to publisher records and may require access.
 

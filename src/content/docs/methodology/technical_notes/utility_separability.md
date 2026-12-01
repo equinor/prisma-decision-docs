@@ -1,4 +1,6 @@
-# Utility separability
+---
+title: Utility separability
+---
 
 ## Super value nodes
 
@@ -53,12 +55,11 @@ This decomposition is an **assumption about the value function**, not something 
 
 <br>
 
-<p align="center">
-<img src="./figures/used_car_buyer.png" 
-    alt="Influence diagram of the used car buyer problem"
-    title="Influence diagram of the used car buyer problem"
-    width="400">
-</p>
+<figure style="max-width: 400px; margin-inline: auto;">
+
+![Influence diagram of the used car buyer problem](./figures/used_car_buyer.png)
+
+</figure>
 
 *Influence diagram of the used car buyer problem. T is the decision of testing or not, A is the decision of purchasing, R is the result of the test, O is the initial state of the car, and V<sub>1</sub>, V<sub>2</sub>, and V<sub>3</sub> are the cost of the test, the profit of the car and the maintenance costs.*
 

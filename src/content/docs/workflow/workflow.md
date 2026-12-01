@@ -1,4 +1,8 @@
-# Prisma workflow
+---
+title: Prisma workflow
+sidebar:
+  order: 1
+---
 
 These page guides explain the possibilities available in Prisma, from framing a
 decision to reviewing its model and assessing decision quality. Follow the
@@ -6,11 +10,12 @@ sequence below as a starting point, not a mandatory checklist: revisit earlier
 work as new insights emerge, and use only the tools relevant to your decision.
 Assess decision quality throughout the process, not just at the end.
 
-> [!WARNING]
-> **Prisma has no undo function.** Think carefully before changing project data:
-> saved changes may be difficult or impossible to reverse. Take extra care when
-> testing; use a separate test project when available, and verify what you are
-> changing before saving.
+:::caution
+**Prisma has no undo function.** Think carefully before changing project data:
+saved changes may be difficult or impossible to reverse. Take extra care when
+testing; use a separate test project when available, and verify what you are
+changing before saving.
+:::
 
 ## Before you start
 
@@ -69,6 +74,6 @@ that could change the decision.
 
 ## Related documentation
 
-- [Decision analysis](../methodology/decision_analysis.md)
-- [Decision quality](../methodology/decision_quality.md)
-- [Troubleshooting](../troubleshooting/troubleshooting.md)
+- [Decision analysis](../methodology/technical_notes/decision_analysis.md)
+- [Decision quality](../methodology/technical_notes/decision_quality.md)
+- [Troubleshooting](../troubleshooting/index.md)

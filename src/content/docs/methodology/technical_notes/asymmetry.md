@@ -1,4 +1,6 @@
-# Asymmetry in decision problems
+---
+title: Asymmetry in decision problems
+---
 
 ## What is asymmetry?
 
@@ -70,19 +72,19 @@ The following total and partial restrictions illustrate the two cases.
 
 <table>
   <tr>
-    <th style="background-color:#D3D3D3;">Test</th>
-    <th style="background-color:#D3D3D3;">No</th>
-    <th style="background-color:#D3D3D3;">Yes</th>
+    <th style="background-color:#D3D3D3; color:#111111;">Test</th>
+    <th style="background-color:#D3D3D3; color:#111111;">No</th>
+    <th style="background-color:#D3D3D3; color:#111111;">Yes</th>
   </tr>
   <tr>
-    <th style="background-color:#D3D3D3;">Positive</th>
-    <td style="background-color:#FAA0A0;">0</td>
-    <td style="background-color:#90EE90;">1</td>
+    <th style="background-color:#D3D3D3; color:#111111;">Positive</th>
+    <td style="background-color:#FAA0A0; color:#111111;">0</td>
+    <td style="background-color:#90EE90; color:#111111;">1</td>
   </tr>
   <tr>
-    <th style="background-color:#D3D3D3;">Negative</th>
-    <td style="background-color:#FAA0A0;">0</td>
-    <td style="background-color:#90EE90;">1</td>
+    <th style="background-color:#D3D3D3; color:#111111;">Negative</th>
+    <td style="background-color:#FAA0A0; color:#111111;">0</td>
+    <td style="background-color:#90EE90; color:#111111;">1</td>
   </tr>
 </table>
 
@@ -92,37 +94,37 @@ The following total and partial restrictions illustrate the two cases.
 
 <table>
   <tr>
-    <th style="background-color:#D3D3D3;">Test</th>
-    <th colspan="2" style="background-color:#D3D3D3;">No</th>
-    <th colspan="2" style="background-color:#D3D3D3;">Yes</th>
+    <th style="background-color:#D3D3D3; color:#111111;">Test</th>
+    <th colspan="2" style="background-color:#D3D3D3; color:#111111;">No</th>
+    <th colspan="2" style="background-color:#D3D3D3; color:#111111;">Yes</th>
   </tr>
   <tr>
-    <th style="background-color:#D3D3D3;">Disease</th>
-    <th style="background-color:#D3D3D3;">Present</th>
-    <th style="background-color:#D3D3D3;">Absent</th>
-    <th style="background-color:#D3D3D3;">Present</th>
-    <th style="background-color:#D3D3D3;">Absent</th>
+    <th style="background-color:#D3D3D3; color:#111111;">Disease</th>
+    <th style="background-color:#D3D3D3; color:#111111;">Present</th>
+    <th style="background-color:#D3D3D3; color:#111111;">Absent</th>
+    <th style="background-color:#D3D3D3; color:#111111;">Present</th>
+    <th style="background-color:#D3D3D3; color:#111111;">Absent</th>
   </tr>
   <tr>
-    <th style="background-color:#D3D3D3;">Positive</th>
-    <td style="background-color:#FAA0A0;">0</td>
-    <td style="background-color:#FAA0A0;">0</td>
-    <td style="background-color:#90EE90;">0.02</td>
-    <td style="background-color:#90EE90;">0.96</td>
+    <th style="background-color:#D3D3D3; color:#111111;">Positive</th>
+    <td style="background-color:#FAA0A0; color:#111111;">0</td>
+    <td style="background-color:#FAA0A0; color:#111111;">0</td>
+    <td style="background-color:#90EE90; color:#111111;">0.02</td>
+    <td style="background-color:#90EE90; color:#111111;">0.96</td>
   </tr>
   <tr>
-    <th style="background-color:#D3D3D3;">Negative</th>
-    <td style="background-color:#FAA0A0;">0</td>
-    <td style="background-color:#FAA0A0;">0</td>
-    <td style="background-color:#90EE90;">0.98</td>
-    <td style="background-color:#90EE90;">0.04</td>
+    <th style="background-color:#D3D3D3; color:#111111;">Negative</th>
+    <td style="background-color:#FAA0A0; color:#111111;">0</td>
+    <td style="background-color:#FAA0A0; color:#111111;">0</td>
+    <td style="background-color:#90EE90; color:#111111;">0.98</td>
+    <td style="background-color:#90EE90; color:#111111;">0.04</td>
   </tr>
   <tr>
-    <th style="background-color:#D3D3D3;">NA</th>
-    <td style="background-color:#90EE90;">1</td>
-    <td style="background-color:#90EE90;">1</td>
-    <td style="background-color:#FAA0A0;">0</td>
-    <td style="background-color:#FAA0A0;">0</td>
+    <th style="background-color:#D3D3D3; color:#111111;">NA</th>
+    <td style="background-color:#90EE90; color:#111111;">1</td>
+    <td style="background-color:#90EE90; color:#111111;">1</td>
+    <td style="background-color:#FAA0A0; color:#111111;">0</td>
+    <td style="background-color:#FAA0A0; color:#111111;">0</td>
   </tr>
 </table>
 
@@ -141,28 +143,28 @@ Each column of the resulting conditional probability table still sums to 1, and 
 
 <table>
   <tr>
-    <th style="background-color:#D3D3D3;">Result</th>
-    <th style="background-color:#D3D3D3;">Bad</th>
-    <th style="background-color:#D3D3D3;">Good</th>
-    <th style="background-color:#D3D3D3;">Excellent</th>
+    <th style="background-color:#D3D3D3; color:#111111;">Result</th>
+    <th style="background-color:#D3D3D3; color:#111111;">Bad</th>
+    <th style="background-color:#D3D3D3; color:#111111;">Good</th>
+    <th style="background-color:#D3D3D3; color:#111111;">Excellent</th>
   </tr>
   <tr>
-    <th style="background-color:#D3D3D3;">None</th>
-    <td style="background-color:#90EE90;">1</td>
-    <td style="background-color:#90EE90;">1</td>
-    <td style="background-color:#90EE90;">1</td>
+    <th style="background-color:#D3D3D3; color:#111111;">None</th>
+    <td style="background-color:#90EE90; color:#111111;">1</td>
+    <td style="background-color:#90EE90; color:#111111;">1</td>
+    <td style="background-color:#90EE90; color:#111111;">1</td>
   </tr>
   <tr>
-    <th style="background-color:#D3D3D3;">Conventional</th>
-    <td style="background-color:#90EE90;">1</td>
-    <td style="background-color:#90EE90;">1</td>
-    <td style="background-color:#90EE90;">1</td>
+    <th style="background-color:#D3D3D3; color:#111111;">Conventional</th>
+    <td style="background-color:#90EE90; color:#111111;">1</td>
+    <td style="background-color:#90EE90; color:#111111;">1</td>
+    <td style="background-color:#90EE90; color:#111111;">1</td>
   </tr>
   <tr>
-    <th style="background-color:#D3D3D3;">Advanced</th>
-    <td style="background-color:#FAA0A0;">0</td>
-    <td style="background-color:#90EE90;">1</td>
-    <td style="background-color:#90EE90;">1</td>
+    <th style="background-color:#D3D3D3; color:#111111;">Advanced</th>
+    <td style="background-color:#FAA0A0; color:#111111;">0</td>
+    <td style="background-color:#90EE90; color:#111111;">1</td>
+    <td style="background-color:#90EE90; color:#111111;">1</td>
   </tr>
 </table>
 
@@ -172,48 +174,48 @@ Each column of the resulting conditional probability table still sums to 1, and 
 
 <table>
   <tr>
-    <th style="background-color:#D3D3D3;">Result</th>
-    <th style="background-color:#D3D3D3;">Build</th>
-    <th style="background-color:#D3D3D3;">Cost</th>
+    <th style="background-color:#D3D3D3; color:#111111;">Result</th>
+    <th style="background-color:#D3D3D3; color:#111111;">Build</th>
+    <th style="background-color:#D3D3D3; color:#111111;">Cost</th>
   </tr>
   <tr>
-    <th rowspan="3" style="background-color:#D3D3D3;">Bad</th>
-    <td style="background-color:#D3D3D3;">None</td>
-    <td style="background-color:#90EE90;">0</td>
+    <th rowspan="3" style="background-color:#D3D3D3; color:#111111;">Bad</th>
+    <td style="background-color:#D3D3D3; color:#111111;">None</td>
+    <td style="background-color:#90EE90; color:#111111;">0</td>
   </tr>
   <tr>
-    <td style="background-color:#D3D3D3;">Conventional</td>
-    <td style="background-color:#90EE90;">-100000</td>
+    <td style="background-color:#D3D3D3; color:#111111;">Conventional</td>
+    <td style="background-color:#90EE90; color:#111111;">-100000</td>
   </tr>
   <tr>
-    <td style="background-color:#D3D3D3;">Advanced</td>
-    <td style="background-color:#FAA0A0;">-&#8734;</td>
+    <td style="background-color:#D3D3D3; color:#111111;">Advanced</td>
+    <td style="background-color:#FAA0A0; color:#111111;">-&#8734;</td>
   </tr>
   <tr>
-    <th rowspan="3" style="background-color:#D3D3D3;">Good</th>
-    <td style="background-color:#D3D3D3;">None</td>
-    <td style="background-color:#90EE90;">0</td>
+    <th rowspan="3" style="background-color:#D3D3D3; color:#111111;">Good</th>
+    <td style="background-color:#D3D3D3; color:#111111;">None</td>
+    <td style="background-color:#90EE90; color:#111111;">0</td>
   </tr>
   <tr>
-    <td style="background-color:#D3D3D3;">Conventional</td>
-    <td style="background-color:#90EE90;">-100000</td>
+    <td style="background-color:#D3D3D3; color:#111111;">Conventional</td>
+    <td style="background-color:#90EE90; color:#111111;">-100000</td>
   </tr>
   <tr>
-    <td style="background-color:#D3D3D3;">Advanced</td>
-    <td style="background-color:#90EE90;">-500000</td>
+    <td style="background-color:#D3D3D3; color:#111111;">Advanced</td>
+    <td style="background-color:#90EE90; color:#111111;">-500000</td>
   </tr>
   <tr>
-    <th rowspan="3" style="background-color:#D3D3D3;">Excellent</th>
-    <td style="background-color:#D3D3D3;">None</td>
-    <td style="background-color:#90EE90;">0</td>
+    <th rowspan="3" style="background-color:#D3D3D3; color:#111111;">Excellent</th>
+    <td style="background-color:#D3D3D3; color:#111111;">None</td>
+    <td style="background-color:#90EE90; color:#111111;">0</td>
   </tr>
   <tr>
-    <td style="background-color:#D3D3D3;">Conventional</td>
-    <td style="background-color:#90EE90;">-100000</td>
+    <td style="background-color:#D3D3D3; color:#111111;">Conventional</td>
+    <td style="background-color:#90EE90; color:#111111;">-100000</td>
   </tr>
   <tr>
-    <td style="background-color:#D3D3D3;">Advanced</td>
-    <td style="background-color:#90EE90;">-500000</td>
+    <td style="background-color:#D3D3D3; color:#111111;">Advanced</td>
+    <td style="background-color:#90EE90; color:#111111;">-500000</td>
   </tr>
 </table>
 

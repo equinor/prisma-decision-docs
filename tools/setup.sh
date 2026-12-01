@@ -18,7 +18,7 @@ set -euo pipefail
 TOOLS_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 DOCS_DIR="$(dirname "$TOOLS_DIR")"
 STATE_DIR="$TOOLS_DIR/.state"
-VERSIONS_FILE="$DOCS_DIR/workflow/figures/versions.json"
+VERSIONS_FILE="$DOCS_DIR/src/content/docs/workflow/figures/versions.json"
 
 PRISMA_SRC_DIR="${PRISMA_SRC_DIR:-$(dirname "$DOCS_DIR")}"
 PRISMA_REF="${PRISMA_REF:-main}"

@@ -89,7 +89,7 @@ on future domain updates; check the scope of each future request.
    `node tools/merge-guides.mjs`; do not edit generated page guides directly.
 5. Update the manually maintained [workflow index](../src/content/docs/workflow/workflow.md),
    [assessment method source](./assessment_method.md), or
-   [troubleshooting](../src/content/docs/troubleshooting/troubleshooting.md) when relevant. Avoid
+   [troubleshooting](../src/content/docs/troubleshooting/index.md) when relevant. Avoid
    changing unrelated domain content.
 6. Run `node --test tools/figure-descriptions.test.mjs tools/merge-guides.test.mjs`
    and `node tools/merge-guides.mjs --check`. Verify factual claims against

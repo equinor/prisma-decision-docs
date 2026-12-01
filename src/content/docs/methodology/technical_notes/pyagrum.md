@@ -1,10 +1,6 @@
-<<<<<<<< HEAD:src/content/docs/methodology/pyagrum.md
-# pyagrum
-========
 ---
 title: "pyagrum"
 ---
->>>>>>>> origin/test:src/content/docs/methodology/technical_notes/pyagrum.md
 
 The [pyagrum package](https://pyagrum.readthedocs.io/en/stable/index.html)[^1] is used for solving influence diagrams in prisma-decision. This means it actually deal with [Limited Memory Influence Diagrams (LIMIDs)](./limid.md) and evaluate the optimum policy using the Single Policy Update method based on the Shafer-Shenoy architecture[^2][^3][^4]. 
 
@@ -24,63 +20,63 @@ The diabetes problem, where the order between the urin test and the blood test i
 The domain and information asymmetry cases can be expressed as restrictions on the values of the uncertainty and utility nodes. This means the numerical values in the tables need to express the case (or cases) are not possible.
 For example, a total restriction on an uncertainty node with initial probability
 
-<table style="background-color:#D3D3D3;">
+<table style="background-color:#D3D3D3; color:#111111;">
   <tr>
-    <th style="background-color:#FFFFFF;"></th>
-    <th colspan="2">Diabetes</th>
+    <th style="background-color:#FFFFFF; color:#111111;"></th>
+    <th colspan="2" style="color:#111111;">Diabetes</th>
   </tr>
   <tr>
-    <th>Test result</th>
-    <th>Present</th>
-    <th>Absent</th>
+    <th style="color:#111111;">Test result</th>
+    <th style="color:#111111;">Present</th>
+    <th style="color:#111111;">Absent</th>
   </tr>
   <tr>
-    <th>Positive</th>
-    <td style="background-color:#90EE90;">0.02</td>
-    <td style="background-color:#90EE90;">0.96</td>
+    <th style="color:#111111;">Positive</th>
+    <td style="background-color:#90EE90; color:#111111;">0.02</td>
+    <td style="background-color:#90EE90; color:#111111;">0.96</td>
   </tr>
   <tr>
-    <th>Negative</th>
-    <td style="background-color:#90EE90;">0.98</td>
-    <td style="background-color:#90EE90;">0.04</td>
+    <th style="color:#111111;">Negative</th>
+    <td style="background-color:#90EE90; color:#111111;">0.98</td>
+    <td style="background-color:#90EE90; color:#111111;">0.04</td>
   </tr>
 </table>
 
 can be represented as
 
-<table style="background-color:#D3D3D3;">
+<table style="background-color:#D3D3D3; color:#111111;">
   <tr>
-    <th> Blood test? 
-    <th colspan="2">Yes</th>
-    <th colspan="2">No</th>
+    <th style="color:#111111;"> Blood test? 
+    <th colspan="2" style="color:#111111;">Yes</th>
+    <th colspan="2" style="color:#111111;">No</th>
   </tr>
   <tr>
-    <th>Diabetes</th>
-    <th>Present</th>
-    <th>Absent</th>
-    <th>Present</th>
-    <th>Absent</th>
+    <th style="color:#111111;">Diabetes</th>
+    <th style="color:#111111;">Present</th>
+    <th style="color:#111111;">Absent</th>
+    <th style="color:#111111;">Present</th>
+    <th style="color:#111111;">Absent</th>
   </tr>
   <tr>
-    <td>Positive</td>
-    <td style="background-color:#FAA0A0;">0</td>
-    <td style="background-color:#FAA0A0;">0</td>
-    <td style="background-color:#90EE90;">0.02</td>
-    <td style="background-color:#90EE90;">0.96</td>
+    <td style="color:#111111;">Positive</td>
+    <td style="background-color:#FAA0A0; color:#111111;">0</td>
+    <td style="background-color:#FAA0A0; color:#111111;">0</td>
+    <td style="background-color:#90EE90; color:#111111;">0.02</td>
+    <td style="background-color:#90EE90; color:#111111;">0.96</td>
   </tr>
   <tr>
-    <td>Negative</td>
-    <td style="background-color:#FAA0A0;">0</td>
-    <td style="background-color:#FAA0A0;">0</td>
-    <td style="background-color:#90EE90;">0.98</td>
-    <td style="background-color:#90EE90;">0.04</td>
+    <td style="color:#111111;">Negative</td>
+    <td style="background-color:#FAA0A0; color:#111111;">0</td>
+    <td style="background-color:#FAA0A0; color:#111111;">0</td>
+    <td style="background-color:#90EE90; color:#111111;">0.98</td>
+    <td style="background-color:#90EE90; color:#111111;">0.04</td>
   </tr>
   <tr>
-    <td>NA</td>
-    <td style="background-color:#FAA0A0;">1</td>
-    <td style="background-color:#FAA0A0;">1</td>
-    <td style="background-color:#90EE90;">0</td>
-    <td style="background-color:#90EE90;">0</td>
+    <td style="color:#111111;">NA</td>
+    <td style="background-color:#FAA0A0; color:#111111;">1</td>
+    <td style="background-color:#FAA0A0; color:#111111;">1</td>
+    <td style="background-color:#90EE90; color:#111111;">0</td>
+    <td style="background-color:#90EE90; color:#111111;">0</td>
   </tr>
 </table>
 
@@ -88,67 +84,67 @@ Similarly a partial restriction on a utility node
 with values
 <table>
   <tr>
-    <th style="background-color:#9A9A9A; color:#FFFFFF;">Build decision</th>
-    <th style="background-color:#D3D3D3; color:#555555;">Gain</th>
+    <th style="background-color:#9A9A9A; color:#111111;">Build decision</th>
+    <th style="background-color:#D3D3D3; color:#111111;">Gain</th>
   </tr>
   <tr>
-    <th style="background-color:#9A9A9A; color:#FFFFFF;">None</th>
-    <td style="background-color:#D3D3D3;">0</td>
+    <th style="background-color:#9A9A9A; color:#111111;">None</th>
+    <td style="background-color:#D3D3D3; color:#111111;">0</td>
   </tr>
   <tr>
-    <th style="background-color:#9A9A9A; color:#FFFFFF;">Conventional</th>
-    <td style="background-color:#D3D3D3; ">-1MUSD</td>
+    <th style="background-color:#9A9A9A; color:#111111;">Conventional</th>
+    <td style="background-color:#D3D3D3; color:#111111;">-1MUSD</td>
   </tr>
   <tr>
-    <th style="background-color:#9A9A9A; color:#FFFFFF;">Advanced</th>
-    <td style="background-color:#D3D3D3; ">-5MUSD</td>
+    <th style="background-color:#9A9A9A; color:#111111;">Advanced</th>
+    <td style="background-color:#D3D3D3; color:#111111;">-5MUSD</td>
   </tr>
 </table>
 for which only one value is not possible can be represented as 
 <table>
   <tr>
     <th style="background-color:#666666;color:#FFFFFF;"> Test result
-    <th style="background-color:#9A9A9A; color:#FFFFFF;">Build decision</th>
-    <th style="background-color:#D3D3D3; color:#555555;">Gain</th>
+    <th style="background-color:#9A9A9A; color:#111111;">Build decision</th>
+    <th style="background-color:#D3D3D3; color:#111111;">Gain</th>
   </tr>
   <tr>
-    <th  rowspan="3", style="background-color:#666666; color:#DDDDDD;"> Bad 
-    <th style="background-color:#9A9A9A; color:#FFFFFF;">None</th>
-    <td style="background-color:#D3D3D3;">0</td>
+    <th  rowspan="3", style="background-color:#666666; color:#FFFFFF;"> Bad 
+    <th style="background-color:#9A9A9A; color:#111111;">None</th>
+    <td style="background-color:#D3D3D3; color:#111111;">0</td>
   </tr>
   <tr>
-    <th style="background-color:#9A9A9A; color:#FFFFFF;">Conventional</th>
-    <td style="background-color:#D3D3D3; ">-1MUSD</td>
+    <th style="background-color:#9A9A9A; color:#111111;">Conventional</th>
+    <td style="background-color:#D3D3D3; color:#111111;">-1MUSD</td>
   </tr>
   <tr>
-    <th style="background-color:#9A9A9A; color:#FFFFFF;">Advanced</th>
-    <td style="background-color:#FAA0A0; ">-&infin;MUSD</td>
+    <th style="background-color:#9A9A9A; color:#111111;">Advanced</th>
+    <td style="background-color:#FAA0A0; color:#111111;">-&infin;MUSD</td>
   </tr>
   <tr>
-    <th  rowspan="3", style="background-color:#666666; color:#DDDDDD;"> Good 
-    <th style="background-color:#9A9A9A; color:#FFFFFF;">None</th>
-    <td style="background-color:#D3D3D3;">0</td>
+    <th  rowspan="3", style="background-color:#666666; color:#FFFFFF;"> Good 
+    <th style="background-color:#9A9A9A; color:#111111;">None</th>
+    <td style="background-color:#D3D3D3; color:#111111;">0</td>
   </tr>
   <tr>
-    <th style="background-color:#9A9A9A; color:#FFFFFF;">Conventional</th>
-    <td style="background-color:#D3D3D3; ">-1MUSD</td>
+    <th style="background-color:#9A9A9A; color:#111111;">Conventional</th>
+    <td style="background-color:#D3D3D3; color:#111111;">-1MUSD</td>
   </tr>
   <tr>
-    <th style="background-color:#9A9A9A; color:#FFFFFF;">Advanced</th>
-    <td style="background-color:#D3D3D3; ">-5MUSD</td>
+    <th style="background-color:#9A9A9A; color:#111111;">Advanced</th>
+    <td style="background-color:#D3D3D3; color:#111111;">-5MUSD</td>
   </tr>
   <tr>
-    <th  rowspan="3", style="background-color:#666666; color:#DDDDDD;"> Excellent 
-    <th style="background-color:#9A9A9A; color:#FFFFFF;">None</th>
-    <td style="background-color:#D3D3D3;">0</td>
+    <th  rowspan="3", style="background-color:#666666; color:#FFFFFF;"> Excellent 
+    <th style="background-color:#9A9A9A; color:#111111;">None</th>
+    <td style="background-color:#D3D3D3; color:#111111;">0</td>
   </tr>
   <tr>
-    <th style="background-color:#9A9A9A; color:#FFFFFF;">Conventional</th>
-    <td style="background-color:#D3D3D3; ">-1MUSD</td>
+    <th style="background-color:#9A9A9A; color:#111111;">Conventional</th>
+    <td style="background-color:#D3D3D3; color:#111111;">-1MUSD</td>
   </tr>
   <tr>
-    <th style="background-color:#9A9A9A; color:#FFFFFF;">Advanced</th>
-    <td style="background-color:#D3D3D3; ">-5MUSD</td>
+    <th style="background-color:#9A9A9A; color:#111111;">Advanced</th>
+    <td style="background-color:#D3D3D3; color:#111111;">-5MUSD</td>
   </tr>
 </table>
 
@@ -164,31 +160,13 @@ It is not currently possible to force decisions or evidences
 pyagrum returns the maximum expected value (MEU) and the standard deviation of the utility. This is computed by summing the MEU and standard deviation for each decision nodes. While this is correct for the MEU, it is only correct for the standard deviation when the variables are independent. This is the case, for example, for the used car buyer problem where the maintenance costs and the total reward are dependent of each other as they will be both impacted by the type of contract. prisma-decision thus only returns the MEU.
 :::
 
-<<<<<<<< HEAD:src/content/docs/methodology/pyagrum.md
-> [!WARNING]
-> It is not currently possible to force decisions or evidences
-
-
-> [!NOTE]
-> pyagrum returns the maximum expected value (MEU) and the standard deviation of the utility. This is computed by summing the MEU and standard deviation for each decision nodes. While this is correct for the MEU, it is only correct for the standard deviation when the variables are independent. This is the case, for example, for the used car buyer problem where the maintenance costs and the total reward are dependent of each other as they will be both impacted by the type of contract. prisma-decision thus only returns the MEU.
-
-
-
-========
->>>>>>>> origin/test:src/content/docs/methodology/technical_notes/pyagrum.md
 ## See also
 
 - [Influence diagram](./influence_diagram.md)
 - [LIMID](./limid.md)
   
 
-<<<<<<<< HEAD:src/content/docs/methodology/pyagrum.md
-
 ## References
-
-========
-## References
->>>>>>>> origin/test:src/content/docs/methodology/technical_notes/pyagrum.md
 
 [^1]: Ducamp, G., Gonzales, C., Wuillemin, P.-H. (2020) *aGrUM/pyAgrum : a Toolbox to Build Models and Algorithms for Probabilistic Graphical Models in Python*. International Conference on Probabilistic Graphical Models, Skørping, Denmark. [@HAL](https://hal.science/hal-03135721v1)
 

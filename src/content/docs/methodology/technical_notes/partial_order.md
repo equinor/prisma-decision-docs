@@ -1,10 +1,6 @@
-<<<<<<<< HEAD:src/content/docs/methodology/partial_order.md
-# Partial order
-========
 ---
 title: "Partial order"
 ---
->>>>>>>> origin/test:src/content/docs/methodology/technical_notes/partial_order.md
 
 ## Definition
 
@@ -63,10 +59,6 @@ $$
 T \preceq R \preceq A \preceq O
 $$  
 
-<<<<<<<< HEAD:src/content/docs/methodology/partial_order.md
-
-========
->>>>>>>> origin/test:src/content/docs/methodology/technical_notes/partial_order.md
 ## See also
 - [Influence diagram](./influence_diagram.md)
 - [Asymmetry in decision problems](./asymmetry.md)
@@ -74,10 +66,6 @@ $$
 - [Decision tree](./decision_tree.md)
 - Junction tree
 
-<<<<<<<< HEAD:src/content/docs/methodology/partial_order.md
-
-========
->>>>>>>> origin/test:src/content/docs/methodology/technical_notes/partial_order.md
 ## References
 
 [^1]: Shachter, Ross. (1990). An Ordered Examination of Influence Diagrams. Networks. 20. 535 - 563. 10.1002/net.3230200505.

@@ -104,7 +104,7 @@ source files under `src/content/docs/workflow/figures/`, not the output copies.
 ## Merging page guides
 
 ```bash
-node tools/merge-guides.mjs          # rebuild the 12 page guides under src/content/docs/workflow/
+node tools/merge-guides.mjs          # rebuild the 12 page guides under src/content/docs/workflow/pages/
 node tools/merge-guides.mjs --check  # fail if a guide differs from its sources
 ```
 
@@ -113,9 +113,12 @@ order of figures. The order follows user tasks, not capture order or filenames.
 Edit the figure sidecars to change the individual descriptions. Do not edit the
 generated page guides directly: merging replaces them.
 
-The merger preserves the source fragments, adjusts heading levels, rebases image
-links for the page guides, and adds previous/next navigation. It fails on missing,
-duplicate, or unmerged figure fragments. It needs no running app or API.
+The order of guides in `guides.mjs` also sets their sidebar order. Keep it in
+sync with the page links in `workflow/workflow.md`; the tests check this.
+
+The merger preserves the source fragments, adjusts heading levels, and rebases image
+links for the page guides. It fails on missing, duplicate, or unmerged figure
+fragments. It needs no running app or API.
 
 [`src/content/docs/workflow/workflow.md`](../src/content/docs/workflow/workflow.md) is the manually maintained process
 index. The [assessment method](./assessment_method.md) is merged into the

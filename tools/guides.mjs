@@ -129,7 +129,7 @@ export const guides = [
 	{
 		page: 'influence_diagram',
 		title: 'Influence diagram',
-		intro: 'Structure the decision model using decisions, uncertainties, utilities, and their relationships. In Prisma, the influence diagram is a [LIMID](../../methodology/limid.md), solved with the Single Policy Update method using [pyAgrum](../../methodology/pyagrum.md). See [how to set arcs](../../methodology/influence_diagram.md#building-a-diagram-deciding-where-the-arcs-go) for guidance on relationships, information timing, and input checks. Inspect model inputs before interpreting calculated results. See the [references](../../methodology/_references.md) for sources cited across the methodology notes and open-access links.',
+		intro: 'Structure the decision model using decisions, uncertainties, utilities, and their relationships. In Prisma, the influence diagram is a [LIMID](../../methodology/technical_notes/limid.md), solved with the Single Policy Update method using [pyAgrum](../../methodology/technical_notes/pyagrum.md). See [how to set arcs](../../methodology/technical_notes/influence_diagram.md#building-a-diagram-deciding-where-the-arcs-go) for guidance on relationships, information timing, and input checks. Inspect model inputs before interpreting calculated results. See the [references](../../methodology/technical_notes/references.md) for sources cited across the methodology notes and open-access links.',
 		sections: [
 			{ title: 'Overview and navigation', figures: ['button - Influence Diagram', 'page - Influence diagram'] },
 			{ title: 'Choose how to work with the diagram', figures: [
@@ -153,7 +153,7 @@ export const guides = [
 	{
 		page: 'decision_tree',
 		title: 'Decision tree',
-		intro: 'Explore the model as sequences of decisions and uncertain outcomes. Expand only the branches needed to follow a path or check a calculation. See [Decision trees](../../methodology/decision_tree.md) for interpreting branches, policies, and expected values.',
+		intro: 'Explore the model as sequences of decisions and uncertain outcomes. Expand only the branches needed to follow a path or check a calculation. See [Decision trees](../../methodology/technical_notes/decision_tree.md) for interpreting branches, policies, and expected values.',
 		sections: [
 			{ title: 'Choose the tree view', figures: [
 				'button - Decision Tree', 'popup - Decision Tree', 'page - Decision tree',
@@ -195,7 +195,7 @@ export const guides = [
 	{
 		page: 'assessments',
 		title: 'Assessments',
-		intro: 'Assess decision quality before the outcome is known. Discuss the six elements, calibrate scores, and use Prisma to collect and review the team\'s assessments. For an overview of the six elements, see [Decision quality](../../methodology/decision_quality.md). Repeat assessments as the decision work progresses, not only at the end.',
+		intro: 'Assess decision quality before the outcome is known. Discuss the six elements, calibrate scores, and use Prisma to collect and review the team\'s assessments. For an overview of the six elements, see [Decision quality](../../methodology/technical_notes/decision_quality.md). Repeat assessments as the decision work progresses, not only at the end.',
 		sections: [
 			{ title: 'Assessment method', contentFile: './assessment_method.md', figures: [] },
 			{ title: 'Using assessments in Prisma', figures: ['button - evaluation', 'page - Assessments'] },

@@ -23,6 +23,13 @@ test('merged guides and the process index have working local links', async () =>
 			? path.join(workflow, file)
 			: path.join(workflow, 'pages', file);
 		const content = await readFile(fullPath, 'utf8');
+		if (file !== 'workflow.md') {
+			const guide = guides.find(guide => (guide.file ?? `${guide.page}.md`) === file);
+			const order = guides.indexOf(guide) + 2;
+			assert.ok(content.startsWith(`---\ntitle: ${JSON.stringify(guide.title)}\nsidebar:\n  order: ${order}\n---\n`), file);
+			assert.doesNotMatch(content, /^# /m, file);
+			assert.doesNotMatch(content, /^\[(?:Previous: |Next: |Workflow\])/m, file);
+		}
 		const links = new Set();
 		const pageLinks = [];
 		let images = 0;

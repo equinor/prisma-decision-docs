@@ -4,9 +4,10 @@ Each screenshot has a Markdown sidecar in the same page folder:
 
 ```text
 src/content/docs/workflow/
-  README.md                          # Process index linking all page guides
-  project_information.md             # Page guide
-  assessments.md                     # Assessment method and Prisma guide
+  workflow.md                        # Process index linking all page guides
+  pages/
+    project_information.md           # Generated page guide
+    assessments.md                   # Generated assessment guide
   figures/
     project_information/
       button - Download.png
@@ -21,7 +22,9 @@ src/content/docs/workflow/
 
 The Markdown files are the editable source of figure descriptions. Keep the
 basename identical to the PNG, including spaces and capitalization. Each fragment
-contains a heading, a short action-oriented description, and an image link:
+contains a heading, a short action-oriented description, and an image link.
+For example, this fragment describes creating a decision-analysis issue in
+Prisma, not a GitHub issue:
 
 ```markdown
 ## Create an issue
@@ -44,7 +47,7 @@ See the [tooling guide](../../../../../tools/README.md) for capture and validati
 ## Composition
 
 1. **Figure fragments** here describe individual controls, dialogs, and page states.
-2. **Page guides** under `src/content/docs/workflow/` select and order those fragments into tasks.
+2. **Page guides** under `src/content/docs/workflow/pages/` combine those fragments into tasks.
    The merger adjusts headings and rebases image paths to the destination document.
 3. **Process index** at [workflow.md](../workflow.md) links the page guides
    in the decision workflow, allowing the process to be revisited iteratively.

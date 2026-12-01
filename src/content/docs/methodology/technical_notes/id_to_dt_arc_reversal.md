@@ -1,10 +1,6 @@
-<<<<<<<< HEAD:src/content/docs/methodology/id_to_dt_arc_reversal.md
-# Arc reversal in ID to DT conversion
-========
 ---
 title: "Arc reversal in ID to DT conversion"
 ---
->>>>>>>> origin/test:src/content/docs/methodology/technical_notes/id_to_dt_arc_reversal.md
 
 ## Theoretical considerations
 
@@ -20,8 +16,7 @@ A decision-tree network is a network for which every node with a path to a decis
 Converting an influence diagram into a decision-tree network requires reversing arcs [^1][^2]. 
 An arrow joining two nodes in an influence diagram may be reversed provided that all probability assignments are based on the same set of information. Thus, the first step in this reversal is to assure that these nodes have a common information state. 
 
-Reversing an arc between 2 chance nodes in an ID $X\rightarrow Y$ to $Y\rightarrow X$, is equivalent to applying the Bayes' theorem
-Converting an influence diagram into a decision-tree network requires reversing arcs [^1][^2]. Reversing an arc between 2 chance nodes in an ID $X\rightarrow Y$ to $Y\rightarrow X$, is equivalent to applying the Bayes' theorem
+Reversing an arc between 2 chance nodes in an ID $X\rightarrow Y$ to $Y\rightarrow X$ is equivalent to applying Bayes' theorem:
 
 $$
 P(Y \mid X) = \frac{P(Y)}{P(X)}P(X \mid Y).
@@ -105,10 +100,6 @@ arc.
 
 A decision window contains the chance nodes observed for the first time between two consecutive decisions (see [Partial order](./partial_order.md)).
 
-<<<<<<<< HEAD:src/content/docs/methodology/id_to_dt_arc_reversal.md
-
-========
->>>>>>>> origin/test:src/content/docs/methodology/technical_notes/id_to_dt_arc_reversal.md
 ## Example
 
 Let's consider the used car buyer problem represented on the Figure below.
@@ -246,19 +237,11 @@ In that case, we have the same partial order, but $R$ points to the chance node 
 
 It is worth noticing that one of the advantages of influence diagrams (ID) to decision trees (DT) is that probabilities can be entered as observed. For example, we can naturally model the causality or the way conditional probabilities are measured, as for example, observing symptoms given the possible prevalence of a disease. The DT may use the reciprocal conditional probability and the brute-force conversion by computing the joint may be intractable in problems that have many chance variables [^3].
 
-<<<<<<<< HEAD:src/content/docs/methodology/id_to_dt_arc_reversal.md
-
-========
->>>>>>>> origin/test:src/content/docs/methodology/technical_notes/id_to_dt_arc_reversal.md
 ## See also
 - [Influence diagram](./influence_diagram.md)
 - [Decision tree](./decision_tree.md)
 - [Partial order](./partial_order.md)
 
-<<<<<<<< HEAD:src/content/docs/methodology/id_to_dt_arc_reversal.md
-
-========
->>>>>>>> origin/test:src/content/docs/methodology/technical_notes/id_to_dt_arc_reversal.md
 ## References
 
 [^1]: Howard, Ronald A., and Matheson, James E. (2005) *Influence Diagrams*. Decision Analysis 2(3):127-143.

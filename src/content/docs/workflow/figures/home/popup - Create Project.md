@@ -4,5 +4,6 @@ Enter a descriptive project name in the creation form, using a distinguishing qu
 
 ![Empty Create Project form](<./popup - Create Project.png>)
 
-> [!WARNING]
-> Project names are not unique. Make sure to have an explicit name!
+:::caution
+Project names are not unique. Make sure to have an explicit name!
+:::

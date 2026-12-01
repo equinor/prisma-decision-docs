@@ -4,6 +4,7 @@ description: The decision analysis concepts and methods that prisma-decision bui
 sidebar:
   label: Overview
   order: 0
+  hidden: true
 ---
 
 This section describes the decision analysis methodology that prisma-decision

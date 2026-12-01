@@ -52,10 +52,10 @@ export default defineConfig({
 				starlightSidebarTopics([
 					{
 						label: 'Methodology',
-						link: '/methodology/',
+						link: '/methodology/technical_notes/',
 						icon: 'open-book',
 						items: [
-							{ label: 'Overview', slug: 'methodology' },
+							{ label: 'Overview', slug: 'methodology/technical_notes' },
 							{ label: 'DA/DQ', items: [{ autogenerate: { directory: 'methodology/da_dq' } }] },
 							{
 								label: 'Technical notes',

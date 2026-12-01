@@ -141,8 +141,8 @@ Examples include value versus safety, service quality, or schedule; cost versus 
 - Is the recommendation supported by the analysis and robust to important assumptions?
 
 Influence diagrams and decision trees can help make the reasoning clear. See
-[Influence diagrams](../../methodology/influence_diagram.md) and
-[Decision trees](../../methodology/decision_tree.md).
+[Influence diagrams](../../methodology/technical_notes/influence_diagram.md) and
+[Decision trees](../../methodology/technical_notes/decision_tree.md).
 
 **Discussion prompts:**
 - How did we arrive at this conclusion?
@@ -185,5 +185,5 @@ Decision analysis is iterative. Involving decision-makers in framing the problem
 | 4 | Stakeholders are committed and resources have been identified. |
 | 5 | Ownership, alignment, and execution readiness are strong. |
 
-For related concepts, see [Decision analysis](../../methodology/decision_analysis.md)
-and [Decision roles](../../methodology/decision_roles.md).
+For related concepts, see [Decision analysis](../../methodology/technical_notes/decision_analysis.md)
+and [Decision roles](../../methodology/technical_notes/decision_roles.md).

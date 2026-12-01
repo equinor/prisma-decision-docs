@@ -108,9 +108,12 @@ Requirements: [Node.js](https://nodejs.org/) 22.23 or later (see [`.nvmrc`](./.n
    - **Callouts** use Starlight asides: `:::note`, `:::tip`, `:::caution`, `:::danger`, closed with `:::`.
    - **References** use Markdown footnotes (`[^1]`) under a `## References` heading.
 
-4. The new page appears automatically in its section of the sidebar (sorted alphabetically by title). To control the position, add `sidebar: { order: N }` to the frontmatter. For technical notes, also add a link to the list in [`technical_notes/README.md`](./src/content/docs/methodology/technical_notes/README.md). `README.md` files document a folder on GitHub only and are not published on the site.
+4. The new page appears automatically in its section of the sidebar (sorted alphabetically by title unless ordered). To control the position, add `sidebar: { order: N }` to the frontmatter. Generated workflow guides use the order in [`tools/guides.mjs`](./tools/guides.mjs). For technical notes, also add a link to the list in [`technical_notes/_technical_notes.md`](./src/content/docs/methodology/technical_notes/_technical_notes.md). `README.md` files document a folder on GitHub only and are not published on the site.
 
-5. Preview the page with `npm run dev`, then commit and open a pull request. The [deploy workflow](./.github/workflows/deploy.yml) builds the site for every pull request and publishes it to https://equinor.github.io/prisma-decision-docs/ once the change is merged to `main
+   Workflow figure descriptions under [`workflow/figures/`](./src/content/docs/workflow/figures/) are source fragments, not pages. The guides in `workflow/pages/` are generated with frontmatter by `node tools/merge-guides.mjs`; edit [`tools/guides.mjs`](./tools/guides.mjs) and the figure descriptions, then regenerate them.
+
+5. Preview the page with `npm run dev`, then commit and open a pull request. The [deploy workflow](./.github/workflows/deploy.yml) builds the site for every pull request and publishes it to https://equinor.github.io/prisma-decision-docs/ once the change is merged to `main`.
+
 Each top-level section (Methodology, Workflow, Troubleshooting) has its own sidebar, powered by the [starlight-sidebar-topics](https://starlight-sidebar-topics.netlify.app/) plugin: only the navigation of the current section is shown, with a switcher at the top of the sidebar. The sections and their sidebar groups are defined in the `starlightSidebarTopics([...])` call in [`astro.config.mjs`](./astro.config.mjs). A new top-level section is added by creating a sub-folder of `src/content/docs/` with an `index.md` and adding a matching topic there.
 
 ### Theme

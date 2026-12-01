@@ -4,5 +4,6 @@ Use the influence diagram to represent decisions, uncertainties, utilities, and 
 
 ![Influence diagram page](<./page - Influence diagram.png>)
 
-> [!WARNING]
-> An arrow on an influence diagram only means a possible relationship. The absence of an arrow means no possible direct relationship. Therefore, an absence of arrow is a stronger message than the presence of one.
+:::caution
+An arrow on an influence diagram only means a possible relationship. The absence of an arrow means no possible direct relationship. Therefore, an absence of arrow is a stronger message than the presence of one.
+:::
