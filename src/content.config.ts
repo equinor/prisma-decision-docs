@@ -4,11 +4,10 @@ import { docsSchema } from '@astrojs/starlight/schema';
 
 export const collections = {
 	docs: defineCollection({
-		// Same as Starlight's docsLoader, but additionally ignores README.md files,
-		// which document a folder on GitHub without becoming pages of the site.
+		// README files and workflow figure descriptions are not site pages.
 		loader: glob({
 			base: './src/content/docs',
-			pattern: ['**/[^_]*.{md,mdx}', '!**/README.md'],
+			pattern: ['**/[^_]*.{md,mdx}', '!**/README.md', '!workflow/figures/**'],
 		}),
 		schema: docsSchema(),
 	}),
