@@ -1,10 +1,27 @@
 ---
 import { Image } from 'astro:assets';
 import DraftContentNotice from '@astrojs/starlight/components/DraftContentNotice.astro';
-import { LinkButton } from '@astrojs/starlight/components';
+import { Icon } from '@astrojs/starlight/components';
+import ActionButton from './HeroActionButton.astro';
 
 const { data } = Astro.locals.starlightRoute.entry;
 const { title = data.title, tagline, image, actions = [] } = data.hero || {};
+
+type HeroAction = (typeof actions)[number];
+
+// Actions tagged with this class render in a full-width row below the hero, next to the "Citing" button.
+const FOOTER_ACTION_CLASS = 'hero-footer-action';
+const isFooterAction = (action: HeroAction) =>
+	String(action.attrs?.class ?? '').split(/\s+/).includes(FOOTER_ACTION_CLASS);
+const mainActions = actions.filter((action) => !isFooterAction(action));
+const footerActions = actions.filter(isFooterAction);
+
+// Reference for the paper describing the method; copied to the clipboard by the "Citing" button.
+const citation =
+	'R. Hanea, T. Muller, M. Alerini, M. Bellout and D. Chitan, ' +
+	'“Structured Decision Analysis for Complex Decisions: Insights from Pilot Studies”, ' +
+	'in Proceedings of the 20th European Conference on the Mathematics of Geological Reservoirs (ECMOR 2026), ' +
+	'(Porto, Portugal), pp. 1–16, Sep 2026. https://doi.org/10.3997/2214-4609.202637015';
 
 const imageAttrs = {
 	loading: 'eager' as const,
@@ -46,24 +63,74 @@ if (image) {
 			{data.draft && <DraftContentNotice />}
 			{tagline && <div class="tagline" set:html={tagline} />}
 		</div>
-		{actions.length > 0 && (
+		{mainActions.length > 0 && (
 			<div class="sl-flex actions">
-				{actions.map(
-					({ attrs: { class: className, ...attrs } = {}, icon, link: href, text, variant }) => (
-						<LinkButton {href} {variant} icon={icon?.name} class:list={[className]} {...attrs}>
-							{href === 'https://prisma-demo.equinor.com/' ? (
-								<>Checkout the <em>demo version</em> of Prisma</>
-							) : (
-								text
-							)}
-							{icon?.html && <Fragment set:html={icon.html} />}
-						</LinkButton>
-					),
-				)}
+				{mainActions.map((action) => <ActionButton {action} />)}
 			</div>
 		)}
 	</div>
+	{actions.length > 0 && (
+		<div class="sl-flex actions footer-actions">
+			{footerActions.map((action) => <ActionButton {action} />)}
+			<button
+				type="button"
+				class="sl-link-button not-content minimal cite-button"
+				data-citation={citation}
+				title="Copy the citation for the paper describing the Prisma method"
+			>
+				<span class="cite-label" aria-live="polite">Citing</span>
+				<span class="cite-icon cite-icon-idle"><Icon name="document" size="1.5rem" /></span>
+				<span class="cite-icon cite-icon-copied"><Icon name="approve-check" size="1.5rem" /></span>
+			</button>
+		</div>
+	)}
 </div>
+
+<script>
+	const RESET_DELAY_MS = 2000;
+
+	async function copyText(text: string): Promise<boolean> {
+		try {
+			await navigator.clipboard.writeText(text);
+			return true;
+		} catch {
+			// Fallback for insecure contexts or browsers without the async clipboard API.
+			const textarea = document.createElement('textarea');
+			textarea.value = text;
+			textarea.setAttribute('readonly', '');
+			textarea.style.position = 'fixed';
+			textarea.style.opacity = '0';
+			document.body.append(textarea);
+			textarea.select();
+			let ok = false;
+			try {
+				ok = document.execCommand('copy');
+			} catch {
+				ok = false;
+			}
+			textarea.remove();
+			return ok;
+		}
+	}
+
+	for (const button of document.querySelectorAll<HTMLButtonElement>('.cite-button')) {
+		const label = button.querySelector<HTMLElement>('.cite-label');
+		if (!label) continue;
+		const idleText = label.textContent;
+		let resetTimer: ReturnType<typeof setTimeout> | undefined;
+
+		button.addEventListener('click', async () => {
+			const copied = await copyText(button.dataset.citation ?? '');
+			label.textContent = copied ? 'Copied' : 'Copy failed';
+			button.classList.toggle('copied', copied);
+			clearTimeout(resetTimer);
+			resetTimer = setTimeout(() => {
+				label.textContent = idleText;
+				button.classList.remove('copied');
+			}, RESET_DELAY_MS);
+		});
+	}
+</script>
 
 <style>
 	@layer starlight.core {
@@ -117,10 +184,45 @@ if (image) {
 			justify-content: center;
 		}
 
+		/* Full-width row below the hero so the "Citing" button can sit at the page's right edge. */
+		.footer-actions {
+			grid-column: 1 / -1;
+		}
+
+		/* Mirror the base styles of Starlight's LinkButton, which are scoped to that component. */
+		.cite-button {
+			align-items: center;
+			border: 1px solid transparent;
+			border-radius: 999rem;
+			display: inline-flex;
+			font: inherit;
+			font-size: var(--sl-text-sm);
+			gap: 0.5em;
+			line-height: 1.1875;
+			outline-offset: 0.25rem;
+			padding: 0.4375rem 1.125rem;
+			background: none;
+			cursor: pointer;
+			margin-inline-start: auto;
+		}
+
+		.cite-icon {
+			display: inline-flex;
+		}
+
+		.cite-button .cite-icon-copied,
+		.cite-button.copied .cite-icon-idle {
+			display: none;
+		}
+
+		.cite-button.copied .cite-icon-copied {
+			display: inline-flex;
+		}
+
 		@media (min-width: 50rem) {
 			.hero {
 				grid-template-columns: 7fr 4fr;
-				gap: 3%;
+				gap: 1rem 3%;
 				padding-block: clamp(2.5rem, calc(1rem + 10vmin), 10rem);
 			}
 
@@ -128,6 +230,10 @@ if (image) {
 			.hero > .hero-html {
 				order: 2;
 				width: min(100%, 25rem);
+			}
+
+			.footer-actions {
+				order: 3;
 			}
 
 			.stack {
@@ -140,6 +246,11 @@ if (image) {
 
 			.actions {
 				justify-content: flex-start;
+			}
+
+			.cite-button {
+				font-size: var(--sl-text-base);
+				padding: 0.9375rem 1.25rem;
 			}
 		}
 	}
