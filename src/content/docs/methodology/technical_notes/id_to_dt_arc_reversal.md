@@ -102,11 +102,11 @@ A decision window contains the chance nodes observed for the first time between 
 
 ## Example
 
-Let's consider the used car buyer problem represented on the Figure below.
+Let's consider the oil wildcatter case represented on the Figure below.
 
-![Influence diagram of the used car buyer problem](./figures/used_car_buyer.png)
+![Influence diagram of the oil wildcatter case](./figures/oil_wildcatter.png)
 
-*Influence diagram of the used car buyer problem. T is the decision of testing or not, A is the decision of purchasing, R is the result of the test, O is the initial state of the car, and V<sub>1</sub>, V<sub>2</sub>, and V<sub>3</sub> are the cost of the test, the profit of the car and the maintenance costs.*
+*Influence diagram of the oil wildcatter case. S is the decision of shooting seismic or not, D is the decision of drilling or not, R is the result of the seismic test, O is the prior knowledge on the oil content, and V<sub>1</sub> and V<sub>2</sub> are the cost of the test and the revenues of the eventual oil production.*
 
 The decisions windows are
 
@@ -120,7 +120,7 @@ $$
 T \preceq R \preceq A \preceq O
 $$  
 
-In the influence diagram, there is an arc from the state of the car, $O$, and the test results, $R$. $R$ is found in an earlier decision window than $O$, and the arc from $O \rightarrow R$ needs to be reversed when converting to a DT (meaning applying the Bayes' theorem).
+In the influence diagram, there is an arc from the oil content, $O$, and the test results, $R$. $R$ is found in an earlier decision window than $O$, and the arc from $O \rightarrow R$ needs to be reversed when converting to a DT (meaning applying the Bayes' theorem).
 
 We have (for example)
 
@@ -227,11 +227,11 @@ and
 
 **Remarks:**
 
-In the influence diagram above, there is a path from the state of the car, $O$ to the purchase decision, $A$, while $O$ is *not* observed at the time of $A$. This influence diagram is thus not a decision tree network. If we would have modelled the used car buyer problem with an arc $R \rightarrow O$ (thus deducing the possible state of the car from the test results), it would then be the equivalent decision tree network to the influence diagram shown above.
+In the influence diagram above, there is a path from the oil content, $O$, to the drilling decision, $D$, while $O$ is *not* observed at the time of $D$. This influence diagram is thus not a decision tree network. If we would have modelled the oil wildcatter case with an arc $R \rightarrow O$ (thus deducing the possible oil content from the test results), it would then be the equivalent decision tree network to the influence diagram shown above.
 
-![Decision tree network of the used car buyer problem](./figures/used_car_buyer_reversed.png)
+![Decision tree network of the oil wildcatter case](./figures/oil_wildcatter_arc_resersal.png)
 
-*Decision tree network of the used car buyer problem. T is the decision of testing or not, A is the decision of purchasing, R is the result of the test, O is the initial state of the car, and V<sub>1</sub>, V<sub>2</sub>, and V<sub>3</sub> are the cost of the test, the profit of the car and the maintenance costs.*
+*Decision tree network of the oil wildcatter case. S is the decision of shooting seismic or not, D is the decision of purchasing, R is the result of the test, O is the oil content, and V<sub>1</sub> and V<sub>2</sub> are the cost of the test and the revenues of the eventual production.*
 
 In that case, we have the same partial order, but $R$ points to the chance node $O$ which is _not_ in an earlier decision window. Therefore, no arc reversal has to be done.
 

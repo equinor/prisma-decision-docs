@@ -156,9 +156,6 @@ It is not currently possible to use the `addNoForgettingAssumption` method, as n
 It is not currently possible to force decisions or evidences
 :::
 
-:::note
-pyagrum returns the maximum expected value (MEU) and the standard deviation of the utility. This is computed by summing the MEU and standard deviation for each decision nodes. While this is correct for the MEU, it is only correct for the standard deviation when the variables are independent. This is the case, for example, for the used car buyer problem where the maintenance costs and the total reward are dependent of each other as they will be both impacted by the type of contract. prisma-decision thus only returns the MEU.
-:::
 
 ## See also
 
