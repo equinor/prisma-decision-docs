@@ -229,7 +229,7 @@ and
 
 In the influence diagram above, there is a path from the oil content, $O$, to the drilling decision, $D$, while $O$ is *not* observed at the time of $D$. This influence diagram is thus not a decision tree network. If we would have modelled the oil wildcatter case with an arc $R \rightarrow O$ (thus deducing the possible oil content from the test results), it would then be the equivalent decision tree network to the influence diagram shown above.
 
-![Decision tree network of the oil wildcatter case](./figures/oil_wildcatter_arc_resersal.png)
+![Decision tree network of the oil wildcatter case](./figures/oil_wildcatter_arc_reversal.png)
 
 *Decision tree network of the oil wildcatter case. S is the decision of shooting seismic or not, D is the decision of purchasing, R is the result of the test, O is the oil content, and V<sub>1</sub> and V<sub>2</sub> are the cost of the test and the revenues of the eventual production.*
 
