@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import test from 'node:test';
 import { guides } from './guides.mjs';
 import { pages } from './pages.mjs';
+import { reviewPages } from './review-scope.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const workflow = fileURLToPath(new URL('../src/content/docs/workflow/', import.meta.url));
@@ -53,6 +54,7 @@ test('merged guides and the process index have working local links', async () =>
 			continue;
 		}
 		const guide = guides.find(guide => (guide.file ?? `${guide.page}.md`) === file);
-		assert.equal(images, guide.sections.reduce((sum, section) => sum + section.figures.length, 0), file);
+		const inScope = reviewPages === null || reviewPages.includes(guide.page);
+		assert.equal(images, inScope ? guide.sections.reduce((sum, section) => sum + section.figures.length, 0) : 0, file);
 	}
 });

@@ -4,6 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { guides } from './guides.mjs';
 import { pages } from './pages.mjs';
+import { reviewPages } from './review-scope.mjs';
 
 const workflow = fileURLToPath(new URL('../src/content/docs/workflow/', import.meta.url));
 const output = path.join(workflow, 'pages');
@@ -12,6 +13,13 @@ const filename = guide => guide.file ?? `${guide.page}.md`;
 const rendered = [];
 
 for (const [index, guide] of guides.entries()) {
+	if (reviewPages !== null && !reviewPages.includes(guide.page)) {
+		rendered.push({
+			file: path.join(output, filename(guide)),
+			content: `---\ntitle: ${JSON.stringify(guide.title)}\nsidebar:\n  order: ${index + 2}\n---\n\nThis page is assigned to another review branch.\n`,
+		});
+		continue;
+	}
 	const page = pages.find(page => page.folder === guide.page);
 	if (!page) throw new Error(`Unknown guide page: ${guide.page}`);
 	const figureFolder = page.figureFolder ?? page.folder;
