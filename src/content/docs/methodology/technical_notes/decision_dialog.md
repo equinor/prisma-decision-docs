@@ -1,4 +1,0 @@
----
-title: Decision dialog
----
-

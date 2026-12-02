@@ -15,3 +15,4 @@ builds on. It is organised in two parts:
 - **Technical notes** — focused notes on the
   concepts, models and algorithms used by prisma-decision: influence diagrams,
   decision trees, partial orders, arc reversal, the pyagrum solver, and more.
+  *These notes will be added progressively.*
