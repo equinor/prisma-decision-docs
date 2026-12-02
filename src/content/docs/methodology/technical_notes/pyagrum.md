@@ -152,10 +152,6 @@ for which only one value is not possible can be represented as
 It is not currently possible to use the `addNoForgettingAssumption` method, as not exposed in the frontend. Thus only LIMIDs can be currently solved.
 :::
 
-:::caution
-It is not currently possible to force decisions or evidences
-:::
-
 
 ## See also
 
