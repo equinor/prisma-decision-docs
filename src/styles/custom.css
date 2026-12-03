@@ -72,6 +72,11 @@
 	flex-basis: 100%;
 }
 
+/* Push the "Citing" link to the far right of the footer action row. */
+.hero .footer-actions > .hero-cite-action {
+	margin-inline-start: auto;
+}
+
 /* Place only the Equinor star before GitHub in the site heading. */
 .right-group > .social-icons::before {
 	content: '';
