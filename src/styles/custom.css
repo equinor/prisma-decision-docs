@@ -72,9 +72,21 @@
 	flex-basis: 100%;
 }
 
-/* Push the "Citing" link to the far right of the footer action row. */
-.hero .footer-actions > .hero-cite-action {
-	margin-inline-start: auto;
+/* Buttons under the citation on the landing page. */
+.cite-buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+}
+
+.sl-markdown-content .cite-buttons .sl-link-button {
+	margin: 0;
+	text-decoration: none;
+}
+
+/* No anchor-link icon beside the "Citing" heading. */
+.sl-markdown-content .sl-heading-wrapper:has(> #citing) > .sl-anchor-link {
+	display: none;
 }
 
 /* Place only the Equinor star before GitHub in the site heading. */

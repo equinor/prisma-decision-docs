@@ -27,15 +27,9 @@ hero:
       variant: minimal
       attrs:
         class: hero-footer-action
-    - text: Citing
-      link: ./cite/
-      icon: document
-      variant: minimal
-      attrs:
-        class: hero-footer-action hero-cite-action
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+import { Card, CardGrid, LinkButton } from '@astrojs/starlight/components';
 
 > "A decision is a choice between two or more alternatives that involves an irrevocable allocation of resources."[^1]
 
@@ -73,6 +67,17 @@ Decision analysis can be seen as a dialogue between the [decision makers and the
 		A [frontend](https://github.com/equinor/prisma-decision-web) for framing, structuring and evaluating decision models, and a [backend](https://github.com/equinor/prisma-decision-api) storing decision data and running computations.
 	</Card>
 </CardGrid>
+
+## Citing
+
+To cite prisma-decision please use the following publication:
+
+R. Hanea, T. Muller, M. Alerini, M. Bellout and D. Chitan, “Structured Decision Analysis for Complex Decisions: Insights from Pilot Studies”, in Proceedings of the 20th European Conference on the Mathematics of Geological Reservoirs (ECMOR 2026), (Porto, Portugal), pp. 1–16, Sep 2026. [https://doi.org/10.3997/2214-4609.202637015](https://doi.org/10.3997/2214-4609.202637015)
+
+<div class="cite-buttons">
+	<LinkButton href="./citation.bib" variant="secondary" icon="download" download="prisma-decision.bib">BibTeX</LinkButton>
+	<LinkButton href="https://www.earthdoc.org/content/papers/10.3997/2214-4609.202637015" variant="secondary" icon="external" target="_blank" rel="noopener">PDF</LinkButton>
+</div>
 
 ## References
 
