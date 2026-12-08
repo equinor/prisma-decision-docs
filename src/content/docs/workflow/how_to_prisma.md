@@ -11,5 +11,5 @@ This document will be added later.
 
 It will walk through a decision analysis in prisma-decision step by step: framing
 the decision opportunity, structuring the decision model as an
-[influence diagram](../methodology/technical_notes/influence_diagram.md), and
+influence diagram, and
 evaluating and interpreting the results.

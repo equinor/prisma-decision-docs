@@ -1,5 +1,5 @@
 ---
-title: "Part 3 — Running the framing session"
+title: "3. Running the framing session"
 ---
 
 ## 3.1 Opening

@@ -65,11 +65,8 @@ export default defineConfig({
 									{ slug: 'methodology/facilitation_guide/part_3' },
 									{ slug: 'methodology/facilitation_guide/part_4' },
 									{ slug: 'methodology/facilitation_guide/part_5' },
+									{ slug: 'methodology/facilitation_guide/one_pager' },
 								],
-							},
-							{
-								label: 'Technical notes',
-								items: [{ autogenerate: { directory: 'methodology/technical_notes' } }],
 							},
 						],
 					},

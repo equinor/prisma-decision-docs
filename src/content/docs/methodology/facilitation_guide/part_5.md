@@ -1,5 +1,5 @@
 ---
-title: "Part 5 — Facilitation techniques for framing"
+title: "5. Facilitation techniques for framing"
 ---
 
 During a decision framing session several techniques and tools can be used to highlight and surface different issues. 

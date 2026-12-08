@@ -13,6 +13,5 @@ This section is under construction. Entries will be added as questions and
 issues come up.
 :::
 
-Current limitations of the solver are listed on the [pyagrum](../methodology/technical_notes/pyagrum.md)
-page. If you run into a problem that is not described here, please
+If you run into a problem that is not described here, please
 [open an issue](https://github.com/equinor/prisma-decision-docs/issues).
