@@ -42,6 +42,19 @@ file so the .NET API reaches FastAPI through the host; some Docker setups (GitHu
 Codespaces) block direct container-to-container traffic, which makes every solver
 call hang otherwise.
 
+If Docker reports `runc create failed: container with given ID already exists`
+when starting the existing API containers, coordinate with anyone sharing the
+environment, then recreate the containers and retry setup:
+
+```bash
+docker compose -f ../prisma-decision-api/docker-compose.yml -f tools/compose.override.yml up -d --no-build --force-recreate
+tools/setup.sh
+```
+
+This keeps the named SQLite volume, but discards changes stored inside the
+containers themselves. If the error persists, inspect the Docker daemon; do not
+delete volumes or restart shared services without checking first.
+
 ## Capturing figures
 
 `capture.mjs` imports the project JSON (a Prisma project export, kept in
