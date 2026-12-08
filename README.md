@@ -108,9 +108,9 @@ Requirements: [Node.js](https://nodejs.org/) 22.23 or later (see [`.nvmrc`](./.n
    - **Callouts** use Starlight asides: `:::note`, `:::tip`, `:::caution`, `:::danger`, closed with `:::`.
    - **References** use Markdown footnotes (`[^1]`) under a `## References` heading.
 
-4. The new page appears automatically in its section of the sidebar (sorted alphabetically by title unless ordered). To control the position, add `sidebar: { order: N }` to the frontmatter. Generated workflow guides use the order in [`tools/guides.mjs`](./tools/guides.mjs). For technical notes, also add a link to the list in [`technical_notes/_technical_notes.md`](./src/content/docs/methodology/technical_notes/_technical_notes.md). `README.md` files document a folder on GitHub only and are not published on the site.
+4. The new page appears automatically in its section of the sidebar (sorted alphabetically by title unless ordered). To control the position, add `sidebar: { order: N }` to the frontmatter. For technical notes, also add a link to the list in [`technical_notes/_technical_notes.md`](./src/content/docs/methodology/technical_notes/_technical_notes.md). `README.md` files document a folder on GitHub only and are not published on the site.
 
-   Workflow figure descriptions under [`workflow/figures/`](./src/content/docs/workflow/figures/) are source fragments, not pages. The guides in `workflow/pages/` are generated with frontmatter by `node tools/merge-guides.mjs`; edit [`tools/guides.mjs`](./tools/guides.mjs) and the figure descriptions, then regenerate them.
+   Edit the workflow guides in [`workflow/pages/`](./src/content/docs/workflow/pages/) directly; their images are under [`workflow/figures/`](./src/content/docs/workflow/figures/).
 
 5. Preview the page with `npm run dev`, then commit and open a pull request. The [deploy workflow](./.github/workflows/deploy.yml) builds the site for every pull request and publishes it to https://equinor.github.io/prisma-decision-docs/ once the change is merged to `main`.
 

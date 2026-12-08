@@ -85,10 +85,9 @@ Introductory paragraph.
 ## First section
 ```
 
-Each section (Methodology, Workflow, Troubleshooting) has its own sidebar, generated from the files in the matching sub-folder of `src/content/docs/` and ordered alphabetically unless an order is specified; the sections are configured with `starlightSidebarTopics` in `astro.config.mjs`. Add `sidebar: { order: N }` to the frontmatter to override the position. Generated workflow guides use the order in `tools/guides.mjs`.
+Each section (Methodology, Workflow, Troubleshooting) has its own sidebar, generated from the files in the matching sub-folder of `src/content/docs/` and ordered alphabetically unless an order is specified; the sections are configured with `starlightSidebarTopics` in `astro.config.mjs`. Add `sidebar: { order: N }` to the frontmatter to override the position.
 
-Workflow guides under `workflow/pages/` are generated; edit their sources and run
-`node tools/merge-guides.mjs` as described in [the tooling guide](./tools/README.md).
+Edit workflow guides under `workflow/pages/` directly.
 
 ### Links
 
