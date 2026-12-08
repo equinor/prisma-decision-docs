@@ -7,7 +7,10 @@ sidebar:
 ---
 
 This section describes the decision analysis methodology that prisma-decision
-builds on. It is organised in two parts:
+builds on. It includes a practical
+[facilitation guide](./facilitation_guide/index.md)
+for framing decision opportunities, an introduction to DA/DQ, and technical
+notes:
 
 - **DA/DQ** — an introduction to decision analysis (DA) and decision quality
   (DQ) as applied in prisma-decision. *This document will be added later.*

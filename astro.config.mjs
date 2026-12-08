@@ -56,7 +56,17 @@ export default defineConfig({
 						icon: 'open-book',
 						items: [
 							{ label: 'Overview', slug: 'methodology' },
-							{ label: 'DA/DQ', items: [{ autogenerate: { directory: 'methodology/da_dq' } }] },
+							{
+								label: 'Facilitation guide',
+								items: [
+									{ slug: 'methodology/facilitation_guide' },
+									{ slug: 'methodology/facilitation_guide/part_1' },
+									{ slug: 'methodology/facilitation_guide/part_2' },
+									{ slug: 'methodology/facilitation_guide/part_3' },
+									{ slug: 'methodology/facilitation_guide/part_4' },
+									{ slug: 'methodology/facilitation_guide/part_5' },
+								],
+							},
 							{
 								label: 'Technical notes',
 								items: [{ autogenerate: { directory: 'methodology/technical_notes' } }],
