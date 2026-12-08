@@ -382,7 +382,7 @@ const stakeholderMatrixSteps = async ctx => {
 	await shot('button - About this view', about, { pad: 8 });
 	await about.hover();
 	await settle(page, 800);
-	await shot('popup - About this view', page.getByRole('tooltip'), { pad: 24 });
+	await shot('popup - About this view', page.getByRole('tooltip'), { pad: 128 });
 	await park(page);
 
 	// Hide the list to give the matrix the full width, then show it again
