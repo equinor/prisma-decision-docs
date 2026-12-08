@@ -121,8 +121,8 @@ try {
 		const folder = path.join(outDir, def.figureFolder ?? def.folder);
 		await mkdir(folder, { recursive: true });
 		// shot(name)                 full viewport
-		// shot(name, locator, {pad}) the element plus `pad` px of context around it
-		const shot = async (name, locator, { pad = 12, image } = {}) => {
+		// shot(name, locator, {pad, padTop}) the element plus context around it
+		const shot = async (name, locator, { pad = 12, padTop = pad, image } = {}) => {
 			const file = path.join(folder, `${name}.png`);
 			const descriptionFile = path.join(workflowDir, 'figures', def.figureFolder ?? def.folder, `${name}.md`);
 			const description = await readFile(descriptionFile, 'utf8');
@@ -135,7 +135,7 @@ try {
 				const box = await locator.boundingBox();
 				if (!box) throw new Error(`${def.folder}/${name}: element not visible`);
 				const x = Math.max(0, box.x - pad);
-				const y = Math.max(0, box.y - pad);
+				const y = Math.max(0, box.y - padTop);
 				const clip = {
 					x,
 					y,

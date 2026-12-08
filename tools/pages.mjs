@@ -5,9 +5,10 @@
 // `steps` is optional: an async function capturing how-to details (buttons,
 // popups, dialogs) on top of the "page - <title>" overview. It receives:
 //   page          Playwright page, already on the route with data loaded
-//   shot(name, locator?, { pad, image })
+//   shot(name, locator?, { pad, padTop, image })
 //                 saves "<folder>/<name>.png"; whole viewport without a locator,
 //                 otherwise the element plus `pad` px of context (default 12)
+//                 with optional `padTop` overriding the padding above it
 //                 or a precomposed PNG supplied as `image`
 //   projectId     id of the imported project
 //   projectFile   path of the imported project export (JSON)
@@ -76,7 +77,7 @@ const homeSteps = async ({ page, shot, projectFile }) => {
 	const search = page.getByPlaceholder('Search projects...');
 	const card = page.locator('a[href^="/project/"]').first();
 
-	await shot('field - Search projects', search);
+	await shot('field - Search projects', search, { pad: 68, padTop: 56 });
 	await shot('button - Create Project', createButton);
 	await shot('button - Import Project', importButton);
 	await shot('card - Project', card);
