@@ -49,6 +49,11 @@
 	font-size: clamp(var(--sl-text-4xl), calc(0.5rem + 6vw), 4.5rem);
 }
 
+/* A bit more breathing room between the title and the tagline. */
+.hero .copy {
+	gap: 1.75rem;
+}
+
 .hero {
 	padding-bottom: 0;
 }
@@ -62,9 +67,14 @@
 	margin-top: 1.5rem;
 }
 
-.hero .actions > a[href='https://prisma-demo.equinor.com/'],
-.hero .actions > a[href='https://github.com/equinor/prisma-decision'] {
+/* The demo link takes a full row of the main hero actions. */
+.hero .actions > a[href='https://prisma-demo.equinor.com/login.html'] {
 	flex-basis: 100%;
+}
+
+/* Push the "Citing" link to the far right of the footer action row. */
+.hero .footer-actions > .hero-cite-action {
+	margin-inline-start: auto;
 }
 
 /* Place only the Equinor star before GitHub in the site heading. */
@@ -82,6 +92,9 @@
 		padding-block: clamp(1.5rem, calc(0.5rem + 4vmin), 3rem) 0;
 		/* Align the title/buttons with the top of the logo instead of centering. */
 		align-items: start;
+		/* Keep the footer action row ("View on GitHub" / "Citing") as close to the
+		   other actions as they are to each other (the theme's hero gap is larger). */
+		row-gap: 0.75rem;
 	}
 
 	/* The logo PNG has ~20% transparent padding above the triangle and ~26% below.
