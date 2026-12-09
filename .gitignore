@@ -1,6 +1,10 @@
 # build output
 dist/
-# generated 
+# generated types and cache
+.astro/
+
+# dependencies
+node_modules/
 
 # logs
 npm-debug.log*
