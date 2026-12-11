@@ -58,6 +58,7 @@ Here is a selection of questions which can help a facilitator to start a discuss
 - What could change what we should do?
 - What could make this alternative fail?
 - What would make another alternative more attractive?
+- What are you afraid of?
 
 
 ## Techniques
