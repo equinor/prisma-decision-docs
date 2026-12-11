@@ -54,14 +54,7 @@ export default defineConfig({
 						label: 'Methodology',
 						link: '/methodology/',
 						icon: 'open-book',
-						items: [
-							{ label: 'Overview', slug: 'methodology' },
-							{ label: 'DA/DQ', items: [{ autogenerate: { directory: 'methodology/da_dq' } }] },
-							{
-								label: 'Technical notes',
-								items: [{ autogenerate: { directory: 'methodology/technical_notes' } }],
-							},
-						],
+						items: [{ autogenerate: { directory: 'methodology' } }],
 					},
 					{
 						label: 'Workflow',

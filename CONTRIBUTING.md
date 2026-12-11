@@ -39,8 +39,6 @@ Before opening a pull request, make sure `npm run build` completes without error
 | Path | Purpose |
 | --- | --- |
 | `src/content/docs/` | All documentation pages (Markdown/MDX). Each file becomes a page, except `README.md` files and files starting with `_`. |
-| `src/content/docs/methodology/` | Methodology section: `da_dq/` (DA/DQ introduction) and `technical_notes/` |
-| `src/content/docs/methodology/technical_notes/figures/` | Figures used by the technical notes |
 | `src/content/docs/workflow/` | Workflow: how to use prisma-decision step by step |
 | `src/content/docs/troubleshooting/` | Troubleshooting: known issues and workarounds |
 | `src/content/docs/index.mdx` | Landing page of the site |
@@ -68,7 +66,7 @@ When opening an issue, include:
 - Write for an audience familiar with decision analysis concepts.
 - Use headings, lists, and tables to structure content for readability.
 - Include references where appropriate, using Markdown footnotes.
-- Keep figures and images in the relevant subdirectory (e.g., `src/content/docs/methodology/technical_notes/figures/`).
+- Keep figures and images in a `figures/` subdirectory next to the pages that use them.
 
 ### Page Format
 
@@ -85,7 +83,7 @@ Introductory paragraph.
 ## First section
 ```
 
-Each section (Methodology, Workflow, Troubleshooting) has its own sidebar, generated from the files in the matching sub-folder of `src/content/docs/` and ordered alphabetically by title; the sections are configured with `starlightSidebarTopics` in `astro.config.mjs`. Add `sidebar: { order: N }` to the frontmatter to override the position.
+Each section (Workflow, Troubleshooting) has its own sidebar, generated from the files in the matching sub-folder of `src/content/docs/` and ordered alphabetically by title; the sections are configured with `starlightSidebarTopics` in `astro.config.mjs`. Add `sidebar: { order: N }` to the frontmatter to override the position.
 
 ### Links
 
