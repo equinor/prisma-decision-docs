@@ -100,7 +100,7 @@ key question it is supposed to answer, the typical concerns the facilitator shou
 - Could unknown information change the decision, and would obtaining it be valuable?
 - Could confirmation bias or selective evidence be causing us to overlook information that challenges our assumptions?
 
-Decision analysis focuses on uncertainty when resolving it could change the choice. Consider the value of information when deciding whether more information is worth obtaining.
+Consider the value of information when deciding whether more information is worth obtaining.
 
 **Discussion prompts:**
 - Which assumptions matter most?
