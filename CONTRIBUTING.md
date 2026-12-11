@@ -38,7 +38,7 @@ Before opening a pull request, make sure `npm run build` completes without error
 
 | Path | Purpose |
 | --- | --- |
-| `src/content/docs/` | All documentation pages (Markdown/MDX). Each file becomes a page, except `README.md` files and files starting with `_`. |
+| `src/content/docs/` | Documentation pages (Markdown/MDX). `README.md`, files starting with `_`, and workflow figure fragments are not published as pages. |
 | `src/content/docs/methodology/` | Methodology section: `da_dq/` (DA/DQ introduction) and `technical_notes/` |
 | `src/content/docs/methodology/technical_notes/figures/` | Figures used by the technical notes |
 | `src/content/docs/workflow/` | Workflow: how to use prisma-decision step by step |
@@ -85,7 +85,9 @@ Introductory paragraph.
 ## First section
 ```
 
-Each section (Methodology, Workflow, Troubleshooting) has its own sidebar, generated from the files in the matching sub-folder of `src/content/docs/` and ordered alphabetically by title; the sections are configured with `starlightSidebarTopics` in `astro.config.mjs`. Add `sidebar: { order: N }` to the frontmatter to override the position.
+Each section (Methodology, Workflow, Troubleshooting) has its own sidebar, generated from the files in the matching sub-folder of `src/content/docs/` and ordered alphabetically unless an order is specified; the sections are configured with `starlightSidebarTopics` in `astro.config.mjs`. Add `sidebar: { order: N }` to the frontmatter to override the position.
+
+Edit workflow guides under `workflow/pages/` directly.
 
 ### Links
 
