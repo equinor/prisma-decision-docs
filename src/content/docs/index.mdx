@@ -39,7 +39,7 @@ prisma-decision aims at helping problems located at the top of the pyramid, mean
 
 <figure class="centered-figure">
 
-![Hierarchy of decisions](../../assets/hierarchy_of_decisions.png)
+![Hierarchy of decisions](./methodology/technical_notes/figures/hierarchy_of_decisions.png)
 
 <figcaption>Hierarchy of decisions showing the relationship between the complexity of the decision, the required process and its required time.</figcaption>
 
@@ -50,19 +50,18 @@ prisma-decision aims at helping problems located at the top of the pyramid, mean
 ## Application for decision analysis and decision quality
 
 Making good decisions is challenging, among others due to bias, lack of clarity, lack of decision-making culture, and because it is not an innate process.
-Decision analysis can be seen as a dialogue between the decision makers and the analysts, aiming first at providing insight and clarity. Decision makers can then choose the bes
-t course of action[^2].
+Decision analysis can be seen as a dialogue between the [decision makers and the analysts](./methodology/technical_notes/decision_roles.md), aiming first at providing insight and clarity. Decision makers can then choose the best course of action[^2].
 
 <CardGrid stagger>
-    <Card title="Decision analysis" icon="open-book">
-      prisma-decision follows the principles of decision analysis (DA).
-    </Card>
-    <Card title="Influence diagrams" icon="seti:graphql">
-      The decision model is expressed as an influence diagram.
-  </Card>
-  <Card title="Decision trees" icon="list-format">
-    The influence diagram can be converted into a decision tree.
-  </Card>  
+	<Card title="Decision analysis" icon="open-book">
+		prisma-decision follows the principles of [decision analysis (DA)](./methodology/technical_notes/decision_analysis.md) and [decision quality (DQ)](./methodology/technical_notes/decision_quality.md).
+	</Card>
+	<Card title="Influence diagrams" icon="seti:graphql">
+		The decision model is expressed as an [influence diagram](./methodology/technical_notes/influence_diagram.md) which is solved using the [pyagrum package](./methodology/technical_notes/pyagrum.md).
+	</Card>
+	<Card title="Decision trees" icon="list-format">
+		The influence diagram can be converted into a [decision tree](./methodology/technical_notes/decision_tree.md) for interpretation purposes.
+	</Card>
 	<Card title="Collaborative tool" icon="setting">
 		A [frontend](https://github.com/equinor/prisma-decision-web) for framing, structuring and evaluating decision models, and a [backend](https://github.com/equinor/prisma-decision-api) storing decision data and running computations.
 	</Card>

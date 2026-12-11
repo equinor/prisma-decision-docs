@@ -54,7 +54,21 @@ export default defineConfig({
 						label: 'Methodology',
 						link: '/methodology/',
 						icon: 'open-book',
-						items: [{ autogenerate: { directory: 'methodology' } }],
+						items: [
+							{ label: 'Overview', slug: 'methodology' },
+							{
+								label: 'Facilitation guide',
+								items: [
+									{ slug: 'methodology/facilitation_guide' },
+									{ slug: 'methodology/facilitation_guide/part_1' },
+									{ slug: 'methodology/facilitation_guide/part_2' },
+									{ slug: 'methodology/facilitation_guide/part_3' },
+									{ slug: 'methodology/facilitation_guide/part_4' },
+									{ slug: 'methodology/facilitation_guide/part_5' },
+									{ slug: 'methodology/facilitation_guide/one_pager' },
+								],
+							},
+						],
 					},
 					{
 						label: 'Workflow',
