@@ -1,5 +1,7 @@
 ---
 title: "Running the framing session"
+sidebar:
+  order: 3
 ---
 
 ## Opening
@@ -28,7 +30,7 @@ Ask an open prompt and collect silently first, then share:
 > "What is on your mind about this decision? Concerns, hopes, questions, things we must not forget, things you think are already decided."
 
 Facilitation tips:
-- Split this into an "individual" and "group" task. Give each participant 5min to write down their thoughts on sticky notes. Everyone should then bring their stickies forward and discuss. This avoids anchoring on the *loudest* voice in the room [see **HiPPO**]
+- Split this into an "individual" and "group" task. Give each participant 5min to write down their thoughts on sticky notes. Everyone should then bring their stickies forward and discuss. This avoids anchoring on the *loudest* voice in the room [see [**HiPPO**](./facilitation_techniques_for_framing.md#managing-common-dynamics)]
 - Do not evaluate or merge yet. Volume is the goal.
 - If the group stalls, use prompts by role: 
   - "What would wells raise? Operations? The regulator? Partners? Someone who will live with this in five years?"
@@ -74,7 +76,7 @@ Aim for two to five focus decisions. More than that the problem is getting too c
 ## Objectives hierarchy
 
 Take the objective cards and structure them into strategic, fundamental and means objectives. 
-**Strategic** objectives provide the general direction and are set at company or business delivery level. **Fundamental** objectives define what matters in this decision opportunity. **Means** objectives explain how those fundamental objectives may be achieved. Measures and metrics tell us how well the alternatives achieve the fundamental objectives. 
+**Strategic** objectives provide the general direction and are set at company or business delivery level. **Fundamental** objectives define what matters in this decision opportunity. **Means** objectives explain how those fundamental objectives may be achieved. Measures and metrics can be associated to fundamental objectives and tell us how well the alternatives achieve them.
 
 1. Strategic objectives provide direction but may be too broad to evaluate the alternatives directly.
 2. For each card ask **"Why does that matter?"** Keep asking until you reach an **essential reason for caring about the consequences of the decision** These are the **fundamental objectives**.

@@ -1,5 +1,7 @@
 ---
 title: "Why framing?"
+sidebar:
+  order: 1
 ---
 
 ## What a frame is
@@ -41,7 +43,7 @@ A frame is the shared answer to four questions:
 A **Framing** session in the sense of Decision making should not just be a "kick-off" meeting. Framing is an iterative process since new constraints, settings and information will influence the view of the decision opportunity and need to be reflected going forward. 
 
 Be aware of the following common "framing" traps:
-- "We all know this." - different assumptions are hidden and not explicit, the loudest voice in the room might overpower other views
+- "We all know this." - different assumptions are hidden and not explicit, the loudest voice in the room (or [HiPPO](./facilitation_techniques_for_framing.md#managing-common-dynamics)) might overpower other views
 - "Someone will have to make the decision" - without clear decision maker or responsible, the process will lead to delays and potential rework
 - "We need more information/analysis first" - Information and analysis should only be acquired if it has the potential to change the decision. Otherwise time is spent on evaluation irrelevant to the decision.  
 - "We know what matters, it is NPV" - participants usually only identify half of their relevant objectives and might lack input from decision makers

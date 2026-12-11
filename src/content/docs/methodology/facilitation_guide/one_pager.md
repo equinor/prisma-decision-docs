@@ -1,5 +1,7 @@
 ---
 title: "Quick guide: One-pager"
+sidebar:
+  order: 6
 ---
 
 This one-pager can be used for any decision, independent of size and scope. It follows the mindset of decision quality and structured decision making. It gives a set of questions to guide the discussions in the group or alone.

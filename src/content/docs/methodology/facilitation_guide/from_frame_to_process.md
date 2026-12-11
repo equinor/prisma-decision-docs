@@ -1,5 +1,7 @@
 ---
 title: "From frame to the rest of the process"
+sidebar:
+  order: 4
 ---
 
 A good frame provides alignment and clarity about the decision and will provide useful inputs to a further structuring and evaluation. 

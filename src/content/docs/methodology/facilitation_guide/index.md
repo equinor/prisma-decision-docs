@@ -1,6 +1,8 @@
 ---
 title: "Framing Decision Opportunities"
 description: A practical guide to framing decision opportunities and facilitating structured decision processes.
+sidebar:
+  order: 0
 ---
 
 ## Purpose

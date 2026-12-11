@@ -1,5 +1,7 @@
 ---
 title: "Facilitation techniques for framing"
+sidebar:
+  order: 5
 ---
 
 During a decision framing session several techniques and tools can be used to highlight and surface different issues. 
@@ -11,7 +13,7 @@ During a decision framing session several techniques and tools can be used to hi
 | **Senior person anchors the room on an option** (HiPPO) | This is a common dynamic and is referred to as HiPPO (highest paid person's opinion) which will anchor the rest of the participants around this opinion and might leave the rest of the room silent. But the input from the senior person is very valuable and should be noted down. Use more active facilitation to for example let the senior person talk last when a question arises. |
 | **Analysis before frame** ("let's just model it") | In a room of engineers this will happen a lot. Make sure that they are understood but make clear that different types of analysis will be performed first to reduce their workload and utilise fit-for-purpose tools and analysis. Modeling and analysing the wrong problem is expensive.|
 | **Deep-diving into probability assessment** | Do not spend too much time on discussions on probabilities if they are not explicitly given. Probabilities are subjective and can have huge impact on the decision. To avoid those lengthy discussions it is advised to capture a rough range, test the extremes and if the decision changes run sensitivity analysis to get a better understanding of the impact. |
-| **False consensus** | Ask each decision maker individually to restate the decision. It is also recommended to try out 1-1 interviews with the other participants before the first framing session to gather all the different viewpoints and capture concerns early which might not surface in the room. |
+| **False consensus** | Ask each decision maker individually to restate the decision. It is also recommended to try out [1-1 interviews](#1-1-interviews) with the other participants before the first framing session to gather all the different viewpoints and capture concerns early which might not surface in the room. |
 | **Fatigue** ("we've done this before") | If this framing session is seen as additional work, ask in the room then what needs to be decided and what their conclusion is. Test this with the other participants in the room. This might surface disagreements and different value perspectives.|
 
 ## Your stance as facilitator
