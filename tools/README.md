@@ -99,6 +99,10 @@ continues.
 Decision-tree capture expands one path only as far as a leaf, rather than the
 full tree. It also captures the scissors marker on a pruned branch and the
 envelope-shaped leaf marker with its result labels for the branch-end symbol guide.
+The leaf-marker figure is scaled to 130% of its captured size for readability.
+The leaf calculation figure is captured with the tree zoomed in and cropped
+around the branch values and results.
+The compact-tree decision node is captured at twice its fitted zoom.
 The solution-tree overview expands two branches along a path and fits the result
 to the canvas; the full tree is too dense to read at the standard viewport.
 

@@ -30,18 +30,6 @@ merely to make an unexplained result look plausible.
 | An imported project is incomplete | Review what the export contains and check the new copy. Current downloads include stakeholder entries but not assessment submissions; retain review notes and important outputs separately. |
 | A screen described in another guide is missing | Check the deployment and version. Financial-analysis, sensitivity, information-value, and drilling screens in the Word guide are not part of the current captured page set. |
 
-Current limitations of the solver are listed on the [pyagrum](../methodology/technical_notes/pyagrum.md)
-page.
-
-## Before asking for support
-
-Record the page, exact action, visible error, relevant inputs or selections, and
-whether the model was recently edited. Use a sanitized training example when
-possible. Do not send passwords, access tokens, or sensitive project exports.
-
-Wait for pending actions to finish before retrying. Repeated clicks do not
-correct invalid inputs and can make it harder to determine what was submitted.
-
 If you run into a problem that is not described here, please
 [open an issue](https://github.com/equinor/prisma-decision-docs/issues).
 

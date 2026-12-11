@@ -1,10 +1,19 @@
 ---
 import { Image } from 'astro:assets';
 import DraftContentNotice from '@astrojs/starlight/components/DraftContentNotice.astro';
-import { LinkButton } from '@astrojs/starlight/components';
+import ActionButton from './HeroActionButton.astro';
 
 const { data } = Astro.locals.starlightRoute.entry;
 const { title = data.title, tagline, image, actions = [] } = data.hero || {};
+
+type HeroAction = (typeof actions)[number];
+
+// Actions tagged with this class render in a full-width row below the hero (e.g. "View on GitHub" and "Citing").
+const FOOTER_ACTION_CLASS = 'hero-footer-action';
+const isFooterAction = (action: HeroAction) =>
+	String(action.attrs?.class ?? '').split(/\s+/).includes(FOOTER_ACTION_CLASS);
+const mainActions = actions.filter((action) => !isFooterAction(action));
+const footerActions = actions.filter(isFooterAction);
 
 const imageAttrs = {
 	loading: 'eager' as const,
@@ -46,23 +55,17 @@ if (image) {
 			{data.draft && <DraftContentNotice />}
 			{tagline && <div class="tagline" set:html={tagline} />}
 		</div>
-		{actions.length > 0 && (
+		{mainActions.length > 0 && (
 			<div class="sl-flex actions">
-				{actions.map(
-					({ attrs: { class: className, ...attrs } = {}, icon, link: href, text, variant }) => (
-						<LinkButton {href} {variant} icon={icon?.name} class:list={[className]} {...attrs}>
-							{href === 'https://prisma-demo.equinor.com/' ? (
-								<>Checkout the <em>demo version</em> of Prisma</>
-							) : (
-								text
-							)}
-							{icon?.html && <Fragment set:html={icon.html} />}
-						</LinkButton>
-					),
-				)}
+				{mainActions.map((action) => <ActionButton {action} />)}
 			</div>
 		)}
 	</div>
+	{footerActions.length > 0 && (
+		<div class="sl-flex actions footer-actions">
+			{footerActions.map((action) => <ActionButton {action} />)}
+		</div>
+	)}
 </div>
 
 <style>
@@ -117,10 +120,15 @@ if (image) {
 			justify-content: center;
 		}
 
+		/* Full-width row below the hero for secondary links such as "View on GitHub". */
+		.footer-actions {
+			grid-column: 1 / -1;
+		}
+
 		@media (min-width: 50rem) {
 			.hero {
 				grid-template-columns: 7fr 4fr;
-				gap: 3%;
+				gap: 1rem 3%;
 				padding-block: clamp(2.5rem, calc(1rem + 10vmin), 10rem);
 			}
 
@@ -128,6 +136,10 @@ if (image) {
 			.hero > .hero-html {
 				order: 2;
 				width: min(100%, 25rem);
+			}
+
+			.footer-actions {
+				order: 3;
 			}
 
 			.stack {
@@ -141,6 +153,7 @@ if (image) {
 			.actions {
 				justify-content: flex-start;
 			}
+
 		}
 	}
 </style>

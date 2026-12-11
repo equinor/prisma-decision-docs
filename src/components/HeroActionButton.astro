@@ -1,0 +1,24 @@
+---
+import { LinkButton } from '@astrojs/starlight/components';
+
+type HeroAction = NonNullable<
+	NonNullable<typeof Astro.locals.starlightRoute.entry.data.hero>['actions']
+>[number];
+
+interface Props {
+	action: HeroAction;
+}
+
+const {
+	action: { attrs: { class: className, ...attrs } = {}, icon, link: href, text, variant },
+} = Astro.props;
+---
+
+<LinkButton {href} {variant} icon={icon?.name} class:list={[className]} {...attrs}>
+	{href === 'https://prisma-demo.equinor.com/login.html' ? (
+		<>Checkout the <em>demo version</em> of Prisma</>
+	) : (
+		text
+	)}
+	{icon?.html && <Fragment set:html={icon.html} />}
+</LinkButton>

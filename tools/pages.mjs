@@ -5,10 +5,11 @@
 // `steps` is optional: an async function capturing how-to details (buttons,
 // popups, dialogs) on top of the "page - <title>" overview. It receives:
 //   page          Playwright page, already on the route with data loaded
-//   shot(name, locator?, { pad, padTop, image })
+//   shot(name, locator?, { pad, padTop, padRight, padBottom, padLeft, image, scale })
 //                 saves "<folder>/<name>.png"; whole viewport without a locator,
 //                 otherwise the element plus `pad` px of context (default 12)
-//                 with optional `padTop` overriding the padding above it
+//                 with optional per-side padding overrides and
+//                 `scale` resizing the resulting element screenshot
 //                 or a precomposed PNG supplied as `image`
 //   projectId     id of the imported project
 //   projectFile   path of the imported project export (JSON)
@@ -736,15 +737,55 @@ const decisionTreeSteps = async ({ page, shot, fitCanvas, waitForApiIdle }) => {
 	await zoomIn.click();
 	await zoomIn.click();
 	await settle(page);
-	await shot('page - Decision tree leaf check', leaf, { pad: 260 });
+	const treeViewport = page.locator('.react-flow__viewport');
+	const zoom = () => treeViewport.evaluate(element => new DOMMatrixReadOnly(getComputedStyle(element).transform).a);
+	const originalZoom = await zoom();
+	const zoomAnchor = await leaf.boundingBox();
+	if (!zoomAnchor) throw new Error('Decision tree: leaf is not visible for the calculation-check figure');
+	const wheelDelta = -Math.log2(1.32) * 500;
+	await page.mouse.move(zoomAnchor.x, zoomAnchor.y + zoomAnchor.height / 2);
+	await page.mouse.wheel(0, wheelDelta);
+	await settle(page);
+	if (Math.abs((await zoom()) / originalZoom - 1.32) > 0.01) {
+		throw new Error('Decision tree: could not zoom in for the calculation-check figure');
+	}
+	await park(page);
+	await shot('page - Decision tree leaf check', leaf, {
+		padTop: 20, padRight: 245, padBottom: 258, padLeft: 224,
+	});
+	await page.mouse.move(zoomAnchor.x, zoomAnchor.y + zoomAnchor.height / 2);
+	await page.mouse.wheel(0, -wheelDelta);
+	await settle(page);
+	await park(page);
 	// The output-node wrapper is 1px wide; frame the value labels to include its icon.
-	await shot('card - Leaf node', leaf.locator('p').first().locator('..'), { pad: 50 });
+	await shot('card - Leaf node', leaf.locator('p').first().locator('..'), { pad: 50, scale: 1.3 });
 };
 
 // ---------------------------------------------------- compact / solution tree
 
 const compactTreeSteps = async ({ page, shot }) => {
-	await shot('card - Decision node', page.locator('.react-flow__node').first(), { pad: 8 });
+	const node = page.locator('.react-flow__node').first();
+	const box = await node.boundingBox();
+	const viewport = page.viewportSize();
+	if (!box || !viewport) throw new Error('Compact tree: decision node is not visible');
+	const start = { x: viewport.width * 0.2, y: viewport.height * 0.2 };
+	await page.mouse.move(start.x, start.y);
+	await page.mouse.down();
+	await page.mouse.move(start.x + viewport.width / 2 - (box.x + box.width / 2), start.y, { steps: 10 });
+	await page.mouse.up();
+	await settle(page);
+	const before = await node.boundingBox();
+	if (!before) throw new Error('Compact tree: decision node is not visible after panning');
+	await page.mouse.move(before.x + before.width / 2, before.y + before.height / 2);
+	// React Flow's wheel zoom multiplies the scale by 2^(-deltaY / 500).
+	await page.mouse.wheel(0, -500);
+	await settle(page);
+	const after = await node.boundingBox();
+	if (!after || Math.abs(after.width / before.width - 2) > 0.01) {
+		throw new Error('Compact tree: could not double the decision node zoom');
+	}
+	await park(page);
+	await shot('card - Decision node', node, { pad: 16, padRight: 15, padBottom: 15 });
 };
 
 const solutionTreeSteps = async ({ page, shot, waitForApiIdle }) => {

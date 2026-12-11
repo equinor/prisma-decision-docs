@@ -18,6 +18,7 @@
 // Requires the services started by tools/setup.sh.
 
 import { chromium } from 'playwright';
+import sharp from 'sharp';
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { execSync } from 'node:child_process';
 import path from 'node:path';
@@ -121,8 +122,10 @@ try {
 		const folder = path.join(outDir, def.figureFolder ?? def.folder);
 		await mkdir(folder, { recursive: true });
 		// shot(name)                 full viewport
-		// shot(name, locator, {pad, padTop}) the element plus context around it
-		const shot = async (name, locator, { pad = 12, padTop = pad, image } = {}) => {
+		// shot(name, locator, {pad, padTop, padRight, padBottom, padLeft, scale}) captures an element and its context
+		const shot = async (name, locator, {
+			pad = 12, padTop = pad, padRight = pad, padBottom = pad, padLeft = pad, image, scale = 1,
+		} = {}) => {
 			const file = path.join(folder, `${name}.png`);
 			const descriptionFile = path.join(workflowDir, 'figures', def.figureFolder ?? def.folder, `${name}.md`);
 			const description = await readFile(descriptionFile, 'utf8');
@@ -134,18 +137,27 @@ try {
 				await locator.scrollIntoViewIfNeeded();
 				const box = await locator.boundingBox();
 				if (!box) throw new Error(`${def.folder}/${name}: element not visible`);
-				const x = Math.max(0, box.x - pad);
+				const x = Math.max(0, box.x - padLeft);
 				const y = Math.max(0, box.y - padTop);
 				const clip = {
 					x,
 					y,
-					width: Math.min(width, box.x + box.width + pad) - x,
-					height: Math.min(height, box.y + box.height + pad) - y,
+					width: Math.min(width, box.x + box.width + padRight) - x,
+					height: Math.min(height, box.y + box.height + padBottom) - y,
 				};
 				if (clip.width <= 0 || clip.height <= 0) {
 					throw new Error(`${def.folder}/${name}: element is outside the viewport`);
 				}
-				await page.screenshot({ path: file, animations: 'disabled', clip });
+				const screenshot = await page.screenshot({ animations: 'disabled', clip });
+				if (scale === 1) {
+					await writeFile(file, screenshot);
+				} else {
+					const { width: imageWidth, height: imageHeight } = await sharp(screenshot).metadata();
+					if (!imageWidth || !imageHeight) throw new Error(`${def.folder}/${name}: invalid screenshot dimensions`);
+					await sharp(screenshot)
+						.resize(Math.round(imageWidth * scale), Math.round(imageHeight * scale))
+						.toFile(file);
+				}
 			} else {
 				await page.screenshot({ path: file, animations: 'disabled' });
 			}
