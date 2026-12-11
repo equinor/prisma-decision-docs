@@ -1,5 +1,5 @@
 ---
-title: "1. Why framing?"
+title: "Why framing?"
 ---
 
 ## What a frame is
