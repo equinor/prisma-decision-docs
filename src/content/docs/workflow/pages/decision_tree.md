@@ -30,7 +30,7 @@ Use the decision tree to examine the model as sequences of decisions and uncerta
 
 ### Navigate the decision tree
 
-Use the toolbar to zoom, fit the tree to the viewport, expand visible branches, and read value metrics.
+Use the toolbar to zoom, fit the tree to the viewport, expand visible branches, and read the expected value for both, the base case and for an eventual specified state configuration (scenario).
 
 ![Decision tree toolbar](<../figures/decision_tree/menu - Decision tree toolbar.png>)
 
@@ -48,7 +48,7 @@ Select **Expand All** to expand all currently visible expansion nodes; repeat as
 
 ### Collapse an expanded branch
 
-Select the collapse control on an expanded branch to hide that branch and its descendants. Plus placeholders reappear where more detail can be expanded; collapsing changes only the view, not the model inputs.
+Select the collapse control on an expanded branch to hide that branch and its descendants. Plus placeholders reappear where more detail can be expanded.
 
 ![Collapse control on an expanded decision-tree branch](<../figures/decision_tree/button - Collapse branch.png>)
 
@@ -62,7 +62,7 @@ The **scissors** symbol marks a **pruned branch**, shown with a dashed connectin
 
 ### Recognize a leaf node
 
-The **envelope-shaped** symbol marks a **leaf (terminal) node**: this path has reached its result, with no further decisions or outcomes to expand. Read **Value** and, when displayed, **Cumulative probability** beside it. Select the symbol to highlight the complete path to that leaf; select the root node to clear the highlight. A plus placeholder means more detail remains hidden, while scissors indicate a pruned path rather than a terminal result.
+The **envelope-shaped** symbol marks a **leaf (terminal) node**: this path has reached its result, with no further decisions or outcomes to expand. Read **Value** and, when displayed, **Cumulative probability** beside it. Select the symbol to highlight the complete path to that leaf; select the root node to clear the highlight. 
 
 ![Envelope-shaped leaf symbol beside the terminal value and cumulative probability](<../figures/decision_tree/card - Leaf node.png>)
 
@@ -80,7 +80,7 @@ $$
 0.25 \times 100 + 0.50 \times 75 + 0.25 \times 25 = 68.75,
 $$
 
-matching the **EV** beside the uncertainty node. At each leaf, **Value** is the terminal value and **Cumulative probability** is the probability of the full path. Expand only as far as needed to check a path.
+matching the **EV** beside the uncertainty node. At each leaf, **Value** is the terminal value and **Cumulative probability** is the probability of the full path.
 
 ![Branch values and leaf calculation details in the decision tree](<../figures/decision_tree/page - Decision tree leaf check.png>)
 

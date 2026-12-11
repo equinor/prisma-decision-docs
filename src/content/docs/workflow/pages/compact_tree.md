@@ -4,11 +4,11 @@ sidebar:
   order: 11
 ---
 
-Choose **Compact** from the **Decision Tree** sidebar popup for a condensed representation of the model. Use it as an alternative view when reviewing the decision structure.
+In the **Decision Tree** sidebar popup, choose **Compact** to switch to this view.
 
 ## Overview
 
-Use the compact tree representation to inspect the decision model in a more condensed tree layout.
+The compact tree representation allows inspecting the decision model in a more condensed tree layout.
 
 ![Compact tree page](<../figures/compact_tree/page - Compact tree.png>)
 
