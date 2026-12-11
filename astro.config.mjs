@@ -51,6 +51,26 @@ export default defineConfig({
 				md3Theme(),
 				starlightSidebarTopics([
 					{
+						label: 'Methodology',
+						link: '/methodology/',
+						icon: 'open-book',
+						items: [
+							{ label: 'Overview', slug: 'methodology' },
+							{
+								label: 'Facilitation guide',
+								items: [
+									{ slug: 'methodology/facilitation_guide' },
+									{ slug: 'methodology/facilitation_guide/why_framing' },
+									{ slug: 'methodology/facilitation_guide/framing_session_preparation' },
+									{ slug: 'methodology/facilitation_guide/running_framing_session' },
+									{ slug: 'methodology/facilitation_guide/from_frame_to_process' },
+									{ slug: 'methodology/facilitation_guide/facilitation_techniques_for_framing' },
+									{ slug: 'methodology/facilitation_guide/one_pager' },
+								],
+							},
+						],
+					},
+					{
 						label: 'Workflow',
 						link: '/workflow/',
 						icon: 'rocket',

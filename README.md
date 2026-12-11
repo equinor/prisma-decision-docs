@@ -8,7 +8,7 @@ Decisions are the only way we can change our future life and for a company the b
 
 <br>
 <p align="center">
-<img src="./src/assets/hierarchy_of_decisions.png" 
+<img src="./src/content/docs/methodology/technical_notes/figures/hierarchy_of_decisions.png" 
     alt="Hierarchy of decisions"
     title="Hierarchy of decisions"
     width="400">
@@ -32,7 +32,9 @@ Making good decisions is challenging, among others due to
 - Lack of decision-making culture
 - Not innate process
 
-prisma-decision is designed as a collaborative tool and consists of
+Decision analysis can be seen as a dialogue between the [decision makers and the analysts](./src/content/docs/methodology/technical_notes/decision_roles.md), aiming first at providing insight and clarity. Decision makers can then choose the best course of action[^2].
+
+prisma-decision is an application that follows the principles of [decision analysis (DA)](./src/content/docs/methodology/technical_notes/decision_analysis.md) and of [decision quality (DQ)](./src/content/docs/methodology/technical_notes/decision_quality.md). It is designed as a collaborative tool and consists of
 
 1. A frontend enabling
     - Framing the decision opportunity
@@ -42,6 +44,9 @@ prisma-decision is designed as a collaborative tool and consists of
     - Accessing all the decision data in a database
     - Computations on the decision models
 
+
+On the computational part, the decision model is expressed as an [influence diagram](./src/content/docs/methodology/technical_notes/influence_diagram.md) which is solved using the [pyagrum package](./src/content/docs/methodology/technical_notes/pyagrum.md). The influence diagram can be converted into a [decision tree](./src/content/docs/methodology/technical_notes/decision_tree.md) for interpretation purpose.
+ 
 
 ## Documentation site
 
@@ -81,7 +86,7 @@ Requirements: [Node.js](https://nodejs.org/) 22.23 or later (see [`.nvmrc`](./.n
 
 ### Adding to the documentation
 
-1. Pick the section the page belongs to — **Workflow** (`src/content/docs/workflow/`, how to use prisma-decision step by step) or **Troubleshooting** (`src/content/docs/troubleshooting/`, known issues and workarounds) — and create a Markdown file in it, e.g. `src/content/docs/workflow/framing.md`. The file path becomes the URL (`/workflow/framing/`), so use lowercase words separated by underscores.
+1. Pick the section the page belongs to — **Methodology** (`src/content/docs/methodology/`, with the sub-sections `facilitation_guide/` and `technical_notes/`), **Workflow** (`src/content/docs/workflow/`, how to use prisma-decision step by step) or **Troubleshooting** (`src/content/docs/troubleshooting/`, known issues and workarounds) — and create a Markdown file in it, e.g. `src/content/docs/methodology/technical_notes/value_of_information.md`. The file path becomes the URL (`/methodology/technical_notes/value_of_information/`), so use lowercase words separated by underscores.
 
 2. Start the file with a frontmatter block. The `title` is rendered as the page heading, so the body starts at level‑2 headings (`##`):
 
@@ -98,15 +103,15 @@ Requirements: [Node.js](https://nodejs.org/) 22.23 or later (see [`.nvmrc`](./.n
 
 3. Write the content in Markdown:
    - **Links** to other notes use relative paths to the Markdown file, e.g. `[Influence diagram](./influence_diagram.md)`. They work on GitHub and are rewritten to the right URLs at build time.
-   - **Figures** go in a `figures/` folder next to the page and are inserted with `![Alt text](./figures/my_figure.png)`, optionally followed by an italic caption paragraph.
+   - **Figures** go in [`src/content/docs/methodology/technical_notes/figures/`](./src/content/docs/methodology/technical_notes/figures/) and are inserted with `![Alt text](./figures/my_figure.png)`, optionally followed by an italic caption paragraph.
    - **Math** uses `$...$` inline and `$$ ... $$` on separate lines for display equations (rendered with KaTeX).
    - **Callouts** use Starlight asides: `:::note`, `:::tip`, `:::caution`, `:::danger`, closed with `:::`.
    - **References** use Markdown footnotes (`[^1]`) under a `## References` heading.
 
-4. The new page appears automatically in its section of the sidebar (sorted alphabetically by title). To control the position, add `sidebar: { order: N }` to the frontmatter. `README.md` files document a folder on GitHub only and are not published on the site.
+4. The new page appears automatically in its section of the sidebar (sorted alphabetically by title). To control the position, add `sidebar: { order: N }` to the frontmatter. For technical notes, also add a link to the list in [`technical_notes/README.md`](./src/content/docs/methodology/technical_notes/README.md). `README.md` files document a folder on GitHub only and are not published on the site.
 
 5. Preview the page with `npm run dev`, then commit and open a pull request. The [deploy workflow](./.github/workflows/deploy.yml) builds the site for every pull request and publishes it to https://equinor.github.io/prisma-decision-docs/ once the change is merged to `main
-Each top-level section (Workflow, Troubleshooting) has its own sidebar, powered by the [starlight-sidebar-topics](https://starlight-sidebar-topics.netlify.app/) plugin: only the navigation of the current section is shown, with a switcher at the top of the sidebar. The sections and their sidebar groups are defined in the `starlightSidebarTopics([...])` call in [`astro.config.mjs`](./astro.config.mjs). A new top-level section is added by creating a sub-folder of `src/content/docs/` with an `index.md` and adding a matching topic there.
+Each top-level section (Methodology, Workflow, Troubleshooting) has its own sidebar, powered by the [starlight-sidebar-topics](https://starlight-sidebar-topics.netlify.app/) plugin: only the navigation of the current section is shown, with a switcher at the top of the sidebar. The sections and their sidebar groups are defined in the `starlightSidebarTopics([...])` call in [`astro.config.mjs`](./astro.config.mjs). A new top-level section is added by creating a sub-folder of `src/content/docs/` with an `index.md` and adding a matching topic there.
 
 ### Theme
 
