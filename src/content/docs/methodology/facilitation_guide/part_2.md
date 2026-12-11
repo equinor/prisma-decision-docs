@@ -7,7 +7,7 @@ title: "2. Preparing a framing session"
 1. **Clarify the sponsor's ask.** Meet the decision maker(s) or representative(s) alone. Ask: "What decision do you need to make, by when, and what happens if you make no decision?"
 2. **Draft a stakeholder map.** Use two axes: *influence on the decision* and *impact from the decision*. This supports engagement planning only. [see **Prisma Stakeholder matrix**]
 3. **Collect existing material.** Previous studies, business cases, constraints, prior commitments. 
-4. **Decide who must be in the room.** You need (a) someone who can commit, (b) people with the key knowledge, and (c) at least one voice representing those affected. Keep the group small enough to converse (typically 6–12).
+4. **Decide who must be in the room.** You need (a) someone who can commit, (b) people with the key knowledge, and (c) at least one voice representing those affected. Keep the group small enough to converse.
 
 ## Session design
 
