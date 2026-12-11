@@ -25,9 +25,9 @@ This guide follows the SDM workflow and focuses mainly on **Framing**:
 
 ## Parts
 
-- [1. Why framing?](./part_1.md)
-- [2. Preparing a framing session](./part_2.md)
-- [3. Running the framing session](./part_3.md)
-- [4. From frame to the rest of the process](./part_4.md)
-- [5. Facilitation techniques for framing](./part_5.md)
+- [1. Why framing?](./why_framing.md)
+- [2. Preparing a framing session](./framing_session_preparation.md)
+- [3. Running the framing session](./running_framing_session.md)
+- [4. From frame to the rest of the process](./from_frame_to_process.md)
+- [5. Facilitation techniques for framing](./facilitation_techniques_for_framing.md)
 - [Quick guide: One-pager](./one_pager.md)
