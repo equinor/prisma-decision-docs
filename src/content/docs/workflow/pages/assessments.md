@@ -20,7 +20,7 @@ Decision quality has six elements. A serious weakness in any one can limit the o
 4. Assign a score after discussion, using evidence and remaining concerns to calibrate it.
 5. Record comments that explain the score, important uncertainties, and any further work that could change the decision.
 
-Scores range from 0 to 5. A higher score means fewer or less significant concerns. These values are anchors; use judgment for scores between them.
+Scores range from 0 to 5. A higher score means fewer or less significant concerns.
 
 | Score | Interpretation |
 |-------|----------------|
