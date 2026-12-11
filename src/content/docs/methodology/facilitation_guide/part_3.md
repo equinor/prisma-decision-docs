@@ -1,8 +1,8 @@
 ---
-title: "3. Running the framing session"
+title: "Running the framing session"
 ---
 
-## 3.1 Opening
+## Opening
 
 State three things plainly:
 
@@ -12,7 +12,7 @@ State three things plainly:
 
 Agree ground rules. The ones that matter most for framing: one conversation at a time; attack ideas, not people; "that is out of scope" must be followed by writing it on the parking lot. Make sure that ideas, discussions and view points are documented, preferably by a note taker. Consider if this meeting could be recorded and transcribed by AI tools like Copilot. 
 
-## 3.2 The opportunity statement
+## The opportunity statement
 
 Usually the first point of looking into a decision opportunity is to align on an opportunity statement to clarify what decision needs to be made. 
 The opportunity statement is a clear statement to answer the questions "What are we doing?" and "Why are we concerned with this project?" It describes the **purpose**, the **problem** and potential **goals** of the decision opportunity. 
@@ -21,7 +21,7 @@ The opportunity statement should be revisited throughout the progress of the fra
 
 In addition to the statement to describe the purpose it is also recommended to elaborate on a **Vision of Success** for this project by asking the participants **"What does success look like to you?**. The vision of success should be consistent with the opportunity statement. 
 
-## 3.3 Issue raising
+## Issue raising
 
 Ask an open prompt and collect silently first, then share:
 
@@ -34,7 +34,7 @@ Facilitation tips:
   - "What would wells raise? Operations? The regulator? Partners? Someone who will live with this in five years?"
   - "What do you want to achieve?", "What will make you decide one over the other?"
 
-## 3.4 Sorting the issues
+## Sorting the issues
 
 Move each card into one of the four regions. Use these tests:
 
@@ -47,7 +47,7 @@ Move each card into one of the four regions. Use these tests:
 
 This will usually include discussions in the team which is expected. Those discussions are very productive, something might seem like a "decision" for one in the room while it is an "uncertainty" for someone else. Highlight those notes to enable further discussion. Return to them in the decision hierarchy.
 
-## 3.5 Decision hierarchy
+## Decision hierarchy
 
 Lay out the decision cards in three rows:
 
@@ -71,7 +71,7 @@ Questions that move cards between rows:
 
 Aim for two to five focus decisions. More than that the problem is getting too complicated and the group will not be able to reason about combinations. This might be an indication to split the opportunity.
 
-## 3.6 Objectives hierarchy
+## Objectives hierarchy
 
 Take the objective cards and structure them into strategic, fundamental and means objectives. 
 **Strategic** objectives provide the general direction and are set at company or business delivery level. **Fundamental** objectives define what matters in this decision opportunity. **Means** objectives explain how those fundamental objectives may be achieved. Measures and metrics tell us how well the alternatives achieve the fundamental objectives. 
@@ -92,7 +92,7 @@ Take the objective cards and structure them into strategic, fundamental and mean
 >Remark: Record for each objective: name, direction (maximise / minimise), proposed measure, and the stakeholder(s) who care most. Do **not** assign weights in this session. Weights are a value judgement made by decision makers once they understand the trade-offs, and setting them too early biases alternative generation.
 
 
-## 3.7 Stakeholder assessment
+## Stakeholder assessment
 
 Create a Stakeholder map with the group or revisit the created stakeholder map 
 
@@ -100,7 +100,7 @@ Create a Stakeholder map with the group or revisit the created stakeholder map
 - For each high-impact stakeholder: is at least one of their objectives in the tree? Do we have, or can we get, their knowledge?
 - Who should be engaged before the decision is made, and how? Capture this as actions.
 
-## 3.8 Key uncertainties
+## Key uncertainties
 
 From the uncertainty cards, identify the handful that could change the decision. Use two filters:
 
@@ -111,7 +111,7 @@ For each key uncertainty document a description, a range of outcomes, what evide
 
  
 
-## 3.9 Strategy and alternatives
+## Strategy and alternatives
 
 The best decision can only be as good as the best alternative. This motivates to not only propose one possible solution but rather a set of different alternatives. It is important that the alternatives are not just smaller adjustments from each other. If you have an alternative A then an alternative A* should not be listed as another alternative strategy as it could be designed to promote alternative A. 
 To be able to create sufficiently different alternatives the focus decisions from the steps before will be organised in a **strategy table**. A strategy table provides a tool to enable thinking quickly about possible combinations of decision options. Do not confuse a strategy with a **scenario** which will include uncertainties. 

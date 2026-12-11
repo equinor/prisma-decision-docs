@@ -12,7 +12,7 @@ title: "Preparing a framing session"
 ## Session design
 
 Depending on the size of the project, a framing session can be designed to take one hour over half a day to a day or even several days.
-This guide focuses on how to set up the more challenging sessions with complex problems where framing sessions usually take half a day to a day. [**For shorter framing sessions, see: One-Pager**] 
+This guide focuses on how to set up the more challenging sessions with complex problems where framing sessions usually take half a day to a day. [**For shorter framing sessions, see: ** [One-Pager](./one_pager.md)] 
 A possible agenda:
 
 | Block |  Purpose |
