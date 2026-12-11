@@ -51,6 +51,12 @@ export default defineConfig({
 				md3Theme(),
 				starlightSidebarTopics([
 					{
+						label: 'Methodology',
+						link: '/methodology/',
+						icon: 'open-book',
+						items: [{ autogenerate: { directory: 'methodology' } }],
+					},
+					{
 						label: 'Workflow',
 						link: '/workflow/',
 						icon: 'rocket',
