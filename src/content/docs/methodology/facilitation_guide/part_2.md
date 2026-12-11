@@ -1,5 +1,5 @@
 ---
-title: "2. Preparing a framing session"
+title: "Preparing a framing session"
 ---
 
 ## Before you invite anyone
