@@ -4,7 +4,7 @@ sidebar:
   order: 13
 ---
 
-The quality of a decision cannot be judged by its outcome; it should be assessed regularly during the decision process until the desired level of quality is reached. Discuss the six elements, calibrate scores, and use Prisma to collect and review the team's assessments. For an overview of the six elements, see [Decision quality](../../methodology/technical_notes/decision_quality.md). Repeat assessments as the decision work progresses, not only at the end.
+The quality of a decision cannot be judged by its outcome; it should be assessed regularly during the decision process until the desired level of quality is reached. Discuss the six elements below, calibrate scores, and use Prisma to collect and review the team's assessments. Repeat assessments as the decision work progresses, not only at the end.
 
 ## Assessment method
 
@@ -154,9 +154,7 @@ Examples include value versus safety, service quality, or schedule; cost versus 
 - Have uncertainties, sensitivities, and scenarios been examined?
 - Is the recommendation supported by the analysis and robust to important assumptions?
 
-The reasoning should be reflected in the influence diagrams and decision trees that have been developed. See
-[Influence diagrams](../../methodology/technical_notes/influence_diagram.md) and
-[Decision trees](../../methodology/technical_notes/decision_tree.md).
+The reasoning should be reflected in the influence diagrams and decision trees that have been developed. See the [Influence diagram](./influence_diagram.md) and [Decision tree](./decision_tree.md) guides.
 
 **Discussion prompts:**
 - How did we arrive at this conclusion?
@@ -199,8 +197,7 @@ Decision analysis is iterative. Involving decision-makers in framing the problem
 | 4 | Stakeholders are committed and resources have been identified. |
 | 5 | Ownership, alignment, and execution readiness are strong. |
 
-For related concepts, see [Decision analysis](../../methodology/technical_notes/decision_analysis.md)
-and [Decision roles](../../methodology/technical_notes/decision_roles.md).
+For related concepts, see the [Methodology](../../methodology/) section.
 
 ## Using assessments in Prisma
 

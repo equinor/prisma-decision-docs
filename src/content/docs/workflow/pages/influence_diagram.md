@@ -4,7 +4,7 @@ sidebar:
   order: 9
 ---
 
-Structure the decision model using decisions, uncertainties, utilities, and their relationships. In Prisma, the influence diagram is a [LIMID](../../methodology/technical_notes/limid.md), solved with the Single Policy Update method using [pyAgrum](../../methodology/technical_notes/pyagrum.md). See [how to set arcs](../../methodology/technical_notes/influence_diagram.md#building-a-diagram-deciding-where-the-arcs-go) for guidance on relationships, information timing, and input checks. Inspect model inputs before interpreting calculated results. See the [references](../../methodology/technical_notes/references.md) for sources cited across the methodology notes and open-access links.
+Structure the decision model using decisions, uncertainties, utilities, and their relationships. Prisma represents the model as a limited-memory influence diagram and solves it using the Single Policy Update method with pyAgrum. See [Add an arc](#add-an-arc) for guidance on relationships and information timing. Inspect model inputs before interpreting calculated results.
 
 ## Overview and navigation
 

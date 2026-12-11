@@ -14,4 +14,4 @@ influence diagram, and how it is evaluated and interpreted.
   structuring, and evaluating a decision, with links to individual page guides.
 
 The concepts used throughout the workflow are described in the
-[Methodology](../methodology/technical_notes/index.md) section.
+[Methodology](../methodology/) section.

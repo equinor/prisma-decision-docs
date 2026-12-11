@@ -4,7 +4,7 @@ sidebar:
   order: 10
 ---
 
-Explore the model as sequences of decisions and uncertain outcomes. Expand only the branches needed to follow a path or check a calculation. See [Decision trees](../../methodology/technical_notes/decision_tree.md) for interpreting branches, policies, and expected values.
+Explore the model as sequences of decisions and uncertain outcomes. Expand only the branches needed to follow a path or check a calculation.
 
 ## Choose the tree view
 

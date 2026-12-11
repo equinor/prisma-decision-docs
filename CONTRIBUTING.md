@@ -38,8 +38,13 @@ Before opening a pull request, make sure `npm run build` completes without error
 
 | Path | Purpose |
 | --- | --- |
+<<<<<<< HEAD
 | `src/content/docs/` | Documentation pages (Markdown/MDX). `README.md`, files starting with `_`, and workflow figure fragments are not published as pages. |
 | `src/content/docs/methodology/` | Methodology section: `da_dq/` (DA/DQ introduction) and `technical_notes/` |
+=======
+| `src/content/docs/` | All documentation pages (Markdown/MDX). Each file becomes a page, except `README.md` files and files starting with `_`. |
+| `src/content/docs/methodology/` | Methodology section: `facilitation_guide/` and `technical_notes/` |
+>>>>>>> origin/main
 | `src/content/docs/methodology/technical_notes/figures/` | Figures used by the technical notes |
 | `src/content/docs/workflow/` | Workflow: how to use prisma-decision step by step |
 | `src/content/docs/troubleshooting/` | Troubleshooting: known issues and workarounds |

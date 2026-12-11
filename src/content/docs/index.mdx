@@ -9,7 +9,7 @@ hero:
     alt: Prisma logo
   actions:
     - text: Methodology
-      link: ./methodology/technical_notes/
+      link: ./methodology/
       icon: open-book
     - text: Workflow
       link: ./workflow/
@@ -27,21 +27,15 @@ hero:
       variant: minimal
       attrs:
         class: hero-footer-action
-    - text: Citing
-      link: ./cite/
-      icon: document
-      variant: minimal
-      attrs:
-        class: hero-footer-action hero-cite-action
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+import { Card, CardGrid, LinkButton } from '@astrojs/starlight/components';
 
 > "A decision is a choice between two or more alternatives that involves an irrevocable allocation of resources."[^1]
 
 Decisions are the only way we can change our future life and for a company the basis to create value. Decisions are taken every day, some are simple and routine, while others can be difficult and with strong impact. Having different levels of complexity, dynamic, and consequences, decisions thus require different analysis processes. The figure (taken from [^1]) illustrates this idea.
 
-prisma-decision aims at helping problems located at the top of the pyramid, meaning following a rigorous normative decision-making process. It aims at reproducing the framework described in Bratvold and Begg (2010):
+prisma-decision aims at helping problems located at the top of the pyramid, meaning following a rigorous normative decision-making process. It aims at reproducing the framework described in Bratvold and Begg (2010)[^2]:
 
 <figure class="centered-figure">
 
@@ -56,23 +50,36 @@ prisma-decision aims at helping problems located at the top of the pyramid, mean
 ## Application for decision analysis and decision quality
 
 Making good decisions is challenging, among others due to bias, lack of clarity, lack of decision-making culture, and because it is not an innate process.
+Decision analysis can be seen as a dialogue between the decision makers and the analysts, aiming first at providing insight and clarity. Decision makers can then choose the bes
+t course of action[^2].
 
-Decision analysis can be seen as a dialogue between the [decision makers and the analysts](./methodology/technical_notes/decision_roles.md), aiming first at providing insight and clarity. Decision makers can then choose the best course of action[^2].
+Decision analysis can be seen as a dialogue between decision makers and analysts, aiming first at providing insight and clarity. Decision makers can then choose the best course of action[^2].
 
 <CardGrid stagger>
-	<Card title="Decision analysis" icon="open-book">
-		prisma-decision follows the principles of [decision analysis (DA)](./methodology/technical_notes/decision_analysis.md) and [decision quality (DQ)](./methodology/technical_notes/decision_quality.md).
-	</Card>
-	<Card title="Influence diagrams" icon="seti:graphql">
-		The decision model is expressed as an [influence diagram](./methodology/technical_notes/influence_diagram.md) which is solved using the [pyagrum package](./methodology/technical_notes/pyagrum.md).
-	</Card>
-	<Card title="Decision trees" icon="list-format">
-		The influence diagram can be converted into a [decision tree](./methodology/technical_notes/decision_tree.md) for interpretation purposes.
-	</Card>
+    <Card title="Decision analysis" icon="open-book">
+      prisma-decision follows the principles of decision analysis (DA).
+    </Card>
+    <Card title="Influence diagrams" icon="seti:graphql">
+      The decision model is expressed as an influence diagram.
+  </Card>
+  <Card title="Decision trees" icon="list-format">
+    The influence diagram can be converted into a decision tree.
+  </Card>  
 	<Card title="Collaborative tool" icon="setting">
 		A [frontend](https://github.com/equinor/prisma-decision-web) for framing, structuring and evaluating decision models, and a [backend](https://github.com/equinor/prisma-decision-api) storing decision data and running computations.
 	</Card>
 </CardGrid>
+
+## Citing
+
+To cite prisma-decision please use the following publication:
+
+R. Hanea, T. Muller, M. Alerini, M. Bellout and D. Chitan, “Structured Decision Analysis for Complex Decisions: Insights from Pilot Studies”, in Proceedings of the 20th European Conference on the Mathematics of Geological Reservoirs (ECMOR 2026), (Porto, Portugal), pp. 1–16, Sep 2026. [https://doi.org/10.3997/2214-4609.202637015](https://doi.org/10.3997/2214-4609.202637015)
+
+<div class="cite-buttons">
+	<LinkButton href="./citation.bib" variant="secondary" icon="download" download="prisma-decision.bib">BibTeX</LinkButton>
+	<LinkButton href="https://www.earthdoc.org/content/papers/10.3997/2214-4609.202637015" variant="secondary" icon="external" target="_blank" rel="noopener">PDF</LinkButton>
+</div>
 
 ## References
 

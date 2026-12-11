@@ -75,6 +75,5 @@ that could change the decision.
 
 ## Related documentation
 
-- [Decision analysis](../methodology/technical_notes/decision_analysis.md)
-- [Decision quality](../methodology/technical_notes/decision_quality.md)
+- [Methodology](../methodology/)
 - [Troubleshooting](../troubleshooting/index.md)

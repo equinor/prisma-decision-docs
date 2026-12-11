@@ -72,9 +72,21 @@
 	flex-basis: 100%;
 }
 
-/* Push the "Citing" link to the far right of the footer action row. */
-.hero .footer-actions > .hero-cite-action {
-	margin-inline-start: auto;
+/* Buttons under the citation on the landing page. */
+.cite-buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+}
+
+.sl-markdown-content .cite-buttons .sl-link-button {
+	margin: 0;
+	text-decoration: none;
+}
+
+/* No anchor-link icon beside the "Citing" heading. */
+.sl-markdown-content .sl-heading-wrapper:has(> #citing) > .sl-anchor-link {
+	display: none;
 }
 
 /* Place only the Equinor star before GitHub in the site heading. */
@@ -153,6 +165,30 @@
 	.right-sidebar-panel .sl-container {
 		inline-size: 100%;
 	}
+}
+
+/* Starlight puts the page title and the body in two stacked panels, each with
+   1.5rem of padding on either side of the hairline rule. Halve that gap. */
+main > .content-panel:has(+ .content-panel) {
+	padding-bottom: 0.75rem;
+}
+
+main > .content-panel + .content-panel {
+	padding-top: 0.75rem;
+}
+
+/* The MD3 theme gives every h2/h3 block a large top margin, even when it is the
+   first thing on the page; drop it there so the body starts right under the
+   title regardless of whether the page opens with a heading or a paragraph. */
+.sl-markdown-content > .sl-heading-wrapper:first-child:not(:where(.not-content *)) {
+	margin-top: 0;
+}
+
+/* Starlight auto-inserts an "Overview" entry linking to the top of the page at
+   the head of the "On this page" list; drop it so only real headings remain. */
+starlight-toc li:has(> a[href='#_top']),
+mobile-starlight-toc li:has(> a[href='#_top']) {
+	display: none;
 }
 
 /* Figures are transparent PNG/SVGs drawn with black lines and labels, which

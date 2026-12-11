@@ -86,7 +86,7 @@ Requirements: [Node.js](https://nodejs.org/) 22.23 or later (see [`.nvmrc`](./.n
 
 ### Adding to the documentation
 
-1. Pick the section the page belongs to — **Methodology** (`src/content/docs/methodology/`, with the sub-sections `da_dq/` and `technical_notes/`), **Workflow** (`src/content/docs/workflow/`, how to use prisma-decision step by step) or **Troubleshooting** (`src/content/docs/troubleshooting/`, known issues and workarounds) — and create a Markdown file in it, e.g. `src/content/docs/methodology/technical_notes/value_of_information.md`. The file path becomes the URL (`/methodology/technical_notes/value_of_information/`), so use lowercase words separated by underscores.
+1. Pick the section the page belongs to — **Methodology** (`src/content/docs/methodology/`, with the sub-sections `facilitation_guide/` and `technical_notes/`), **Workflow** (`src/content/docs/workflow/`, how to use prisma-decision step by step) or **Troubleshooting** (`src/content/docs/troubleshooting/`, known issues and workarounds) — and create a Markdown file in it, e.g. `src/content/docs/methodology/technical_notes/value_of_information.md`. The file path becomes the URL (`/methodology/technical_notes/value_of_information/`), so use lowercase words separated by underscores.
 
 2. Start the file with a frontmatter block. The `title` is rendered as the page heading, so the body starts at level‑2 headings (`##`):
 
