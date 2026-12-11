@@ -4,11 +4,12 @@ sidebar:
   order: 1
 ---
 
-These page guides explain the possibilities available in Prisma, from framing a
-decision to reviewing its model and assessing decision quality. Follow the
-sequence below as a starting point, not a mandatory checklist: revisit earlier
-work as new insights emerge, and use only the tools relevant to your decision.
-Assess decision quality throughout the process, not just at the end.
+These page guides introduce Prisma's features, from framing a decision to
+reviewing its model and assessing decision quality. Use the sequence below as a
+guide, choosing tools that fit your case and revisiting earlier steps as your
+understanding develops or new insights emerge. The process is iterative, not 
+strictly linear. Decision quality should be assessed throughout the process, 
+not just at the end.
 
 :::caution
 **Prisma has no undo function.** Think carefully before changing project data:
@@ -20,8 +21,17 @@ changing before saving.
 ## Before you start
 
 Use the sign-in method configured for your Prisma deployment and confirm that
-you have access to the intended project. In the [demo version](https://prisma-demo.equinor.com/login.html), use non-personal training
-identifiers and non-confidential data. Management controls depend on project
+you have access to the intended project. 
+
+
+:::caution
+In the [demo version](https://prisma-demo.equinor.com/login.html), use a unique,
+non-personal user identifier and only non-confidential data. The demo does not
+check whether an identifier is already in use. Reusing someone else's identifier
+gives you access to projects associated with it, according to its permissions.
+:::
+
+Management controls depend on project
 roles, so the facilitator's screenshots may show more buttons than a member sees.
 
 Expand the sidebar to read the workflow labels while learning the application.
@@ -62,15 +72,6 @@ model-building steps.
 
 Return to framing or model development when an assessment identifies weaknesses
 that could change the decision.
-
-## Before sharing a decision record
-
-- Confirm the opportunity, objectives, boundaries, and decision authority.
-- Check that arrows on the influence diagram represent the intended dependencies and information timing.
-- Review probability row sums, value inputs, units, and all required state
-  combinations.
-- Discuss expected value and downside rather than presenting an average as a
-  guaranteed outcome.
 
 ## Related documentation
 

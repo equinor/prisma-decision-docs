@@ -50,13 +50,13 @@ Open the date control to set or change the project's end date. Choose a meaningf
 
 ### Review the decision team
 
-Use **Team members** to review who is involved and their project roles. Where user lookup is available, search for a user, add them, and assign **Member**, **Decision Maker**, or **Facilitator**. Management controls depend on the role: facilitators manage project information, membership, and assessment rounds, so participants may see fewer buttons than these screenshots show.
+Use **Team members** to review who is involved and their project roles. Where user lookup is available, search for a user, add them, and assign **Member**, **Decision Maker**, or **Facilitator**. Management controls depend on the role: facilitators manage project information, membership, and assessment rounds.
 
 ![Team members panel](<../figures/project_information/card - Team members.png>)
 
 ### Set project visibility
 
-Use **Make Project Public** to change the project's visibility; consider the sensitivity of the decision information before enabling it.
+Use **Make Project Public** to control who can open the project. When enabled, it is available to other users of the same Prisma instance, including people who are not listed under **Team members**. Turn it off to limit access to the project team. The change saves automatically; check **Visibility** in the project details to confirm. Before sharing, review the project information and model for content that should remain private.
 
 ![Make Project Public switch](<../figures/project_information/field - Make Project Public.png>)
 
@@ -76,7 +76,7 @@ Select **Duplicate** to open the confirmation dialog for creating a copy of the 
 
 ### Confirm project duplication
 
-Check the project named in the dialog, then select **Duplicate** to create a separate project for alternative work or **Cancel** to leave it unchanged. Open and inspect the new copy before using it as a decision record; duplication and JSON import are different operations and should not be assumed to copy identical content.
+Check the project name in the dialog, then select **Duplicate** to create a separate project for alternative work or **Cancel** to leave it unchanged. Open and inspect the new copy before using it as a decision record; duplication and JSON import are different operations and should not be assumed to copy identical content.
 
 ![Duplicate Project confirmation dialog](<../figures/project_information/window - Duplicate Project.png>)
 
