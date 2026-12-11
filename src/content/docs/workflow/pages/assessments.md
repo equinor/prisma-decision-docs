@@ -236,7 +236,7 @@ A red dot beside **Assessments** indicates that an assessment is awaiting your s
 
 ![Assessments sidebar entry with a pending evaluation indicator](<../figures/dq_assignment/button - Incomplete evaluation.png>)
 
-Each team member scores the six elements from 0 to 5 using the assessment guide's anchors. Add an optional comment to explain the scores or remaining concerns, then select **Submit Evaluation**.
+Each team member scores the six elements from 0 to 5 using the assessment guide for each part described above. Add an optional comment to explain the scores or remaining concerns, then select **Submit Evaluation**.
 
 ![Decision-quality evaluation form](<../figures/dq_assignment/window - Create Assessment.png>)
 
