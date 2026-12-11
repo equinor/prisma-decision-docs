@@ -214,8 +214,6 @@ Select **Assessments** in the sidebar to complete an evaluation or review the te
 
 Use assessments to collect scores for the six decision-quality elements, review team responses, and track changes across rounds.
 
-![Assessments page](<../figures/dq_assignment/page - Assessments.png>)
-
 ## Start an assessment round
 
 ### Create an assessment round
