@@ -154,7 +154,7 @@ Examples include value versus safety, service quality, or schedule; cost versus 
 - Have uncertainties, sensitivities, and scenarios been examined?
 - Is the recommendation supported by the analysis and robust to important assumptions?
 
-Influence diagrams and decision trees can help make the reasoning clear. See
+The reasoning should be reflected in the influence diagrams and decision trees that have been developed. See
 [Influence diagrams](../../methodology/technical_notes/influence_diagram.md) and
 [Decision trees](../../methodology/technical_notes/decision_tree.md).
 
