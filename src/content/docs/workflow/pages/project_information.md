@@ -14,7 +14,7 @@ Select **Project Information** in the sidebar to return to the project's context
 
 ![Project Information sidebar entry](<../figures/project_information/button - Project Information.png>)
 
-### Describe the project
+### Opportunity statement
 
 Use project information to define the opportunity, review the team, and manage the project's basic settings.
 
@@ -36,7 +36,7 @@ Use **Project Name** to give the decision project a clear, recognizable name. Le
 
 ### State the opportunity
 
-Describe the choice, intended outcome, scope, and important constraints in **Opportunity Statement** so the team has a shared starting point. Explain what is being decided, rather than describing only a preferred solution. Leave the editor to apply the change.
+Use **Opportunity Statement** to explain what the project is doing and why it matters. Include its purpose, problem, and potential goals, but avoid specific solutions so options stay open. Revisit and update it as understanding develops. Leave the editor to apply the changes.
 
 ![Opportunity Statement field](<../figures/project_information/field - Opportunity Statement.png>)
 

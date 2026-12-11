@@ -16,7 +16,7 @@ Select **Influence Diagram** in the sidebar to view and work on the decision mod
 
 ### Structure the influence diagram
 
-Use the influence diagram to represent decisions, uncertainties, utilities, and their relationships. Arrows into a value node specify value dependencies; arrows into a decision specify information available before choosing; arrows into an uncertainty require the corresponding conditional probabilities. Do not add an information arrow merely to make a connection: it changes what the decision is allowed to know.
+Use the influence diagram to represent decisions, uncertainties, utilities, and their relationships. Arrows into a value node specify value dependencies; arrows into a decision specify information available before choosing; arrows into an uncertainty require the corresponding conditional probabilities. Avoid adding unnecessary arrows: add an information arrow only when the information is available to the decision-maker before the decision is made.
 
 ![Influence diagram page](<../figures/influence_diagram/page - Influence diagram.png>)
 
@@ -77,7 +77,14 @@ Hover over an arc to reveal its action control. For an arc into a decision or un
 
 ### Add, change, or remove restrictions
 
-In the restriction table, rows are source states and columns are target states. A switch on means the combination is allowed; switch it off to restrict that target state for the source state. To change a restriction, adjust the relevant switches; to remove one, switch the combination back on. Changes save as you toggle. A restricted arc is dashed. An excluded combination is impossible in that context, not merely unlikely or undesirable; this is the restriction-table idea used in [decision analysis networks](../../methodology/technical_notes/asymmetry.md). Review the probability table after changes, and use any warning tooltip to understand why a switch is unavailable or a restriction is invalid.
+In the restriction table, rows represent parent states and columns represent child states. Each switch controls whether a combination is allowed.
+
+- Toggle off if the child state is impossible for that parent state.
+- Toggle to allow the combination again.
+
+Changes are saved automatically. A dashed arc indicates that restrictions are applied. Restrictions represent impossible combinations—not outcomes that are merely unlikely or undesirable. 
+
+After changing a restriction, review the probability table. If a switch is unavailable or a restriction is invalid, check the warning tooltip for an explanation.
 
 ![Arc restriction table](<../figures/influence_diagram/window - Restriction Table.png>)
 
@@ -153,7 +160,7 @@ Shape view presents the same model with classic influence diagram symbols instea
 
 ### Review model value metrics
 
-Read the toolbar's expected-value metrics to inspect the model's calculated results. An expected value is not a guaranteed outcome. Check whether node outcomes are selected for conditional exploration, and clear unintended selections before interpreting an unconditional baseline. After editing inputs, wait for recalculation and review warnings before relying on the displayed values.
+Read the toolbar's expected-value metrics to inspect the model's calculated results.
 
 ![Expected-value metrics in the influence diagram](<../figures/influence_diagram/card - Expected value metrics.png>)
 

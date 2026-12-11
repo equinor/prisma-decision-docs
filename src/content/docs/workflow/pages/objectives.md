@@ -16,7 +16,7 @@ Select **Objectives** in the sidebar to review or add the project's objectives.
 
 ### Define objectives
 
-Use the objectives page to record what the decision should achieve, describe each objective, and classify its type. Keep desired outcomes separate from alternatives: for example, creating value is an objective, while running a pilot is a possible course of action. Recorded objectives frame the discussion; they do not automatically become weighted terms in the value model.
+Use the objectives page to record what the decision should achieve, describe each objective, and classify its type. Recorded objectives frame the discussion and do not automatically become weighted terms in the value model.
 
 ![Objectives page](<../figures/objectives/page - Objectives.png>)
 
@@ -28,11 +28,6 @@ Enter the objective's name and description, then select its type in the creation
 
 ![Empty objective creation form](<../figures/objectives/field - Create objective.png>)
 
-### Review a new objective
-
-The filled form illustrates a budget-related objective classified as **Mean**; review all fields before creating it.
-
-![Objective creation form with example values](<../figures/objectives/field - Create objective filled.png>)
 
 ### Create the objective
 
@@ -56,7 +51,7 @@ Select the objective name to edit it inline; press Enter to save or Escape to ca
 
 ### Edit an objective description
 
-Select the description to edit it inline; press Enter to save, Shift+Enter for a new line, or Escape to cancel.
+Select the description to edit it inline; press Enter to save, Shift+Enter for adding a new line, or Escape to cancel.
 
 ![Inline objective description editor](<../figures/objectives/field - Edit objective description.png>)
 
@@ -70,7 +65,7 @@ Select the type label in an objective row to open the available classifications.
 
 ### Choose an objective type
 
-Choose **Fundamental**, **Mean**, or **Strategic** from the type menu. For example, a team might classify creating value as Fundamental and learning before scaling as Mean. Discuss why each objective matters rather than treating the type label as a numerical weight.
+Choose **Fundamental**, **Mean**, or **Strategic** from the type menu. Discuss why each objective matters rather than treating the type label as a numerical weight.
 
 ![Objective type menu](<../figures/objectives/menu - Objective type.png>)
 

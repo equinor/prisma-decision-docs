@@ -4,7 +4,7 @@ sidebar:
   order: 13
 ---
 
-Assess decision quality before the outcome is known. Discuss the six elements, calibrate scores, and use Prisma to collect and review the team's assessments. For an overview of the six elements, see [Decision quality](../../methodology/technical_notes/decision_quality.md). Repeat assessments as the decision work progresses, not only at the end.
+The quality of a decision cannot be judged by its outcome; it should be assessed regularly during the decision process until the desired level of quality is reached. Discuss the six elements, calibrate scores, and use Prisma to collect and review the team's assessments. For an overview of the six elements, see [Decision quality](../../methodology/technical_notes/decision_quality.md). Repeat assessments as the decision work progresses, not only at the end.
 
 ## Assessment method
 
@@ -35,31 +35,34 @@ The element-specific descriptions below are illustrative calibration guides, not
 
 ### The six elements
 
+In the following, each of the six elements is addressed with the
+key question it is supposed to answer, the typical concerns the facilitator should keep in mind, the discussion prompts asked to the room, and some indicators which should lead to a low score.
+
 #### 1. Appropriate Frame
 
 **Key question:** Are we solving the right decision problem?
 
 **Typical concerns:**
-- Is the decision question clear, and is success defined?
+- Is the decision statement clear?
 - Are the decision-makers and scope clear? Is the scope too narrow or too broad?
 - Have underlying assumptions and important stakeholders been challenged?
 - Are we addressing a symptom rather than the root issue?
-- Has the "do nothing" option been considered?
 
 **Discussion prompts:**
 - What decision are we actually making?
-- If we solve this perfectly, what outcome are we trying to achieve?
-- Could we be framing the problem incorrectly?
+- What is inside and outside the scope?
+- Could a different framing lead us to consider different alternatives?
 
-**Indicators of a low score:** Participants disagree about the objective, discuss different decisions, or lack clarity about ownership and decision authority.
+**Indicators of a low score:** Participants are discussing different decisions, or the scope, ownership or decision authority is unclear.
 
 | Score range | Typical situation |
 |-------------|-------------------|
-| 0-1 | The problem is poorly defined, or stakeholders disagree on the objective. |
-| 2 | A problem statement exists, but important objectives or constraints are missing. |
-| 3 | Most stakeholders understand and agree on the main objectives. |
-| 4 | The decision statement is clear, objectives are explicit, and boundaries are agreed. |
-| 5 | There is full alignment on scope, objectives, success criteria, and value drivers. |
+| 0-1 | The problem is poorly defined. |
+| 2 | A problem statement exists, but scope or ownership is unclear. |
+| 3 | The decision and its main boundaries are understood. |
+| 4 | The decision, scope, authority and constraints are clear and agreed. |
+| 5 | The frame has been challenged and is broadly supported by relevant stakeholders.
+ |
 
 #### 2. Creative, Doable Alternatives
 
@@ -95,6 +98,7 @@ The element-specific descriptions below are illustrative calibration guides, not
 - Are assumptions supported by current, trustworthy evidence?
 - Have relevant experts been consulted?
 - Could unknown information change the decision, and would obtaining it be valuable?
+- Could confirmation bias or selective evidence be causing us to overlook information that challenges our assumptions?
 
 Decision analysis focuses on uncertainty when resolving it could change the choice. Consider the value of information when deciding whether more information is worth obtaining.
 
