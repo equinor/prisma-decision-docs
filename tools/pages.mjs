@@ -167,7 +167,7 @@ const projectInformationSteps = async ctx => {
 
 	// Facilitator form: name, end date, visibility, opportunity statement, team
 	await shot('field - Project Name', page.getByRole('textbox', { name: 'Project Name' }));
-	await shot('field - End date', page.getByRole('button', { name: /^Change date/ }), { pad: 40 });
+	await shot('field - End date', page.getByRole('textbox', { name: 'Select End Date' }), { pad: 12, padTop: 30 });
 	await shot('field - Make Project Public', page.getByRole('switch', { name: 'Make Project Public' }));
 	const statement = page.getByRole('textbox', { name: 'Opportunity Statement' });
 	await shot('field - Opportunity Statement', statement, { pad: 56 });
