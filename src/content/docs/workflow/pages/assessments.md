@@ -20,7 +20,7 @@ Decision quality has six elements. A serious weakness in any one can limit the o
 4. Assign a score after discussion, using evidence and remaining concerns to calibrate it.
 5. Record comments that explain the score, important uncertainties, and any further work that could change the decision.
 
-Scores range from 0 to 5. A higher score means fewer or less significant concerns. These values are anchors; use judgment for scores between them.
+Scores range from 0 to 5. A higher score means fewer or less significant concerns.
 
 | Score | Interpretation |
 |-------|----------------|
@@ -100,7 +100,7 @@ key question it is supposed to answer, the typical concerns the facilitator shou
 - Could unknown information change the decision, and would obtaining it be valuable?
 - Could confirmation bias or selective evidence be causing us to overlook information that challenges our assumptions?
 
-Decision analysis focuses on uncertainty when resolving it could change the choice. Consider the value of information when deciding whether more information is worth obtaining.
+Consider the value of information when deciding whether more information is worth obtaining.
 
 **Discussion prompts:**
 - Which assumptions matter most?
@@ -154,7 +154,7 @@ Examples include value versus safety, service quality, or schedule; cost versus 
 - Have uncertainties, sensitivities, and scenarios been examined?
 - Is the recommendation supported by the analysis and robust to important assumptions?
 
-Influence diagrams and decision trees can help make the reasoning clear. See
+The reasoning should be reflected in the influence diagrams and decision trees that have been developed. See
 [Influence diagrams](../../methodology/technical_notes/influence_diagram.md) and
 [Decision trees](../../methodology/technical_notes/decision_tree.md).
 
@@ -234,7 +234,7 @@ A red dot beside **Assessments** indicates that an assessment is awaiting your s
 
 ![Assessments sidebar entry with a pending evaluation indicator](<../figures/dq_assignment/button - Incomplete evaluation.png>)
 
-Each team member scores the six elements from 0 to 5 using the assessment guide's anchors. Add an optional comment to explain the scores or remaining concerns, then select **Submit Evaluation**.
+Each team member scores the six elements from 0 to 5 using the assessment guide for each part described above. Add an optional comment to explain the scores or remaining concerns, then select **Submit Evaluation**.
 
 ![Decision-quality evaluation form](<../figures/dq_assignment/window - Create Assessment.png>)
 
