@@ -68,6 +68,13 @@ export default defineConfig({
 									{ slug: 'methodology/facilitation_guide/one_pager' },
 								],
 							},
+							{
+								label: 'Technical notes',
+								items: [
+									{ slug: 'methodology/technical_notes/influence_diagram' },
+									{ slug: 'methodology/technical_notes/influence_diagram_assumptions' },
+								],
+							},
 						],
 					},
 					{

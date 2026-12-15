@@ -8,7 +8,7 @@ sidebar:
 ---
 
 This section describes the decision analysis methodology that prisma-decision
-builds on. It currently consists of a practical facilitation guide:
+builds on. It includes a practical facilitation guide and technical notes:
 
 - **[Framing Decision Opportunities](./facilitation_guide/index.md)** — a
   guide for anyone who leads a team through a structured decision. It follows
@@ -17,3 +17,7 @@ builds on. It currently consists of a practical facilitation guide:
   feeds the rest of the process, and facilitation techniques. A
   [one pager](./facilitation_guide/one_pager.md) summarises the key questions
   for decisions of any size.
+- **[Influence diagrams](./technical_notes/influence_diagram.md)** — a
+  technical introduction to representing and analysing decision problems.
+- **[Assumptions of classical influence diagrams](./technical_notes/influence_diagram_assumptions.md)** —
+  the structural and information assumptions of the classical formulation.
