@@ -11,7 +11,7 @@ not a prediction of what will happen.
 
 The diagram consists of **nodes** connected by directed arrows, also called **arcs**. An arrow's meaning depends on the type of node it points to. The diagram describes the structure; it does not by itself specify the probabilities, values, or preferred decisions. These must also be assessed. An ID can represent many paths that a decision tree displays separately.
 
-A classical ID is usually required to satisfy five structural constraints: the graph has no directed cycles, there is a single value node, the value node has no outgoing arrows, the decisions are totally ordered, and the decision maker does not forget earlier decisions and observations. These define the classical single-decision-maker, no-forgetting formulation; extensions such as LIMIDs relax some of them, which changes how an absent arrow is interpreted. Each constraint is discussed in [Assumptions of classical influence diagrams](./influence_diagram_assumptions.md).
+A classical ID is usually required to satisfy five structural constraints: the graph has no directed cycles, there is a single value node, the value node has no outgoing arrows, the decisions are totally ordered, and the decision maker does not forget earlier decisions and observations. These define the classical single-decision-maker, no-forgetting formulation; extensions such as Limited Memory Influence Diagrams (LIMIDs) relax some of them, which changes how an absent arrow is interpreted. Each constraint is discussed in [Assumptions of classical influence diagrams](./influence_diagram_assumptions.md).
 
 ## Nodes and terminology
 
@@ -19,13 +19,27 @@ A classical ID is usually required to satisfy five structural constraints: the g
 
 | Node type | Other common terms | Conventional shape | Meaning |
 |---|---|---|---|
-| **Decision node** | Decision variable, action node | Rectangle | A choice under the decision maker's control. Its states are the available **options** or **alternatives**. |
+| **Decision node** | Decision variable | Rectangle | A choice under the decision maker's control. Its states are the available **options** or **alternatives**. |
 | **Uncertainty node** | Chance node, random variable or random node | Oval | A quantity or event whose **outcome** is uncertain when modeled. Its probabilities describe the uncertainty, not a choice. |
 | **Utility node** | Value node | Diamond | A numerical measure of the desirability of consequences, as a function of its parent nodes. It expresses why an alternative is more desirable than another. |
 
 ### Deterministic nodes and value scales
 
-A deterministic quantity is sometimes shown as a special kind of uncertainty node: its value is fixed once its inputs are known. A value is not necessarily money. If monetary consequences are used directly as utility, the model ranks alternatives by expected monetary value; this corresponds to risk-neutral preferences for money. A utility scale may instead represent risk preferences, provided it has been assessed for that purpose[^3].
+A deterministic quantity is sometimes shown as a special kind of uncertainty node: its value is fixed once its inputs are known.
+
+A value is not necessarily money. If monetary consequences are used directly as utility, the model ranks alternatives by expected monetary value; this corresponds to risk-neutral preferences for money. A utility scale may instead represent risk preferences, provided it has been assessed for that purpose[^3].
+
+## Reading the arrows
+
+The **parent** of a node is a node with an arrow directly into it. The parent and arrow have different interpretations depending on the destination[^2]:
+
+- **Into an uncertainty:** a *conditional* or probabilistic dependency. For example, `Weather -> Forecast` means that the probabilities for a forecast are specified conditional on the weather. It does not mean the forecast causes the weather. Typically, if the parent is also an uncertainty, it expresses the conditional probability, such as $P(\text{Forecast} \mid \text{Weather})$.
+- **Into a decision:** an *information* link. `Forecast -> Activity` means the forecast is available when the activity is chosen, so the choice may depend on it. It does not mean that the forecast physically causes the choice.
+- **Into a utility:** a *functional* dependency. `Weather -> Satisfaction` means the value attributed to satisfaction may depend on the weather. A value table specifies the contribution for each combination of its parents' states.
+
+An arrow indicates a modeled direct dependency or available information, not necessarily a causal relationship or a strong effect. Conversely, omitting a relevant arrow is a substantive modeling assumption: for example, an uncertainty's probability table then does not condition directly on that node. *Absence of a direct arrow does not, by itself, imply that two nodes are independent; they may still be related through other paths.*
+
+In particular, an uncertainty affecting the outcome is not automatically known when a decision is made. Draw an information arrow into the decision only when the information is actually available then. The placement of nodes on the page does not itself establish timing.
 
 ### Mathematical definition
 
@@ -35,7 +49,7 @@ An influence diagram is a directed acyclic graph (DAG) $G = (N, E)$ whose node s
 
 - **Uncertainty nodes** $X \in \mathcal{C}$ are random variables with a finite set of states $\Omega_X$. Each is associated with a conditional probability distribution $P(X \mid \mathrm{pa}(X))$, where $\mathrm{pa}(X)$ denotes the parents of $X$. This is the BN part of the model.
 - **Decision nodes** $D \in \mathcal{D}$ are variables with a finite set of options $\Omega_D$. They carry no probability distribution. The parents $\mathrm{pa}(D)$ are the variables observed when $D$ is decided.
-- **Utility nodes** $V \in \mathcal{V}$ have no children and no states. Each is associated with a real-valued function $u_V : \Omega_{\mathrm{pa}(V)} \to \mathbb{R}$. The total utility is the sum $U = \sum_{V \in \mathcal{V}} u_V$; this additivity is what allows several utility nodes to stand in for the single value node of the classical formulation (see utility separability).
+- **Utility nodes** $V \in \mathcal{V}$ have no children and no states. Each is associated with a real-valued function $u_V : \Omega_{\mathrm{pa}(V)} \to \mathbb{R}$. In case several utility nodes are used, we assume the total utility spearates. The usual assumption is that the total utility is the sum $U = \sum_{V \in \mathcal{V}} u_V$; this additivity is what allows several utility nodes to stand in for the single value node of the classical formulation (see utility separability).
 
 In the used car buyer example below, $\mathcal{D} = \{T, A\}$, $\mathcal{C} = \{O, R\}$, $\mathcal{V} = \{V_1, V_2, V_3\}$, $\mathrm{pa}(R) = \{T, O\}$, $\mathrm{pa}(A) = \{R\}$, and $\mathrm{pa}(V_3) = \{A, O\}$.
 
@@ -62,18 +76,6 @@ $$
 $$
 
 where $P(\mathcal{C} \mid \mathcal{D}) = \prod_{X \in \mathcal{C}} P(X \mid \mathrm{pa}(X))$. Each maximization yields the optimal policy for that decision as a function of everything observed before it. The worked example below carries out this calculation by hand; algorithms such as arc reversal and node removal[^6] or variable elimination[^2] perform it on the graph.
-
-## Reading the arrows
-
-The **parent** of a node is a node with an arrow directly into it. The parent and arrow have different interpretations depending on the destination[^2]:
-
-- **Into an uncertainty:** a *conditional* or probabilistic dependency. For example, `Weather -> Forecast` means that the probabilities for a forecast are specified conditional on the weather. It does not mean the forecast causes the weather. Typically, if the parent is also an uncertainty, it expresses the conditional probability, such as $P(\text{Forecast} \mid \text{Weather})$.
-- **Into a decision:** an *information* link. `Forecast -> Activity` means the forecast is available when the activity is chosen, so the choice may depend on it. It does not mean that the forecast physically causes the choice.
-- **Into a utility:** a *functional* dependency. `Weather -> Satisfaction` means the value attributed to satisfaction may depend on the weather. A value table specifies the contribution for each combination of its parents' states.
-
-An arrow indicates a modeled direct dependency or available information, not necessarily a causal relationship or a strong effect. Conversely, omitting a relevant arrow is a substantive modeling assumption: for example, an uncertainty's probability table then does not condition directly on that node. *Absence of a direct arrow does not, by itself, imply that two nodes are independent; they may still be related through other paths.*
-
-In particular, an uncertainty affecting the outcome is not automatically known when a decision is made. Draw an information arrow into the decision only when the information is actually available then. The placement of nodes on the page does not itself establish timing.
 
 ## A worked example
 
