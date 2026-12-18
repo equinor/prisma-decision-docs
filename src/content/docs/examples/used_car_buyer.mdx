@@ -1,0 +1,65 @@
+---
+title: The used car buyer problem
+description: A decision-analysis example about buying a used car under uncertainty.
+sidebar:
+  label: Used car buyer
+  order: 2
+---
+
+import { LinkButton } from '@astrojs/starlight/components';
+import usedCarBuyerFile from './resource/Used_car_buyer.json?url';
+
+## Overview
+
+The used car buyer must decide whether to buy a car whose condition is uncertain. Before deciding, the buyer can pay for a test and can choose to buy with or without a guarantee. This simplified example and its data are based on the [DecisionProgramming.jl used car buyer example](https://gamma-opt.github.io/DecisionProgramming.jl/dev/examples/used-car-buyer/), which refers to [Howard's original case](#reference-howard).
+
+The example focuses on solving an influence diagram and illustrates how the value of information depends on the cost of a test and on how its result can change the purchase decision. It does not cover framing or provide information about the structure of the decision case.
+
+## Downloadable versions
+
+This Prisma file contains an influence diagram. The asymmetry in the test result is represented by a “No test” state when the test is not performed.
+
+<p><LinkButton href={usedCarBuyerFile} variant="secondary" icon="download" download="Used_car_buyer.json">Download Prisma JSON</LinkButton></p>
+
+## Decisions and uncertainties
+
+The car can be a **peach** or a **lemon**. The buyer first decides whether to test it, then decides whether to buy it without a guarantee, buy it with a guarantee, or not buy it.
+
+The model assigns these prior probabilities to the car's condition:
+
+| Car condition | Probability |
+| --- | ---: |
+| Peach | 0.8 |
+| Lemon | 0.2 |
+
+In this model, the test perfectly reveals the car's condition. If no test is performed, the result is “No test”.
+
+| Decision | Car condition | Test result | Probability |
+| --- | --- | --- | ---: |
+| Test | Peach | No defect | 1 |
+| Test | Lemon | Defect | 1 |
+| Do not test | Either | No test | 1 |
+
+## Costs and payoffs
+
+The test costs \$25. The car costs \$1,000 and has a value of \$1,100 before repair costs, giving a base profit of \$100. The optional guarantee costs \$60, reducing the base profit to \$40.
+
+| Test choice | Utility |
+| --- | ---: |
+| Do not test | \$0 |
+| Test | −\$25 |
+
+The following table shows the total purchase payoff after repair costs, but before any test cost:
+
+| Purchase decision | Peach | Lemon |
+| --- | ---: | ---: |
+| Do not buy | \$0 | \$0 |
+| Buy without guarantee | \$60 | −\$100 |
+| Buy with guarantee | \$20 | \$40 |
+
+Without a guarantee, repairs cost \$40 for a peach and \$200 for a lemon. With a guarantee, the buyer pays \$20 towards repairs for a peach and nothing towards repairs for a lemon. These values are assumptions for the example.
+
+## References
+
+- <span id="reference-decision-programming">DecisionProgramming.jl.</span> [“Used Car Buyer”](https://gamma-opt.github.io/DecisionProgramming.jl/dev/examples/used-car-buyer/).
+- <span id="reference-howard">Howard, R. A. (1977).</span> *The Used Car Buyer*. Reading in Decision Analysis, 2nd ed. Stanford Research Institute, Menlo Park, CA.

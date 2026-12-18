@@ -1,0 +1,74 @@
+---
+title: The pig breeder problem
+description: A limited-memory decision problem about testing and treating a pig for disease.
+sidebar:
+  label: Pig breeder
+  order: 3
+---
+
+import { LinkButton } from '@astrojs/starlight/components';
+import pigBreederFile from './resource/Pig_breeder.json?url';
+
+## Overview
+
+Over four months, a pig breeder must decide whether to treat a pig for a disease. A veterinarian tests the pig at monthly visits, but the test is not perfectly accurate. At the end of the period, the pig's sale price depends on its health.
+
+The original case, presented by [Lauritzen and Nilsson](#reference-lauritzen-nilsson), illustrates a limited-memory influence diagram (LIMID) and the Single Policy Updating (SPU) method.
+
+## Downloadable versions
+
+<p><LinkButton href={pigBreederFile} variant="secondary" icon="download" download="Pig_breeder.json">Download Prisma JSON</LinkButton></p>
+
+## Decisions and uncertainties
+
+At each monthly visit, the veterinarian tests the pig and decides whether to give an injection. The pig's actual health is uncertain, and both its current health and the treatment decision affect its health in the following month.
+
+The probability that the pig has the disease in the first month is 0.10.
+
+### Test results
+
+| Pig's condition | Test indicates disease | Test indicates no disease |
+| --- | ---: | ---: |
+| Diseased | 0.80 | 0.20 |
+| Healthy | 0.10 | 0.90 |
+
+### Disease progression
+
+| Current condition | Treatment | Probability of disease next month |
+| --- | --- | ---: |
+| Healthy | No injection | 0.20 |
+| Healthy | Injection | 0.10 |
+| Diseased | No injection | 0.90 |
+| Diseased | Injection | 0.50 |
+
+An injection reduces the probability of disease in the following month. A diseased pig can also recover without treatment.
+
+## Costs and payoffs
+
+Each injection costs 100 DKK. The expected sale price depends on the pig's condition at the end of the four-month period:
+
+| Condition at sale | Expected sale price |
+| --- | ---: |
+| Healthy, sold for breeding | 1,000 DKK |
+| Diseased, sold for slaughter | 300 DKK |
+
+The objective is to balance the expected sale price against the costs of treatment.
+
+## LImited memory influence Diagrams (LIMID)
+
+A LIMID represents the information available at each 
+decision explicitly. A treatment decision can depend only 
+on the observations and earlier decisions linked to it; 
+it does not automatically have access to the full history. 
+The information links therefore determine which treatment 
+policies can be considered.
+
+Unlike classical influence Diagrams, LIMIDs do not require
+the no-forgetting nor the regularity assumption: decisions
+are made without keeping full knowledge of the past and 
+decisions do not need to have a temporal order.
+
+
+## References
+
+- <span id="reference-lauritzen-nilsson">Lauritzen, S. L., and Nilsson, D. (2001).</span> “Representing and Solving Decision Problems with Limited Information.” *Management Science*, 47(9), 1235–1251. [https://doi.org/10.1287/mnsc.47.9.1235.9779](https://doi.org/10.1287/mnsc.47.9.1235.9779).
