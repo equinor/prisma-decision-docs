@@ -1,0 +1,67 @@
+---
+title: The oil wildcatter problem
+description: A classic decision-analysis example about drilling under uncertainty and the value of information.
+sidebar:
+  label: Oil wildcatter
+  order: 1
+---
+
+import { LinkButton } from '@astrojs/starlight/components';
+import oilWildcatterFile from './resource/Oil_wildcatter.json?url';
+
+## Overview
+
+The oil wildcatter is a classic decision-analysis problem: an oil prospector must decide whether to drill when the contents of a prospect are uncertain. A seismic survey can provide useful evidence, but it costs money and does not reveal the outcome with certainty. The central question is whether to survey, and then whether to drill given the survey result. [\[1\]](#reference-raiffa)
+
+The problem can be represented as a decision tree or an influence diagram. Comparing the expected utilities of the available strategies shows whether the survey is worth its cost and how the drilling choice should respond to the survey result. The value of information comes from the opportunity to make a better-informed decision, even though the survey is not perfectly accurate.
+
+## Downloadable versions
+
+This Prisma file focuses on evaluating the decision rather than documenting the structure (framing) of the decision case. It contains an influence diagram in which the survey result is represented as “N/A” when no survey is conducted.
+
+<p><LinkButton href={oilWildcatterFile} variant="secondary" icon="download" download="Oil_wildcatter.json">Download Prisma JSON</LinkButton></p>
+
+## Decisions and uncertainties
+
+In the [HUGIN example](https://download.hugin.com/webdocs/manuals/9.2/htmlhelp/pages/Examples/HUGIN_Examples/OilWildcatter.html), the prospect can be **dry**, **wet**, or **soaking in oil**. The wildcatter first decides whether to pay for a seismic survey. If a survey is conducted, it returns a **closed**, **open**, or **diffuse** reflection pattern. The wildcatter observes the result before deciding whether to drill, so the drilling decision can depend on the survey result. [\[2\]](#reference-hugin)
+
+The model assigns these prior probabilities to the prospect states:
+
+| Prospect state | Probability |
+| --- | ---: |
+| Dry | 0.5 |
+| Wet | 0.3 |
+| Soaking in oil | 0.2 |
+
+The likelihood of each survey result depends on the prospect state:
+
+| Survey result | Dry | Wet | Soaking in oil |
+| --- | ---: | ---: | ---: |
+| Closed | 0.1 | 0.3 | 0.5 |
+| Open | 0.3 | 0.4 | 0.4 |
+| Diffuse | 0.6 | 0.3 | 0.1 |
+
+## Costs and payoffs
+
+The model expresses monetary values in thousands of dollars (K$). The survey decision has these utilities:
+
+| Survey choice | Utility |
+| --- | ---: |
+| Do not survey | K$0 |
+| Survey | −K$10 |
+
+The utility from the drill decision depends on the prospect state:
+
+| Drill outcome | Utility |
+| --- | ---: |
+| Do not drill | K$0 |
+| Drill; dry prospect | −K$70 |
+| Drill; wet prospect | K$50 |
+| Drill; soaking prospect | K$200 |
+
+When both actions are taken, the survey cost and drilling outcome contribute to the total utility. These probabilities and payoffs are assumptions in this teaching model, not general estimates for real exploration projects. [\[2\]](#reference-hugin)
+
+## References
+
+- <span id="reference-raiffa">[1]</span> Raiffa, H. (1968). *Decision Analysis: Introductory Lectures on Choices under Uncertainty*. Addison-Wesley.
+- <span id="reference-hugin">[2]</span> HUGIN Expert A/S. [“Oil Wildcatter”](https://download.hugin.com/webdocs/manuals/9.2/htmlhelp/pages/Examples/HUGIN_Examples/OilWildcatter.html). *HUGIN 9.2 Reference Manual*.
