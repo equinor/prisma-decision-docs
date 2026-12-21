@@ -86,7 +86,7 @@ Requirements: [Node.js](https://nodejs.org/) 22.23 or later (see [`.nvmrc`](./.n
 
 ### Adding to the documentation
 
-1. Pick the section the page belongs to — **Methodology** (`src/content/docs/methodology/`, with the sub-sections `facilitation_guide/` and `technical_notes/`), **Workflow** (`src/content/docs/workflow/`, how to use prisma-decision step by step) or **Troubleshooting** (`src/content/docs/troubleshooting/`, known issues and workarounds) — and create a Markdown file in it, e.g. `src/content/docs/methodology/technical_notes/value_of_information.md`. The file path becomes the URL (`/methodology/technical_notes/value_of_information/`), so use lowercase words separated by underscores.
+1. Pick the section the page belongs to — **Methodology** (`src/content/docs/methodology/`, with the sub-sections `facilitation_guide/` and `technical_notes/`), **Workflow** (`src/content/docs/workflow/`, how to use prisma-decision step by step), **Troubleshooting** (`src/content/docs/troubleshooting/`, known issues and workarounds), or **Examples** (`src/content/docs/examples/`) — and create a Markdown file in it, e.g. `src/content/docs/methodology/technical_notes/value_of_information.md`. The file path becomes the URL (`/methodology/technical_notes/value_of_information/`), so use lowercase words separated by underscores.
 
 2. Start the file with a frontmatter block. The `title` is rendered as the page heading, so the body starts at level‑2 headings (`##`):
 
@@ -114,7 +114,14 @@ Requirements: [Node.js](https://nodejs.org/) 22.23 or later (see [`.nvmrc`](./.n
 
 5. Preview the page with `npm run dev`, then commit and open a pull request. The [deploy workflow](./.github/workflows/deploy.yml) builds the site for every pull request and publishes it to https://equinor.github.io/prisma-decision-docs/ once the change is merged to `main`.
 
-Each top-level section (Methodology, Workflow, Troubleshooting) has its own sidebar, powered by the [starlight-sidebar-topics](https://starlight-sidebar-topics.netlify.app/) plugin: only the navigation of the current section is shown, with a switcher at the top of the sidebar. The sections and their sidebar groups are defined in the `starlightSidebarTopics([...])` call in [`astro.config.mjs`](./astro.config.mjs). A new top-level section is added by creating a sub-folder of `src/content/docs/` with an `index.md` and adding a matching topic there.
+Each top-level section (Methodology, Workflow, Troubleshooting, Examples) has its own sidebar, powered by the [starlight-sidebar-topics](https://starlight-sidebar-topics.netlify.app/) plugin: only the navigation of the current section is shown, with a switcher at the top of the sidebar. The sections and their sidebar groups are defined in the `starlightSidebarTopics([...])` call in [`astro.config.mjs`](./astro.config.mjs). A new top-level section is added by creating a sub-folder of `src/content/docs/` with an `index.md` and adding a matching topic there.
+
+### Adding an example
+
+1. Create an `.mdx` page in [`src/content/docs/examples/`](./src/content/docs/examples/) with at least a short description of the case. Describe any suggested exercises on the same page, and cite the sources used.
+2. Name the Prisma project with a `[DOC]` prefix so it is easy to find in the project list. Export it as JSON and remove all users and user-identifying information from the file before adding it. Set the project parent id to `null` and its name to an empty string.
+3. Place the JSON file in [`src/content/docs/examples/resource/`](./src/content/docs/examples/resource/). It will automatically appear on the Examples resources page. Link it from the example page as well; see [`used_car_buyer.mdx`](./src/content/docs/examples/used_car_buyer.mdx) for a download-button example.
+4. Preview the page and run `npm run build` to check the example and its download.
 
 ### Theme
 

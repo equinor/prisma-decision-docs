@@ -1,0 +1,19 @@
+---
+title: Example resources
+description: Download JSON files for the examples.
+sidebar:
+  label: Resources
+  hidden: true
+---
+
+export const jsonFiles = Object.entries(
+  import.meta.glob('./resource/*.json', { eager: true, query: '?url', import: 'default' })
+);
+
+Download JSON files for use in Prisma:
+
+<ul>
+  {jsonFiles.map(([path, url]) => (
+    <li><a href={url} download={path.split('/').pop()}>{path.split('/').pop()}</a></li>
+  ))}
+</ul>

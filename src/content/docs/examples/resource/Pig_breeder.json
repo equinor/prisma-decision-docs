@@ -1,0 +1,2709 @@
+{
+  "projects": {
+    "id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+    "name": "[DOC] Pig breeder",
+    "opportunity_statement": "<p>A pig breeder has an opportunity to manage disease during a four-month growing period. Monthly tests provide uncertain information, and treatment decisions can affect the pig’s health and eventual sale value.</p>",
+    "public": false,
+    "favorite": false,
+    "parent_project_id": null,
+    "parent_project_name": "",
+    "end_date": "2026-07-09T18:17:30.468000Z",
+    "users": [],
+    "created_at": "2026-12-18T20:16:12.923432Z",
+    "updated_at": "2026-12-18T20:23:07.752708Z"
+  },
+  "objectives": [
+    {
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "created_at": "2026-12-18T20:16:13.052226Z",
+      "updated_at": "2026-12-18T20:16:13.052226Z",
+      "id": "659f08cf-c48f-4202-9a1a-56f607d78c4d",
+      "name": "Maximize NPV",
+      "description": "Maximize NPV",
+      "type": "Fundamental",
+      "ordering": 0
+    }
+  ],
+  "issues": [
+    {
+      "type": "Uncertainty",
+      "boundary": "in",
+      "node": {
+        "node_style": {
+          "id": "6fba0f82-6d94-45fc-91ad-636576932e60",
+          "node_id": "ac1fc1d7-c7e4-41a9-914e-df4a7d082cbe",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "ac1fc1d7-c7e4-41a9-914e-df4a7d082cbe",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "26e06699-0ece-4f0e-af46-0a30d5be13e8",
+        "name": "default"
+      },
+      "decision": {
+        "options": [],
+        "type": "Policy",
+        "id": "1269808e-eb2c-4821-8380-29531ede9dc4",
+        "issue_id": "26e06699-0ece-4f0e-af46-0a30d5be13e8",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "uncertainty": {
+        "outcomes": [
+          {
+            "id": "b8f01070-f46c-4ac6-acf3-0668845abc27",
+            "name": "unhealthy",
+            "uncertainty_id": "1486f12f-b78f-4a76-8794-9f5406e89054",
+            "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+            "utility": 0,
+            "created_at": "2026-06-09T18:34:13.521338Z"
+          },
+          {
+            "id": "bb46197a-4adf-4ff8-a086-7c89cd9c5ba7",
+            "name": "healthy",
+            "uncertainty_id": "1486f12f-b78f-4a76-8794-9f5406e89054",
+            "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+            "utility": 0,
+            "created_at": "2026-06-09T18:34:13.521338Z"
+          }
+        ],
+        "id": "1486f12f-b78f-4a76-8794-9f5406e89054",
+        "issue_id": "26e06699-0ece-4f0e-af46-0a30d5be13e8",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "is_key": true
+      },
+      "utility": {
+        "id": "5bbc0a6a-47d1-4ca2-9014-3241986a48a3",
+        "issue_id": "26e06699-0ece-4f0e-af46-0a30d5be13e8",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "created_at": "2026-12-18T20:16:12.944473Z",
+      "updated_at": "2026-12-18T20:16:12.944473Z",
+      "id": "26e06699-0ece-4f0e-af46-0a30d5be13e8",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "name": "h1",
+      "description": "h1",
+      "order": 0
+    },
+    {
+      "type": "Uncertainty",
+      "boundary": "in",
+      "node": {
+        "node_style": {
+          "id": "5463221d-e8c2-40aa-8400-09200197a7bc",
+          "node_id": "c5e990da-e0e2-4e07-9d08-87cee704896d",
+          "x_position": 290,
+          "y_position": 240
+        },
+        "id": "c5e990da-e0e2-4e07-9d08-87cee704896d",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "4dde45f7-c334-4026-9411-21704bc18106",
+        "name": "default"
+      },
+      "decision": {
+        "options": [],
+        "type": "Policy",
+        "id": "33e86876-3820-4166-8e86-1004b74a738d",
+        "issue_id": "4dde45f7-c334-4026-9411-21704bc18106",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "uncertainty": {
+        "outcomes": [
+          {
+            "id": "6d3bff58-eefd-4d07-826e-e44e79624828",
+            "name": "positive",
+            "uncertainty_id": "9fe5f86f-3db1-4927-ad39-ae9976876552",
+            "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+            "utility": 0,
+            "created_at": "2026-06-09T18:35:35.832646Z"
+          },
+          {
+            "id": "350fb777-bde9-4e48-8ffc-f5f7f411a129",
+            "name": "negative",
+            "uncertainty_id": "9fe5f86f-3db1-4927-ad39-ae9976876552",
+            "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+            "utility": 0,
+            "created_at": "2026-06-09T18:35:57.547131Z"
+          }
+        ],
+        "id": "9fe5f86f-3db1-4927-ad39-ae9976876552",
+        "issue_id": "4dde45f7-c334-4026-9411-21704bc18106",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "is_key": true
+      },
+      "utility": {
+        "id": "4a6e90a8-a611-4994-92eb-180e59e9c030",
+        "issue_id": "4dde45f7-c334-4026-9411-21704bc18106",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "created_at": "2026-12-18T20:16:12.944474Z",
+      "updated_at": "2026-12-18T20:16:12.944474Z",
+      "id": "4dde45f7-c334-4026-9411-21704bc18106",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "name": "t3",
+      "description": "t3",
+      "order": 0
+    },
+    {
+      "type": "Uncertainty",
+      "boundary": "in",
+      "node": {
+        "node_style": {
+          "id": "3e386098-59de-40bf-947d-daf64e48de7e",
+          "node_id": "e0755ada-2a38-41f2-a9af-7116a2c9e193",
+          "x_position": 580,
+          "y_position": 0
+        },
+        "id": "e0755ada-2a38-41f2-a9af-7116a2c9e193",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "372b4a5b-2d67-4c76-9b49-722748a38060",
+        "name": "default"
+      },
+      "decision": {
+        "options": [],
+        "type": "Policy",
+        "id": "4d27904c-1089-419a-a08b-dca53a702beb",
+        "issue_id": "372b4a5b-2d67-4c76-9b49-722748a38060",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "uncertainty": {
+        "outcomes": [
+          {
+            "id": "219c2fc3-4bb8-4ddc-b011-0dbf33b0ad68",
+            "name": "healthy",
+            "uncertainty_id": "66e216f2-0047-4069-bda7-e0225e020f04",
+            "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+            "utility": 0,
+            "created_at": "2026-06-09T18:34:37.626343Z"
+          },
+          {
+            "id": "32df7594-e067-41d5-86c4-345140344464",
+            "name": "unhealthy",
+            "uncertainty_id": "66e216f2-0047-4069-bda7-e0225e020f04",
+            "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+            "utility": 0,
+            "created_at": "2026-06-09T18:34:37.626343Z"
+          }
+        ],
+        "id": "66e216f2-0047-4069-bda7-e0225e020f04",
+        "issue_id": "372b4a5b-2d67-4c76-9b49-722748a38060",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "is_key": true
+      },
+      "utility": {
+        "id": "5a45028b-7fbc-430c-a7cb-68e84dba13e3",
+        "issue_id": "372b4a5b-2d67-4c76-9b49-722748a38060",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "created_at": "2026-12-18T20:16:12.944472Z",
+      "updated_at": "2026-12-18T20:16:12.944472Z",
+      "id": "372b4a5b-2d67-4c76-9b49-722748a38060",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "name": "h3",
+      "description": "h3",
+      "order": 0
+    },
+    {
+      "type": "Decision",
+      "boundary": "in",
+      "node": {
+        "node_style": {
+          "id": "68979d47-e904-402f-8c2f-7f4f7f677a58",
+          "node_id": "e8159f7f-b978-4474-9f39-e36ccb7a2226",
+          "x_position": 870,
+          "y_position": 240
+        },
+        "id": "e8159f7f-b978-4474-9f39-e36ccb7a2226",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "8072575e-bf92-4713-9e5e-7d570f501ff9",
+        "name": "default"
+      },
+      "decision": {
+        "options": [
+          {
+            "id": "07d41d61-60c2-4a5a-9302-5384e6be4d38",
+            "name": "treat",
+            "decision_id": "1f2461e3-8785-464c-a507-462ff2fefced",
+            "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+            "utility": -100,
+            "created_at": "2026-06-09T18:36:33.125319Z"
+          },
+          {
+            "id": "42ba344f-de4b-4176-8824-b188b37ea958",
+            "name": "leave",
+            "decision_id": "1f2461e3-8785-464c-a507-462ff2fefced",
+            "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+            "utility": 0,
+            "created_at": "2026-06-09T18:36:55.791770Z"
+          }
+        ],
+        "type": "Focus",
+        "id": "1f2461e3-8785-464c-a507-462ff2fefced",
+        "issue_id": "8072575e-bf92-4713-9e5e-7d570f501ff9",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "uncertainty": {
+        "outcomes": [],
+        "id": "a9f709e6-c030-4f1a-ad7c-3c32b900e48c",
+        "issue_id": "8072575e-bf92-4713-9e5e-7d570f501ff9",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "is_key": false
+      },
+      "utility": {
+        "id": "2c165e13-4813-4cc1-bab3-a1e9117187d1",
+        "issue_id": "8072575e-bf92-4713-9e5e-7d570f501ff9",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "created_at": "2026-12-18T20:16:12.944474Z",
+      "updated_at": "2026-12-18T20:16:12.944474Z",
+      "id": "8072575e-bf92-4713-9e5e-7d570f501ff9",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "name": "d2",
+      "description": "d2",
+      "order": 0
+    },
+    {
+      "type": "Utility",
+      "boundary": "in",
+      "node": {
+        "node_style": {
+          "id": "1df5cb3b-2bce-4142-b5d0-b857a8155c01",
+          "node_id": "3047d86c-3e7f-4279-9c32-2be670120f6f",
+          "x_position": 870,
+          "y_position": 480
+        },
+        "id": "3047d86c-3e7f-4279-9c32-2be670120f6f",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "ebcdca81-c1c5-4250-81ab-80ad90aede9d",
+        "name": "default"
+      },
+      "decision": {
+        "options": [],
+        "type": "Policy",
+        "id": "7119feaa-80b7-4bf5-b853-75c0527cdbb3",
+        "issue_id": "ebcdca81-c1c5-4250-81ab-80ad90aede9d",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "uncertainty": {
+        "outcomes": [],
+        "id": "cb235db3-d3b5-4fc2-bd92-f1384c083b02",
+        "issue_id": "ebcdca81-c1c5-4250-81ab-80ad90aede9d",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "is_key": false
+      },
+      "utility": {
+        "id": "ab448cfc-5ae7-4aab-977a-18a96760387f",
+        "issue_id": "ebcdca81-c1c5-4250-81ab-80ad90aede9d",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "created_at": "2026-12-18T20:16:12.944478Z",
+      "updated_at": "2026-12-18T20:16:12.944478Z",
+      "id": "ebcdca81-c1c5-4250-81ab-80ad90aede9d",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "name": "v4",
+      "description": "v4",
+      "order": 0
+    },
+    {
+      "type": "Utility",
+      "boundary": "in",
+      "node": {
+        "node_style": {
+          "id": "25d808bc-ccab-44d2-a0c0-72b7baf48d28",
+          "node_id": "60e5217d-3cd6-463d-9404-b032db1659ea",
+          "x_position": 580,
+          "y_position": 480
+        },
+        "id": "60e5217d-3cd6-463d-9404-b032db1659ea",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "54963831-7018-424e-b989-833228c3c58b",
+        "name": "default"
+      },
+      "decision": {
+        "options": [],
+        "type": "Policy",
+        "id": "9c01324c-133f-4019-b0c5-b613272a3722",
+        "issue_id": "54963831-7018-424e-b989-833228c3c58b",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "uncertainty": {
+        "outcomes": [],
+        "id": "0d91af7b-44ed-4df5-8424-1e784dd392fa",
+        "issue_id": "54963831-7018-424e-b989-833228c3c58b",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "is_key": false
+      },
+      "utility": {
+        "id": "18991de9-0c4e-4c70-bc2e-c540b15056bc",
+        "issue_id": "54963831-7018-424e-b989-833228c3c58b",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "created_at": "2026-12-18T20:16:12.944475Z",
+      "updated_at": "2026-12-18T20:16:12.944475Z",
+      "id": "54963831-7018-424e-b989-833228c3c58b",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "name": "v3",
+      "description": "v3",
+      "order": 0
+    },
+    {
+      "type": "Uncertainty",
+      "boundary": "in",
+      "node": {
+        "node_style": {
+          "id": "46e3decb-f70e-4361-9256-97573d23bfaa",
+          "node_id": "4515fe57-4682-4207-8b09-a2c24fa86af0",
+          "x_position": 1160,
+          "y_position": 0
+        },
+        "id": "4515fe57-4682-4207-8b09-a2c24fa86af0",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "3a299dc4-3c76-4fac-949a-848d9fba5868",
+        "name": "default"
+      },
+      "decision": {
+        "options": [],
+        "type": "Policy",
+        "id": "f2545d8c-1f1a-45bd-8c9f-3187979e9156",
+        "issue_id": "3a299dc4-3c76-4fac-949a-848d9fba5868",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "uncertainty": {
+        "outcomes": [
+          {
+            "id": "f37b9eb0-b89e-47e1-96df-0af0d9697e1b",
+            "name": "positive",
+            "uncertainty_id": "3dd2424c-a5b7-44a7-8b69-421c9ce2fc59",
+            "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+            "utility": 0,
+            "created_at": "2026-06-09T18:35:22.498701Z"
+          },
+          {
+            "id": "cacc684d-49c4-4c01-9177-145741a8d526",
+            "name": "negative",
+            "uncertainty_id": "3dd2424c-a5b7-44a7-8b69-421c9ce2fc59",
+            "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+            "utility": 0,
+            "created_at": "2026-06-09T18:35:22.498701Z"
+          }
+        ],
+        "id": "3dd2424c-a5b7-44a7-8b69-421c9ce2fc59",
+        "issue_id": "3a299dc4-3c76-4fac-949a-848d9fba5868",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "is_key": true
+      },
+      "utility": {
+        "id": "b10461b9-ca1f-4317-83a4-4be913fe6ab2",
+        "issue_id": "3a299dc4-3c76-4fac-949a-848d9fba5868",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "created_at": "2026-12-18T20:16:12.944476Z",
+      "updated_at": "2026-12-18T20:16:12.944476Z",
+      "id": "3a299dc4-3c76-4fac-949a-848d9fba5868",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "name": "t1",
+      "description": "t1",
+      "order": 0
+    },
+    {
+      "type": "Utility",
+      "boundary": "in",
+      "node": {
+        "node_style": {
+          "id": "4c97270c-c21a-4cca-8152-0ba5480f884b",
+          "node_id": "df4c8842-2e39-43d6-86f5-209c0ffc3492",
+          "x_position": 1160,
+          "y_position": 240
+        },
+        "id": "df4c8842-2e39-43d6-86f5-209c0ffc3492",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "d0cd9849-72e2-41b0-9895-84a5798d0936",
+        "name": "default"
+      },
+      "decision": {
+        "options": [],
+        "type": "Policy",
+        "id": "db1ad6a8-be57-477b-9646-e5405501f6cb",
+        "issue_id": "d0cd9849-72e2-41b0-9895-84a5798d0936",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "uncertainty": {
+        "outcomes": [],
+        "id": "603f5ba4-a54c-4c7e-8146-5d80570757ac",
+        "issue_id": "d0cd9849-72e2-41b0-9895-84a5798d0936",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "is_key": false
+      },
+      "utility": {
+        "id": "a7ef87fc-f54a-4910-8563-bb0beccd433f",
+        "issue_id": "d0cd9849-72e2-41b0-9895-84a5798d0936",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "created_at": "2026-12-18T20:16:12.944477Z",
+      "updated_at": "2026-12-18T20:16:12.944477Z",
+      "id": "d0cd9849-72e2-41b0-9895-84a5798d0936",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "name": "v1",
+      "description": "v1",
+      "order": 0
+    },
+    {
+      "type": "Uncertainty",
+      "boundary": "in",
+      "node": {
+        "node_style": {
+          "id": "c66590d1-3f29-4a91-be07-710bee60f728",
+          "node_id": "f7c817d4-0c80-4863-b46b-923dffa9f726",
+          "x_position": 870,
+          "y_position": 0
+        },
+        "id": "f7c817d4-0c80-4863-b46b-923dffa9f726",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "d510395b-c342-4e55-bba9-ae95a5e994ac",
+        "name": "default"
+      },
+      "decision": {
+        "options": [],
+        "type": "Policy",
+        "id": "e5a65a43-a941-4d2d-be4a-fde4b3f53dca",
+        "issue_id": "d510395b-c342-4e55-bba9-ae95a5e994ac",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "uncertainty": {
+        "outcomes": [
+          {
+            "id": "600a8351-6d4b-4d97-811d-a53d54a6d563",
+            "name": "unhealthy",
+            "uncertainty_id": "508ff97f-9a63-4771-96d0-d4928addf513",
+            "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+            "utility": 300,
+            "created_at": "2026-06-09T18:34:52.514757Z"
+          },
+          {
+            "id": "13f0ec89-160f-44dd-9ae0-a769487a1224",
+            "name": "healthy",
+            "uncertainty_id": "508ff97f-9a63-4771-96d0-d4928addf513",
+            "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+            "utility": 1000,
+            "created_at": "2026-06-09T18:34:52.514756Z"
+          }
+        ],
+        "id": "508ff97f-9a63-4771-96d0-d4928addf513",
+        "issue_id": "d510395b-c342-4e55-bba9-ae95a5e994ac",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "is_key": true
+      },
+      "utility": {
+        "id": "dadaf727-5b92-4498-9121-02cb47080c9c",
+        "issue_id": "d510395b-c342-4e55-bba9-ae95a5e994ac",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "created_at": "2026-12-18T20:16:12.944476Z",
+      "updated_at": "2026-12-18T20:16:12.944476Z",
+      "id": "d510395b-c342-4e55-bba9-ae95a5e994ac",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "name": "h4",
+      "description": "h4",
+      "order": 0
+    },
+    {
+      "type": "Uncertainty",
+      "boundary": "in",
+      "node": {
+        "node_style": {
+          "id": "74587ebd-12e1-403f-bf2a-16e28ef726a2",
+          "node_id": "ad5da32f-f150-4b0d-b9c5-04e09f2ed8fb",
+          "x_position": 290,
+          "y_position": 0
+        },
+        "id": "ad5da32f-f150-4b0d-b9c5-04e09f2ed8fb",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "abcac0d7-714d-4735-ae22-b59e305119f3",
+        "name": "default"
+      },
+      "decision": {
+        "options": [],
+        "type": "Policy",
+        "id": "ddb0f63f-9bde-4544-95f4-814258f890e6",
+        "issue_id": "abcac0d7-714d-4735-ae22-b59e305119f3",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "uncertainty": {
+        "outcomes": [
+          {
+            "id": "9d894468-2065-4912-91bd-423129b6ad4c",
+            "name": "healthy",
+            "uncertainty_id": "a2f2a48f-0024-4799-9415-3149c3eb33cc",
+            "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+            "utility": 0,
+            "created_at": "2026-06-09T18:34:25.841969Z"
+          },
+          {
+            "id": "c8d61803-2ef6-4146-9730-5d8e73fb728b",
+            "name": "unhealthy",
+            "uncertainty_id": "a2f2a48f-0024-4799-9415-3149c3eb33cc",
+            "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+            "utility": 0,
+            "created_at": "2026-06-09T18:34:25.841970Z"
+          }
+        ],
+        "id": "a2f2a48f-0024-4799-9415-3149c3eb33cc",
+        "issue_id": "abcac0d7-714d-4735-ae22-b59e305119f3",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "is_key": true
+      },
+      "utility": {
+        "id": "8beeb070-d39f-4d97-88e4-9fa95732003e",
+        "issue_id": "abcac0d7-714d-4735-ae22-b59e305119f3",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "created_at": "2026-12-18T20:16:12.944475Z",
+      "updated_at": "2026-12-18T20:16:12.944475Z",
+      "id": "abcac0d7-714d-4735-ae22-b59e305119f3",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "name": "h2",
+      "description": "h2",
+      "order": 0
+    },
+    {
+      "type": "Uncertainty",
+      "boundary": "in",
+      "node": {
+        "node_style": {
+          "id": "a502b7f7-844b-4b53-b2dc-7e69479e7fa4",
+          "node_id": "9925209e-77e1-4012-9228-088d041aea29",
+          "x_position": 0,
+          "y_position": 240
+        },
+        "id": "9925209e-77e1-4012-9228-088d041aea29",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "47107a9f-5009-4773-8631-c0b9d2dec622",
+        "name": "default"
+      },
+      "decision": {
+        "options": [],
+        "type": "Policy",
+        "id": "40af928c-5ae0-49cf-b86e-c2b7bac09661",
+        "issue_id": "47107a9f-5009-4773-8631-c0b9d2dec622",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "uncertainty": {
+        "outcomes": [
+          {
+            "id": "f8a53482-2a80-492b-86cc-1b585828eec2",
+            "name": "negative",
+            "uncertainty_id": "c87a10a1-9f4d-499e-b280-90b97050b621",
+            "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+            "utility": 0,
+            "created_at": "2026-06-09T18:35:51.373233Z"
+          },
+          {
+            "id": "c4a261d7-e430-41f0-83c0-7d2c5896dcda",
+            "name": "positive",
+            "uncertainty_id": "c87a10a1-9f4d-499e-b280-90b97050b621",
+            "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+            "utility": 0,
+            "created_at": "2026-06-09T18:35:30.975869Z"
+          }
+        ],
+        "id": "c87a10a1-9f4d-499e-b280-90b97050b621",
+        "issue_id": "47107a9f-5009-4773-8631-c0b9d2dec622",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "is_key": true
+      },
+      "utility": {
+        "id": "080e1240-4c38-4a7f-897c-205f5396cdc0",
+        "issue_id": "47107a9f-5009-4773-8631-c0b9d2dec622",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "created_at": "2026-12-18T20:16:12.944472Z",
+      "updated_at": "2026-12-18T20:16:12.944472Z",
+      "id": "47107a9f-5009-4773-8631-c0b9d2dec622",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "name": "t2",
+      "description": "t2",
+      "order": 0
+    },
+    {
+      "type": "Utility",
+      "boundary": "in",
+      "node": {
+        "node_style": {
+          "id": "a93c9751-60fc-4830-b954-13c51721206d",
+          "node_id": "313cf9c4-cdf2-47e6-b1aa-fd3a59062872",
+          "x_position": 290,
+          "y_position": 480
+        },
+        "id": "313cf9c4-cdf2-47e6-b1aa-fd3a59062872",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "c9ae3d4d-8f9a-475a-9e61-d2772126d112",
+        "name": "default"
+      },
+      "decision": {
+        "options": [],
+        "type": "Policy",
+        "id": "34fcaa0f-6c90-488b-9924-a29fab9437b1",
+        "issue_id": "c9ae3d4d-8f9a-475a-9e61-d2772126d112",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "uncertainty": {
+        "outcomes": [],
+        "id": "5ccace86-b1df-4b5b-932f-5ea94d41694c",
+        "issue_id": "c9ae3d4d-8f9a-475a-9e61-d2772126d112",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "is_key": false
+      },
+      "utility": {
+        "id": "036d9c26-feae-41a1-b21e-608bc3e8d82e",
+        "issue_id": "c9ae3d4d-8f9a-475a-9e61-d2772126d112",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "created_at": "2026-12-18T20:16:12.944471Z",
+      "updated_at": "2026-12-18T20:16:12.944471Z",
+      "id": "c9ae3d4d-8f9a-475a-9e61-d2772126d112",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "name": "v2",
+      "description": "v2",
+      "order": 0
+    },
+    {
+      "type": "Decision",
+      "boundary": "in",
+      "node": {
+        "node_style": {
+          "id": "c8ad6f58-9e38-46ea-921d-70c2dd93e0bd",
+          "node_id": "76da3bb2-95cb-4881-9bf6-6c9d98137833",
+          "x_position": 580,
+          "y_position": 240
+        },
+        "id": "76da3bb2-95cb-4881-9bf6-6c9d98137833",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "fdf586df-dc4a-4d56-8c31-d78cf1ecf812",
+        "name": "default"
+      },
+      "decision": {
+        "options": [
+          {
+            "id": "a3e9cb31-52a8-4be8-9b6f-4cb638141400",
+            "name": "treat",
+            "decision_id": "100f7605-0d75-43f8-b66d-ce46c00aa876",
+            "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+            "utility": -100,
+            "created_at": "2026-06-09T18:36:26.740534Z"
+          },
+          {
+            "id": "6ae0c312-bf25-4dcd-be00-d5855da14e75",
+            "name": "leave",
+            "decision_id": "100f7605-0d75-43f8-b66d-ce46c00aa876",
+            "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+            "utility": 0,
+            "created_at": "2026-06-09T18:37:05.307956Z"
+          }
+        ],
+        "type": "Focus",
+        "id": "100f7605-0d75-43f8-b66d-ce46c00aa876",
+        "issue_id": "fdf586df-dc4a-4d56-8c31-d78cf1ecf812",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "uncertainty": {
+        "outcomes": [],
+        "id": "966de204-47aa-45e2-96e4-b6146d6c6a99",
+        "issue_id": "fdf586df-dc4a-4d56-8c31-d78cf1ecf812",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "is_key": false
+      },
+      "utility": {
+        "id": "d3e046b1-f646-49c4-9939-2bc4a308fff3",
+        "issue_id": "fdf586df-dc4a-4d56-8c31-d78cf1ecf812",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "created_at": "2026-12-18T20:16:12.944475Z",
+      "updated_at": "2026-12-18T20:16:12.944475Z",
+      "id": "fdf586df-dc4a-4d56-8c31-d78cf1ecf812",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "name": "d1",
+      "description": "d1",
+      "order": 0
+    },
+    {
+      "type": "Decision",
+      "boundary": "in",
+      "node": {
+        "node_style": {
+          "id": "ebbcf3e5-04b4-47a4-bf13-706a836d647d",
+          "node_id": "8de87070-feb7-4fee-a4f8-cdcc41f06343",
+          "x_position": 0,
+          "y_position": 480
+        },
+        "id": "8de87070-feb7-4fee-a4f8-cdcc41f06343",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "5a234b83-0677-41d9-9e23-e53af37a7bd4",
+        "name": "default"
+      },
+      "decision": {
+        "options": [
+          {
+            "id": "14ed10db-24af-4b61-9c2c-4faa1ff7f1c3",
+            "name": "leave",
+            "decision_id": "da6d2502-c748-49aa-bcff-cefc64184f46",
+            "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+            "utility": 0,
+            "created_at": "2026-06-09T18:36:50.210862Z"
+          },
+          {
+            "id": "7af9c0d3-0a87-4746-9977-84c246012d04",
+            "name": "treat",
+            "decision_id": "da6d2502-c748-49aa-bcff-cefc64184f46",
+            "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+            "utility": -100,
+            "created_at": "2026-06-09T18:36:50.210862Z"
+          }
+        ],
+        "type": "Focus",
+        "id": "da6d2502-c748-49aa-bcff-cefc64184f46",
+        "issue_id": "5a234b83-0677-41d9-9e23-e53af37a7bd4",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "uncertainty": {
+        "outcomes": [],
+        "id": "f0a480ae-93a6-49e3-9dd6-6b21f479edcd",
+        "issue_id": "5a234b83-0677-41d9-9e23-e53af37a7bd4",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "is_key": false
+      },
+      "utility": {
+        "id": "82085d1d-81e4-4300-ae97-89ced11a008e",
+        "issue_id": "5a234b83-0677-41d9-9e23-e53af37a7bd4",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+      },
+      "created_at": "2026-12-18T20:16:12.944478Z",
+      "updated_at": "2026-12-18T20:16:12.944478Z",
+      "id": "5a234b83-0677-41d9-9e23-e53af37a7bd4",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "name": "d3",
+      "description": "d3",
+      "order": 0
+    }
+  ],
+  "edges": [
+    {
+      "head_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "e6355438-c6ca-4ce2-b99f-608636f3dbc9",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "e6d67997-fb79-4d9b-acf1-8ddc4e5c5b7b",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "e0755ada-2a38-41f2-a9af-7116a2c9e193",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "372b4a5b-2d67-4c76-9b49-722748a38060",
+        "name": "default"
+      },
+      "tail_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "5958da8d-c75d-44e1-a54b-df715c30e3e9",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "cd34b360-3bac-492b-81f7-cc31af7d6d65",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "ad5da32f-f150-4b0d-b9c5-04e09f2ed8fb",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "abcac0d7-714d-4735-ae22-b59e305119f3",
+        "name": "default"
+      },
+      "head_issue_id": "372b4a5b-2d67-4c76-9b49-722748a38060",
+      "tail_issue_id": "abcac0d7-714d-4735-ae22-b59e305119f3",
+      "id": "3b532c40-b32d-47b7-8774-05f97287a029",
+      "tail_id": "ad5da32f-f150-4b0d-b9c5-04e09f2ed8fb",
+      "head_id": "e0755ada-2a38-41f2-a9af-7116a2c9e193",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+    },
+    {
+      "head_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "dfb6c489-d587-42d2-b68d-543810a79dd3",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "d334b2fb-fff4-4a4d-bf10-44d2e4378323",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "3047d86c-3e7f-4279-9c32-2be670120f6f",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "ebcdca81-c1c5-4250-81ab-80ad90aede9d",
+        "name": "default"
+      },
+      "tail_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "8bc52df3-b952-4fd0-b1d5-0e4409c07541",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "b2b1c23f-0824-4a3b-badc-dccf962f4fa7",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "f7c817d4-0c80-4863-b46b-923dffa9f726",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "d510395b-c342-4e55-bba9-ae95a5e994ac",
+        "name": "default"
+      },
+      "head_issue_id": "ebcdca81-c1c5-4250-81ab-80ad90aede9d",
+      "tail_issue_id": "d510395b-c342-4e55-bba9-ae95a5e994ac",
+      "id": "c7b19514-2e47-4ab5-9465-218a87225b8b",
+      "tail_id": "f7c817d4-0c80-4863-b46b-923dffa9f726",
+      "head_id": "3047d86c-3e7f-4279-9c32-2be670120f6f",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+    },
+    {
+      "head_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "d30c185f-961e-4a98-addb-f9089df99ebd",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "fdabfefd-e4e1-431d-bf56-ad629597dddd",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "ad5da32f-f150-4b0d-b9c5-04e09f2ed8fb",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "abcac0d7-714d-4735-ae22-b59e305119f3",
+        "name": "default"
+      },
+      "tail_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "04477c46-eb45-4210-ba24-fdeb33b6af20",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "54899818-d160-477b-98ed-40463a4bf289",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "76da3bb2-95cb-4881-9bf6-6c9d98137833",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "fdf586df-dc4a-4d56-8c31-d78cf1ecf812",
+        "name": "default"
+      },
+      "head_issue_id": "abcac0d7-714d-4735-ae22-b59e305119f3",
+      "tail_issue_id": "fdf586df-dc4a-4d56-8c31-d78cf1ecf812",
+      "id": "9514d94f-654c-4de1-895a-2bf1ff6df3be",
+      "tail_id": "76da3bb2-95cb-4881-9bf6-6c9d98137833",
+      "head_id": "ad5da32f-f150-4b0d-b9c5-04e09f2ed8fb",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+    },
+    {
+      "head_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "82e168f7-a6c7-4970-baba-16b12bcd936b",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "20a15cb5-fa6c-42ab-8e81-94b0dabd87c0",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "f7c817d4-0c80-4863-b46b-923dffa9f726",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "d510395b-c342-4e55-bba9-ae95a5e994ac",
+        "name": "default"
+      },
+      "tail_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "de178eb7-d3ce-4240-8c5c-2f7226b81ff6",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "fbe34e80-4d8d-4255-8f8a-71a72c24e84f",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "e0755ada-2a38-41f2-a9af-7116a2c9e193",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "372b4a5b-2d67-4c76-9b49-722748a38060",
+        "name": "default"
+      },
+      "head_issue_id": "d510395b-c342-4e55-bba9-ae95a5e994ac",
+      "tail_issue_id": "372b4a5b-2d67-4c76-9b49-722748a38060",
+      "id": "0bee7704-29c1-4968-81b7-4d6f00776f96",
+      "tail_id": "e0755ada-2a38-41f2-a9af-7116a2c9e193",
+      "head_id": "f7c817d4-0c80-4863-b46b-923dffa9f726",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+    },
+    {
+      "head_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "d2e85f1c-1024-4332-96f5-37fc1fcbb5b0",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "f9a079df-21f1-4f77-aa0e-40ff24f03aca",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "60e5217d-3cd6-463d-9404-b032db1659ea",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "54963831-7018-424e-b989-833228c3c58b",
+        "name": "default"
+      },
+      "tail_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "927459c7-9987-457c-b7ea-b2529ebf04c4",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "0eb76a43-7028-4bcb-a64d-783c844f1982",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "8de87070-feb7-4fee-a4f8-cdcc41f06343",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "5a234b83-0677-41d9-9e23-e53af37a7bd4",
+        "name": "default"
+      },
+      "head_issue_id": "54963831-7018-424e-b989-833228c3c58b",
+      "tail_issue_id": "5a234b83-0677-41d9-9e23-e53af37a7bd4",
+      "id": "5734892a-b2af-4d1f-9880-5fae48494b8b",
+      "tail_id": "8de87070-feb7-4fee-a4f8-cdcc41f06343",
+      "head_id": "60e5217d-3cd6-463d-9404-b032db1659ea",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+    },
+    {
+      "head_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "c1b1dad7-6520-458a-8fcf-ebe3b4064bf6",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "8da182af-aa20-499b-b25e-bc3d3eab158b",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "4515fe57-4682-4207-8b09-a2c24fa86af0",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "3a299dc4-3c76-4fac-949a-848d9fba5868",
+        "name": "default"
+      },
+      "tail_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "3142853e-bc5b-4667-abb6-c93a63516a24",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "bd585516-65f1-40ce-b4d3-688069deb443",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "ac1fc1d7-c7e4-41a9-914e-df4a7d082cbe",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "26e06699-0ece-4f0e-af46-0a30d5be13e8",
+        "name": "default"
+      },
+      "head_issue_id": "3a299dc4-3c76-4fac-949a-848d9fba5868",
+      "tail_issue_id": "26e06699-0ece-4f0e-af46-0a30d5be13e8",
+      "id": "e55654a6-7084-443e-b1f8-72160035c876",
+      "tail_id": "ac1fc1d7-c7e4-41a9-914e-df4a7d082cbe",
+      "head_id": "4515fe57-4682-4207-8b09-a2c24fa86af0",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+    },
+    {
+      "head_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "93b944aa-42ef-453a-ac7c-351074000989",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "b618f844-65f9-46dd-94c2-13d772c2c85c",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "e8159f7f-b978-4474-9f39-e36ccb7a2226",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "8072575e-bf92-4713-9e5e-7d570f501ff9",
+        "name": "default"
+      },
+      "tail_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "4ba036e6-7d73-4203-819e-ed741aec2e57",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "971929fe-74db-492d-8e2c-a722c346a9e4",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "9925209e-77e1-4012-9228-088d041aea29",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "47107a9f-5009-4773-8631-c0b9d2dec622",
+        "name": "default"
+      },
+      "head_issue_id": "8072575e-bf92-4713-9e5e-7d570f501ff9",
+      "tail_issue_id": "47107a9f-5009-4773-8631-c0b9d2dec622",
+      "id": "f9fdec05-0ebe-4978-9381-7b9beeb6af7c",
+      "tail_id": "9925209e-77e1-4012-9228-088d041aea29",
+      "head_id": "e8159f7f-b978-4474-9f39-e36ccb7a2226",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+    },
+    {
+      "head_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "99b638d9-ee75-438f-a4b8-b7fc45adee5b",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "199f034e-01f7-4288-a3c0-78f55df71aaa",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "313cf9c4-cdf2-47e6-b1aa-fd3a59062872",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "c9ae3d4d-8f9a-475a-9e61-d2772126d112",
+        "name": "default"
+      },
+      "tail_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "bbb48f60-dc3a-41da-a368-e0d9e001ccf7",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "512b6be8-7342-48a7-bd3b-0d73029830be",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "e8159f7f-b978-4474-9f39-e36ccb7a2226",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "8072575e-bf92-4713-9e5e-7d570f501ff9",
+        "name": "default"
+      },
+      "head_issue_id": "c9ae3d4d-8f9a-475a-9e61-d2772126d112",
+      "tail_issue_id": "8072575e-bf92-4713-9e5e-7d570f501ff9",
+      "id": "87c9d826-fd81-430c-8d8f-83c1a0964fae",
+      "tail_id": "e8159f7f-b978-4474-9f39-e36ccb7a2226",
+      "head_id": "313cf9c4-cdf2-47e6-b1aa-fd3a59062872",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+    },
+    {
+      "head_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "74c80f2e-d5c6-436e-8475-4e0c0e2c4240",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "ab749aa7-bad1-4984-8d6a-f6ef38a23860",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "c5e990da-e0e2-4e07-9d08-87cee704896d",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "4dde45f7-c334-4026-9411-21704bc18106",
+        "name": "default"
+      },
+      "tail_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "975a5e12-637f-4907-af68-2aa44717b259",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "6dfa2b67-7fb7-4250-8246-df006e52a9da",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "e0755ada-2a38-41f2-a9af-7116a2c9e193",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "372b4a5b-2d67-4c76-9b49-722748a38060",
+        "name": "default"
+      },
+      "head_issue_id": "4dde45f7-c334-4026-9411-21704bc18106",
+      "tail_issue_id": "372b4a5b-2d67-4c76-9b49-722748a38060",
+      "id": "1abc1ac1-fb0d-41b0-84d3-92515bf3eb3a",
+      "tail_id": "e0755ada-2a38-41f2-a9af-7116a2c9e193",
+      "head_id": "c5e990da-e0e2-4e07-9d08-87cee704896d",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+    },
+    {
+      "head_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "db9af713-4dfb-4e94-9a07-95005e0230b7",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "532b0fb7-3c7c-41e8-8670-04e52eadf6fd",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "e0755ada-2a38-41f2-a9af-7116a2c9e193",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "372b4a5b-2d67-4c76-9b49-722748a38060",
+        "name": "default"
+      },
+      "tail_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "f2895534-02d1-4d43-bd85-431ac93b31af",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "00a26a61-ae3c-43e8-9d56-0acb37f316c1",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "e8159f7f-b978-4474-9f39-e36ccb7a2226",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "8072575e-bf92-4713-9e5e-7d570f501ff9",
+        "name": "default"
+      },
+      "head_issue_id": "372b4a5b-2d67-4c76-9b49-722748a38060",
+      "tail_issue_id": "8072575e-bf92-4713-9e5e-7d570f501ff9",
+      "id": "2386414f-5351-49da-9665-93e06abbfceb",
+      "tail_id": "e8159f7f-b978-4474-9f39-e36ccb7a2226",
+      "head_id": "e0755ada-2a38-41f2-a9af-7116a2c9e193",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+    },
+    {
+      "head_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "59e2be71-2951-4a36-978b-f91cb7416fc0",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "5ecd1053-9ba5-45b7-81cf-8436d213940b",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "df4c8842-2e39-43d6-86f5-209c0ffc3492",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "d0cd9849-72e2-41b0-9895-84a5798d0936",
+        "name": "default"
+      },
+      "tail_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "8a4a03e7-71c0-4e99-9620-12da522ac0e2",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "4489e6fa-1926-4d72-83a6-d36e1acdf3ef",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "76da3bb2-95cb-4881-9bf6-6c9d98137833",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "fdf586df-dc4a-4d56-8c31-d78cf1ecf812",
+        "name": "default"
+      },
+      "head_issue_id": "d0cd9849-72e2-41b0-9895-84a5798d0936",
+      "tail_issue_id": "fdf586df-dc4a-4d56-8c31-d78cf1ecf812",
+      "id": "b1f66efc-f80a-4540-bab8-a851e7544f8a",
+      "tail_id": "76da3bb2-95cb-4881-9bf6-6c9d98137833",
+      "head_id": "df4c8842-2e39-43d6-86f5-209c0ffc3492",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+    },
+    {
+      "head_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "d534b68c-ff47-4d6e-858b-1218ddd9385e",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "807e0b94-845d-4140-921a-f4d3957debfb",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "9925209e-77e1-4012-9228-088d041aea29",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "47107a9f-5009-4773-8631-c0b9d2dec622",
+        "name": "default"
+      },
+      "tail_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "8c4f0b8d-a947-45b8-8fe5-0825453dea6e",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "b75a6f3e-79ea-446a-adc4-370c98148b21",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "ad5da32f-f150-4b0d-b9c5-04e09f2ed8fb",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "abcac0d7-714d-4735-ae22-b59e305119f3",
+        "name": "default"
+      },
+      "head_issue_id": "47107a9f-5009-4773-8631-c0b9d2dec622",
+      "tail_issue_id": "abcac0d7-714d-4735-ae22-b59e305119f3",
+      "id": "6d7b4f88-3c17-4786-9e53-afdd053a9d06",
+      "tail_id": "ad5da32f-f150-4b0d-b9c5-04e09f2ed8fb",
+      "head_id": "9925209e-77e1-4012-9228-088d041aea29",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+    },
+    {
+      "head_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "e08aeddc-17db-4ec6-b833-85b93acdbf48",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "c4733a57-e87d-48f5-98c5-b8f571f97504",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "ad5da32f-f150-4b0d-b9c5-04e09f2ed8fb",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "abcac0d7-714d-4735-ae22-b59e305119f3",
+        "name": "default"
+      },
+      "tail_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "92328870-dc2f-4a7f-80e9-167b1e49ca6d",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "0b984acf-b33e-44aa-8613-dd7d82e00296",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "ac1fc1d7-c7e4-41a9-914e-df4a7d082cbe",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "26e06699-0ece-4f0e-af46-0a30d5be13e8",
+        "name": "default"
+      },
+      "head_issue_id": "abcac0d7-714d-4735-ae22-b59e305119f3",
+      "tail_issue_id": "26e06699-0ece-4f0e-af46-0a30d5be13e8",
+      "id": "592970f5-89c0-4e36-80b9-bce0af50eda7",
+      "tail_id": "ac1fc1d7-c7e4-41a9-914e-df4a7d082cbe",
+      "head_id": "ad5da32f-f150-4b0d-b9c5-04e09f2ed8fb",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+    },
+    {
+      "head_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "e92f23f0-3ade-4628-b05e-2cb872e70123",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "d095033c-680c-43f5-9c05-356d072b0693",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "76da3bb2-95cb-4881-9bf6-6c9d98137833",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "fdf586df-dc4a-4d56-8c31-d78cf1ecf812",
+        "name": "default"
+      },
+      "tail_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "7c6eff59-613d-48f7-9991-a4c998d29262",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "ba73b427-74fe-4ccf-bf87-cdc87c4fea51",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "4515fe57-4682-4207-8b09-a2c24fa86af0",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "3a299dc4-3c76-4fac-949a-848d9fba5868",
+        "name": "default"
+      },
+      "head_issue_id": "fdf586df-dc4a-4d56-8c31-d78cf1ecf812",
+      "tail_issue_id": "3a299dc4-3c76-4fac-949a-848d9fba5868",
+      "id": "8e22a6cb-eb3d-439b-87a6-d0481c60ce86",
+      "tail_id": "4515fe57-4682-4207-8b09-a2c24fa86af0",
+      "head_id": "76da3bb2-95cb-4881-9bf6-6c9d98137833",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+    },
+    {
+      "head_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "532804cb-c885-4dcf-90ca-1a7eb3303d05",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "c21aa023-238f-453e-913e-399afc8bbe13",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "f7c817d4-0c80-4863-b46b-923dffa9f726",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "d510395b-c342-4e55-bba9-ae95a5e994ac",
+        "name": "default"
+      },
+      "tail_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "79220fa9-5152-4cc5-8f77-a4402ee1980b",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "591f847b-a395-49a9-ba4b-812ce69cd165",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "8de87070-feb7-4fee-a4f8-cdcc41f06343",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "5a234b83-0677-41d9-9e23-e53af37a7bd4",
+        "name": "default"
+      },
+      "head_issue_id": "d510395b-c342-4e55-bba9-ae95a5e994ac",
+      "tail_issue_id": "5a234b83-0677-41d9-9e23-e53af37a7bd4",
+      "id": "31bc73a4-25ee-4ec9-b039-db7da4da64e8",
+      "tail_id": "8de87070-feb7-4fee-a4f8-cdcc41f06343",
+      "head_id": "f7c817d4-0c80-4863-b46b-923dffa9f726",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+    },
+    {
+      "head_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "f4eed4e9-4377-4078-8c1d-0c502671fa0e",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "cd58df54-ed82-49a2-8937-b95156b25a3c",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "8de87070-feb7-4fee-a4f8-cdcc41f06343",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "5a234b83-0677-41d9-9e23-e53af37a7bd4",
+        "name": "default"
+      },
+      "tail_node": {
+        "issue": {
+          "type": "Unassigned",
+          "boundary": "out",
+          "decision": null,
+          "uncertainty": null,
+          "utility": null,
+          "id": "017ec874-9313-441c-bfc9-d45dd3b407bf",
+          "project_id": "00000000-0000-0000-0000-000000000000",
+          "name": "",
+          "description": "",
+          "order": 0
+        },
+        "node_style": {
+          "id": "c3fdd725-5e7a-448e-994c-8286a0609804",
+          "node_id": "00000000-0000-0000-0000-000000000000",
+          "x_position": 0,
+          "y_position": 0
+        },
+        "id": "c5e990da-e0e2-4e07-9d08-87cee704896d",
+        "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+        "issue_id": "4dde45f7-c334-4026-9411-21704bc18106",
+        "name": "default"
+      },
+      "head_issue_id": "5a234b83-0677-41d9-9e23-e53af37a7bd4",
+      "tail_issue_id": "4dde45f7-c334-4026-9411-21704bc18106",
+      "id": "493fd51d-911d-461f-b0c4-e20da09f02aa",
+      "tail_id": "c5e990da-e0e2-4e07-9d08-87cee704896d",
+      "head_id": "8de87070-feb7-4fee-a4f8-cdcc41f06343",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+    }
+  ],
+  "discrete_probabilities": [
+    {
+      "id": "2831fcd6-9d7e-47a0-84fc-1a4ab186d3b7",
+      "outcome_id": "b8f01070-f46c-4ac6-acf3-0668845abc27",
+      "uncertainty_id": "1486f12f-b78f-4a76-8794-9f5406e89054",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.1,
+      "parent_outcome_ids": [],
+      "parent_option_ids": []
+    },
+    {
+      "id": "6498ea6c-48fd-497c-b65b-51a2b06a80e0",
+      "outcome_id": "bb46197a-4adf-4ff8-a086-7c89cd9c5ba7",
+      "uncertainty_id": "1486f12f-b78f-4a76-8794-9f5406e89054",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.9,
+      "parent_outcome_ids": [],
+      "parent_option_ids": []
+    },
+    {
+      "id": "a7fffca4-bce3-401e-b413-0660d171447e",
+      "outcome_id": "350fb777-bde9-4e48-8ffc-f5f7f411a129",
+      "uncertainty_id": "9fe5f86f-3db1-4927-ad39-ae9976876552",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.9,
+      "parent_outcome_ids": [
+        "219c2fc3-4bb8-4ddc-b011-0dbf33b0ad68"
+      ],
+      "parent_option_ids": []
+    },
+    {
+      "id": "bea2ad14-8dfd-46a4-9a85-677e4762d04a",
+      "outcome_id": "350fb777-bde9-4e48-8ffc-f5f7f411a129",
+      "uncertainty_id": "9fe5f86f-3db1-4927-ad39-ae9976876552",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.2,
+      "parent_outcome_ids": [
+        "32df7594-e067-41d5-86c4-345140344464"
+      ],
+      "parent_option_ids": []
+    },
+    {
+      "id": "2c990d22-9b48-432f-97ae-8ac8f055a72f",
+      "outcome_id": "6d3bff58-eefd-4d07-826e-e44e79624828",
+      "uncertainty_id": "9fe5f86f-3db1-4927-ad39-ae9976876552",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.1,
+      "parent_outcome_ids": [
+        "219c2fc3-4bb8-4ddc-b011-0dbf33b0ad68"
+      ],
+      "parent_option_ids": []
+    },
+    {
+      "id": "662e3205-6aab-4906-ad89-8f4ce1e19d55",
+      "outcome_id": "6d3bff58-eefd-4d07-826e-e44e79624828",
+      "uncertainty_id": "9fe5f86f-3db1-4927-ad39-ae9976876552",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.8,
+      "parent_outcome_ids": [
+        "32df7594-e067-41d5-86c4-345140344464"
+      ],
+      "parent_option_ids": []
+    },
+    {
+      "id": "df9060e5-4d9d-4407-8fd4-7adea7c88b50",
+      "outcome_id": "219c2fc3-4bb8-4ddc-b011-0dbf33b0ad68",
+      "uncertainty_id": "66e216f2-0047-4069-bda7-e0225e020f04",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.9,
+      "parent_outcome_ids": [
+        "9d894468-2065-4912-91bd-423129b6ad4c"
+      ],
+      "parent_option_ids": [
+        "07d41d61-60c2-4a5a-9302-5384e6be4d38"
+      ]
+    },
+    {
+      "id": "540c5f21-4770-4de8-98f8-7f94c58f8155",
+      "outcome_id": "219c2fc3-4bb8-4ddc-b011-0dbf33b0ad68",
+      "uncertainty_id": "66e216f2-0047-4069-bda7-e0225e020f04",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.8,
+      "parent_outcome_ids": [
+        "9d894468-2065-4912-91bd-423129b6ad4c"
+      ],
+      "parent_option_ids": [
+        "42ba344f-de4b-4176-8824-b188b37ea958"
+      ]
+    },
+    {
+      "id": "ee5ea19b-1fea-4006-b48c-89efddbab5cb",
+      "outcome_id": "32df7594-e067-41d5-86c4-345140344464",
+      "uncertainty_id": "66e216f2-0047-4069-bda7-e0225e020f04",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.1,
+      "parent_outcome_ids": [
+        "9d894468-2065-4912-91bd-423129b6ad4c"
+      ],
+      "parent_option_ids": [
+        "07d41d61-60c2-4a5a-9302-5384e6be4d38"
+      ]
+    },
+    {
+      "id": "ebfc02b0-7909-467c-a327-bcfd097aefdd",
+      "outcome_id": "219c2fc3-4bb8-4ddc-b011-0dbf33b0ad68",
+      "uncertainty_id": "66e216f2-0047-4069-bda7-e0225e020f04",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.1,
+      "parent_outcome_ids": [
+        "c8d61803-2ef6-4146-9730-5d8e73fb728b"
+      ],
+      "parent_option_ids": [
+        "42ba344f-de4b-4176-8824-b188b37ea958"
+      ]
+    },
+    {
+      "id": "372bdc17-43fd-4a2b-9495-cf917b0ce1ab",
+      "outcome_id": "32df7594-e067-41d5-86c4-345140344464",
+      "uncertainty_id": "66e216f2-0047-4069-bda7-e0225e020f04",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.9,
+      "parent_outcome_ids": [
+        "c8d61803-2ef6-4146-9730-5d8e73fb728b"
+      ],
+      "parent_option_ids": [
+        "42ba344f-de4b-4176-8824-b188b37ea958"
+      ]
+    },
+    {
+      "id": "96d0c7be-d634-443b-aa38-cfb088db9c5a",
+      "outcome_id": "32df7594-e067-41d5-86c4-345140344464",
+      "uncertainty_id": "66e216f2-0047-4069-bda7-e0225e020f04",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.2,
+      "parent_outcome_ids": [
+        "9d894468-2065-4912-91bd-423129b6ad4c"
+      ],
+      "parent_option_ids": [
+        "42ba344f-de4b-4176-8824-b188b37ea958"
+      ]
+    },
+    {
+      "id": "127fa4d4-a03e-4844-9438-f30f45a4a42a",
+      "outcome_id": "219c2fc3-4bb8-4ddc-b011-0dbf33b0ad68",
+      "uncertainty_id": "66e216f2-0047-4069-bda7-e0225e020f04",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.5,
+      "parent_outcome_ids": [
+        "c8d61803-2ef6-4146-9730-5d8e73fb728b"
+      ],
+      "parent_option_ids": [
+        "07d41d61-60c2-4a5a-9302-5384e6be4d38"
+      ]
+    },
+    {
+      "id": "f4efc720-97ef-4a03-b7cd-fb0e6fba72d3",
+      "outcome_id": "32df7594-e067-41d5-86c4-345140344464",
+      "uncertainty_id": "66e216f2-0047-4069-bda7-e0225e020f04",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.5,
+      "parent_outcome_ids": [
+        "c8d61803-2ef6-4146-9730-5d8e73fb728b"
+      ],
+      "parent_option_ids": [
+        "07d41d61-60c2-4a5a-9302-5384e6be4d38"
+      ]
+    },
+    {
+      "id": "3235b4d2-ed56-4a2a-8cf1-53d7e213d1b5",
+      "outcome_id": "f37b9eb0-b89e-47e1-96df-0af0d9697e1b",
+      "uncertainty_id": "3dd2424c-a5b7-44a7-8b69-421c9ce2fc59",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.8,
+      "parent_outcome_ids": [
+        "b8f01070-f46c-4ac6-acf3-0668845abc27"
+      ],
+      "parent_option_ids": []
+    },
+    {
+      "id": "0cbc653f-18ce-48fd-b17f-d1e61e325354",
+      "outcome_id": "f37b9eb0-b89e-47e1-96df-0af0d9697e1b",
+      "uncertainty_id": "3dd2424c-a5b7-44a7-8b69-421c9ce2fc59",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.1,
+      "parent_outcome_ids": [
+        "bb46197a-4adf-4ff8-a086-7c89cd9c5ba7"
+      ],
+      "parent_option_ids": []
+    },
+    {
+      "id": "d4889125-dccf-41c4-8950-d37121f324a5",
+      "outcome_id": "cacc684d-49c4-4c01-9177-145741a8d526",
+      "uncertainty_id": "3dd2424c-a5b7-44a7-8b69-421c9ce2fc59",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.2,
+      "parent_outcome_ids": [
+        "b8f01070-f46c-4ac6-acf3-0668845abc27"
+      ],
+      "parent_option_ids": []
+    },
+    {
+      "id": "f47bb89a-c171-437d-8b23-f3279af764f0",
+      "outcome_id": "cacc684d-49c4-4c01-9177-145741a8d526",
+      "uncertainty_id": "3dd2424c-a5b7-44a7-8b69-421c9ce2fc59",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.9,
+      "parent_outcome_ids": [
+        "bb46197a-4adf-4ff8-a086-7c89cd9c5ba7"
+      ],
+      "parent_option_ids": []
+    },
+    {
+      "id": "9b53d173-ff10-4f67-b250-25f316decb0a",
+      "outcome_id": "600a8351-6d4b-4d97-811d-a53d54a6d563",
+      "uncertainty_id": "508ff97f-9a63-4771-96d0-d4928addf513",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.1,
+      "parent_outcome_ids": [
+        "219c2fc3-4bb8-4ddc-b011-0dbf33b0ad68"
+      ],
+      "parent_option_ids": [
+        "7af9c0d3-0a87-4746-9977-84c246012d04"
+      ]
+    },
+    {
+      "id": "1687e8d2-d5cc-43b4-bab2-272676c1d0d2",
+      "outcome_id": "600a8351-6d4b-4d97-811d-a53d54a6d563",
+      "uncertainty_id": "508ff97f-9a63-4771-96d0-d4928addf513",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.2,
+      "parent_outcome_ids": [
+        "219c2fc3-4bb8-4ddc-b011-0dbf33b0ad68"
+      ],
+      "parent_option_ids": [
+        "14ed10db-24af-4b61-9c2c-4faa1ff7f1c3"
+      ]
+    },
+    {
+      "id": "7e1ed375-b580-45aa-ab6f-5b2cac8e4de0",
+      "outcome_id": "600a8351-6d4b-4d97-811d-a53d54a6d563",
+      "uncertainty_id": "508ff97f-9a63-4771-96d0-d4928addf513",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.9,
+      "parent_outcome_ids": [
+        "32df7594-e067-41d5-86c4-345140344464"
+      ],
+      "parent_option_ids": [
+        "14ed10db-24af-4b61-9c2c-4faa1ff7f1c3"
+      ]
+    },
+    {
+      "id": "13b293ca-65ab-4a8b-a432-7b9b65be541a",
+      "outcome_id": "13f0ec89-160f-44dd-9ae0-a769487a1224",
+      "uncertainty_id": "508ff97f-9a63-4771-96d0-d4928addf513",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.8,
+      "parent_outcome_ids": [
+        "219c2fc3-4bb8-4ddc-b011-0dbf33b0ad68"
+      ],
+      "parent_option_ids": [
+        "14ed10db-24af-4b61-9c2c-4faa1ff7f1c3"
+      ]
+    },
+    {
+      "id": "f2fa3b3d-0d85-4b6d-8370-85bc36365834",
+      "outcome_id": "600a8351-6d4b-4d97-811d-a53d54a6d563",
+      "uncertainty_id": "508ff97f-9a63-4771-96d0-d4928addf513",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.5,
+      "parent_outcome_ids": [
+        "32df7594-e067-41d5-86c4-345140344464"
+      ],
+      "parent_option_ids": [
+        "7af9c0d3-0a87-4746-9977-84c246012d04"
+      ]
+    },
+    {
+      "id": "58e87720-9a14-426e-8a69-a289dce7377f",
+      "outcome_id": "13f0ec89-160f-44dd-9ae0-a769487a1224",
+      "uncertainty_id": "508ff97f-9a63-4771-96d0-d4928addf513",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.5,
+      "parent_outcome_ids": [
+        "32df7594-e067-41d5-86c4-345140344464"
+      ],
+      "parent_option_ids": [
+        "7af9c0d3-0a87-4746-9977-84c246012d04"
+      ]
+    },
+    {
+      "id": "8b0b0e96-b9a8-494f-b96a-e2956f75bcaf",
+      "outcome_id": "13f0ec89-160f-44dd-9ae0-a769487a1224",
+      "uncertainty_id": "508ff97f-9a63-4771-96d0-d4928addf513",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.1,
+      "parent_outcome_ids": [
+        "32df7594-e067-41d5-86c4-345140344464"
+      ],
+      "parent_option_ids": [
+        "14ed10db-24af-4b61-9c2c-4faa1ff7f1c3"
+      ]
+    },
+    {
+      "id": "33816ef7-952f-47b1-87f4-fb9d5018cb7c",
+      "outcome_id": "13f0ec89-160f-44dd-9ae0-a769487a1224",
+      "uncertainty_id": "508ff97f-9a63-4771-96d0-d4928addf513",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.9,
+      "parent_outcome_ids": [
+        "219c2fc3-4bb8-4ddc-b011-0dbf33b0ad68"
+      ],
+      "parent_option_ids": [
+        "7af9c0d3-0a87-4746-9977-84c246012d04"
+      ]
+    },
+    {
+      "id": "bb728559-29ef-4166-bffb-12fe65ee8c6d",
+      "outcome_id": "9d894468-2065-4912-91bd-423129b6ad4c",
+      "uncertainty_id": "a2f2a48f-0024-4799-9415-3149c3eb33cc",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.5,
+      "parent_outcome_ids": [
+        "b8f01070-f46c-4ac6-acf3-0668845abc27"
+      ],
+      "parent_option_ids": [
+        "a3e9cb31-52a8-4be8-9b6f-4cb638141400"
+      ]
+    },
+    {
+      "id": "102f48a2-9f78-4d42-bdd5-280bed4e382c",
+      "outcome_id": "c8d61803-2ef6-4146-9730-5d8e73fb728b",
+      "uncertainty_id": "a2f2a48f-0024-4799-9415-3149c3eb33cc",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.5,
+      "parent_outcome_ids": [
+        "b8f01070-f46c-4ac6-acf3-0668845abc27"
+      ],
+      "parent_option_ids": [
+        "a3e9cb31-52a8-4be8-9b6f-4cb638141400"
+      ]
+    },
+    {
+      "id": "78d51dee-792f-43c3-854c-355faaebe338",
+      "outcome_id": "9d894468-2065-4912-91bd-423129b6ad4c",
+      "uncertainty_id": "a2f2a48f-0024-4799-9415-3149c3eb33cc",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.1,
+      "parent_outcome_ids": [
+        "b8f01070-f46c-4ac6-acf3-0668845abc27"
+      ],
+      "parent_option_ids": [
+        "6ae0c312-bf25-4dcd-be00-d5855da14e75"
+      ]
+    },
+    {
+      "id": "9f1c029f-ae6d-46e6-8b07-3e3c09e3dfc2",
+      "outcome_id": "9d894468-2065-4912-91bd-423129b6ad4c",
+      "uncertainty_id": "a2f2a48f-0024-4799-9415-3149c3eb33cc",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.9,
+      "parent_outcome_ids": [
+        "bb46197a-4adf-4ff8-a086-7c89cd9c5ba7"
+      ],
+      "parent_option_ids": [
+        "a3e9cb31-52a8-4be8-9b6f-4cb638141400"
+      ]
+    },
+    {
+      "id": "779c70d6-f0fb-4daa-b35f-a0164955a4f0",
+      "outcome_id": "9d894468-2065-4912-91bd-423129b6ad4c",
+      "uncertainty_id": "a2f2a48f-0024-4799-9415-3149c3eb33cc",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.8,
+      "parent_outcome_ids": [
+        "bb46197a-4adf-4ff8-a086-7c89cd9c5ba7"
+      ],
+      "parent_option_ids": [
+        "6ae0c312-bf25-4dcd-be00-d5855da14e75"
+      ]
+    },
+    {
+      "id": "0b3c9068-4c08-4388-aabf-c5d21f6b49cf",
+      "outcome_id": "c8d61803-2ef6-4146-9730-5d8e73fb728b",
+      "uncertainty_id": "a2f2a48f-0024-4799-9415-3149c3eb33cc",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.1,
+      "parent_outcome_ids": [
+        "bb46197a-4adf-4ff8-a086-7c89cd9c5ba7"
+      ],
+      "parent_option_ids": [
+        "a3e9cb31-52a8-4be8-9b6f-4cb638141400"
+      ]
+    },
+    {
+      "id": "88f8ca07-a6c2-44d2-9c37-ccecb78b41d4",
+      "outcome_id": "c8d61803-2ef6-4146-9730-5d8e73fb728b",
+      "uncertainty_id": "a2f2a48f-0024-4799-9415-3149c3eb33cc",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.9,
+      "parent_outcome_ids": [
+        "b8f01070-f46c-4ac6-acf3-0668845abc27"
+      ],
+      "parent_option_ids": [
+        "6ae0c312-bf25-4dcd-be00-d5855da14e75"
+      ]
+    },
+    {
+      "id": "1b2dec21-a327-481a-9236-ea6ba4744c47",
+      "outcome_id": "c8d61803-2ef6-4146-9730-5d8e73fb728b",
+      "uncertainty_id": "a2f2a48f-0024-4799-9415-3149c3eb33cc",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.2,
+      "parent_outcome_ids": [
+        "bb46197a-4adf-4ff8-a086-7c89cd9c5ba7"
+      ],
+      "parent_option_ids": [
+        "6ae0c312-bf25-4dcd-be00-d5855da14e75"
+      ]
+    },
+    {
+      "id": "bbc542d8-a174-4fa1-b9ef-92b5f65d38b0",
+      "outcome_id": "c4a261d7-e430-41f0-83c0-7d2c5896dcda",
+      "uncertainty_id": "c87a10a1-9f4d-499e-b280-90b97050b621",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.8,
+      "parent_outcome_ids": [
+        "c8d61803-2ef6-4146-9730-5d8e73fb728b"
+      ],
+      "parent_option_ids": []
+    },
+    {
+      "id": "41adc370-f062-47d4-be5b-9a291ce9b3ef",
+      "outcome_id": "f8a53482-2a80-492b-86cc-1b585828eec2",
+      "uncertainty_id": "c87a10a1-9f4d-499e-b280-90b97050b621",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.2,
+      "parent_outcome_ids": [
+        "c8d61803-2ef6-4146-9730-5d8e73fb728b"
+      ],
+      "parent_option_ids": []
+    },
+    {
+      "id": "9482ce1e-30bf-42df-9e37-c457142cd713",
+      "outcome_id": "f8a53482-2a80-492b-86cc-1b585828eec2",
+      "uncertainty_id": "c87a10a1-9f4d-499e-b280-90b97050b621",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.9,
+      "parent_outcome_ids": [
+        "9d894468-2065-4912-91bd-423129b6ad4c"
+      ],
+      "parent_option_ids": []
+    },
+    {
+      "id": "5c9660b4-0dda-4e5a-ab18-e2fa4654c404",
+      "outcome_id": "c4a261d7-e430-41f0-83c0-7d2c5896dcda",
+      "uncertainty_id": "c87a10a1-9f4d-499e-b280-90b97050b621",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "probability": 0.1,
+      "parent_outcome_ids": [
+        "9d894468-2065-4912-91bd-423129b6ad4c"
+      ],
+      "parent_option_ids": []
+    }
+  ],
+  "discrete_utilities": [
+    {
+      "id": "52b47b69-cfab-43c0-b5ce-48166d040eb9",
+      "value_metric_id": "288e0811-7ab6-5d24-b80c-9fa925b848a6",
+      "utility_id": "ab448cfc-5ae7-4aab-977a-18a96760387f",
+      "utility_value": 0,
+      "parent_outcome_ids": [
+        "600a8351-6d4b-4d97-811d-a53d54a6d563"
+      ],
+      "parent_option_ids": [],
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+    },
+    {
+      "id": "07908638-a2b7-4243-8ea4-dccb0fa36640",
+      "value_metric_id": "288e0811-7ab6-5d24-b80c-9fa925b848a6",
+      "utility_id": "ab448cfc-5ae7-4aab-977a-18a96760387f",
+      "utility_value": 0,
+      "parent_outcome_ids": [
+        "13f0ec89-160f-44dd-9ae0-a769487a1224"
+      ],
+      "parent_option_ids": [],
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+    },
+    {
+      "id": "7bbfc08d-4448-42c2-a3da-185c0d2957bf",
+      "value_metric_id": "288e0811-7ab6-5d24-b80c-9fa925b848a6",
+      "utility_id": "18991de9-0c4e-4c70-bc2e-c540b15056bc",
+      "utility_value": 0,
+      "parent_outcome_ids": [],
+      "parent_option_ids": [
+        "14ed10db-24af-4b61-9c2c-4faa1ff7f1c3"
+      ],
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+    },
+    {
+      "id": "5eb07f6c-f53a-474d-9711-c53aead37424",
+      "value_metric_id": "288e0811-7ab6-5d24-b80c-9fa925b848a6",
+      "utility_id": "18991de9-0c4e-4c70-bc2e-c540b15056bc",
+      "utility_value": 0,
+      "parent_outcome_ids": [],
+      "parent_option_ids": [
+        "7af9c0d3-0a87-4746-9977-84c246012d04"
+      ],
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+    },
+    {
+      "id": "586f10a2-c258-4d7f-9933-0f1215bf6d89",
+      "value_metric_id": "288e0811-7ab6-5d24-b80c-9fa925b848a6",
+      "utility_id": "a7ef87fc-f54a-4910-8563-bb0beccd433f",
+      "utility_value": 0,
+      "parent_outcome_ids": [],
+      "parent_option_ids": [
+        "a3e9cb31-52a8-4be8-9b6f-4cb638141400"
+      ],
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+    },
+    {
+      "id": "68502bf9-6cd0-4f9f-b165-fc48ebaa7b52",
+      "value_metric_id": "288e0811-7ab6-5d24-b80c-9fa925b848a6",
+      "utility_id": "a7ef87fc-f54a-4910-8563-bb0beccd433f",
+      "utility_value": 0,
+      "parent_outcome_ids": [],
+      "parent_option_ids": [
+        "6ae0c312-bf25-4dcd-be00-d5855da14e75"
+      ],
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+    },
+    {
+      "id": "2075a3e8-6cf3-4416-a6c0-115955bfe50d",
+      "value_metric_id": "288e0811-7ab6-5d24-b80c-9fa925b848a6",
+      "utility_id": "036d9c26-feae-41a1-b21e-608bc3e8d82e",
+      "utility_value": 0,
+      "parent_outcome_ids": [],
+      "parent_option_ids": [
+        "07d41d61-60c2-4a5a-9302-5384e6be4d38"
+      ],
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+    },
+    {
+      "id": "691dd6b7-489a-49b5-b5d2-97c93e6dc727",
+      "value_metric_id": "288e0811-7ab6-5d24-b80c-9fa925b848a6",
+      "utility_id": "036d9c26-feae-41a1-b21e-608bc3e8d82e",
+      "utility_value": 0,
+      "parent_outcome_ids": [],
+      "parent_option_ids": [
+        "42ba344f-de4b-4176-8824-b188b37ea958"
+      ],
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58"
+    }
+  ],
+  "restriction_tables": [
+    {
+      "created_at": "2026-12-18T20:16:13.096827Z",
+      "updated_at": "2026-12-18T20:16:13.096827Z",
+      "restriction_entries": [
+        {
+          "created_at": "2026-12-18T20:16:13.096827Z",
+          "updated_at": "2026-12-18T20:16:13.096827Z",
+          "id": "cfcf59b3-b292-47df-8ae3-47d94c6b222e",
+          "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+          "restriction_value": 1,
+          "parent_state_id": "b8f01070-f46c-4ac6-acf3-0668845abc27",
+          "is_parent_uncertainty": true,
+          "child_state_id": "9d894468-2065-4912-91bd-423129b6ad4c",
+          "is_child_uncertainty": true,
+          "restriction_table_id": "82ad18da-e7cf-418a-abe6-21028dfe0636"
+        },
+        {
+          "created_at": "2026-12-18T20:16:13.096827Z",
+          "updated_at": "2026-12-18T20:16:13.096827Z",
+          "id": "75d33e8c-e0f7-4958-85c5-87cafa383b7c",
+          "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+          "restriction_value": 1,
+          "parent_state_id": "b8f01070-f46c-4ac6-acf3-0668845abc27",
+          "is_parent_uncertainty": true,
+          "child_state_id": "c8d61803-2ef6-4146-9730-5d8e73fb728b",
+          "is_child_uncertainty": true,
+          "restriction_table_id": "82ad18da-e7cf-418a-abe6-21028dfe0636"
+        },
+        {
+          "created_at": "2026-12-18T20:16:13.096827Z",
+          "updated_at": "2026-12-18T20:16:13.096827Z",
+          "id": "4e376eb3-b52a-4d7e-9814-ba3926f68edb",
+          "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+          "restriction_value": 1,
+          "parent_state_id": "bb46197a-4adf-4ff8-a086-7c89cd9c5ba7",
+          "is_parent_uncertainty": true,
+          "child_state_id": "c8d61803-2ef6-4146-9730-5d8e73fb728b",
+          "is_child_uncertainty": true,
+          "restriction_table_id": "82ad18da-e7cf-418a-abe6-21028dfe0636"
+        },
+        {
+          "created_at": "2026-12-18T20:16:13.096827Z",
+          "updated_at": "2026-12-18T20:16:13.096827Z",
+          "id": "68e1ce32-f6a8-40e7-9b2d-ec0c072f3673",
+          "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+          "restriction_value": 1,
+          "parent_state_id": "bb46197a-4adf-4ff8-a086-7c89cd9c5ba7",
+          "is_parent_uncertainty": true,
+          "child_state_id": "9d894468-2065-4912-91bd-423129b6ad4c",
+          "is_child_uncertainty": true,
+          "restriction_table_id": "82ad18da-e7cf-418a-abe6-21028dfe0636"
+        }
+      ],
+      "id": "82ad18da-e7cf-418a-abe6-21028dfe0636",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "edge_id": "592970f5-89c0-4e36-80b9-bce0af50eda7",
+      "name": ""
+    },
+    {
+      "created_at": "2026-12-18T20:16:13.096826Z",
+      "updated_at": "2026-12-18T20:16:13.096826Z",
+      "restriction_entries": [
+        {
+          "created_at": "2026-12-18T20:16:13.096826Z",
+          "updated_at": "2026-12-18T20:16:13.096826Z",
+          "id": "07a2bd5f-6778-4bf4-9908-09a2aa252c28",
+          "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+          "restriction_value": 1,
+          "parent_state_id": "219c2fc3-4bb8-4ddc-b011-0dbf33b0ad68",
+          "is_parent_uncertainty": true,
+          "child_state_id": "350fb777-bde9-4e48-8ffc-f5f7f411a129",
+          "is_child_uncertainty": true,
+          "restriction_table_id": "c16ee80c-b8c6-4887-8f21-23ef63446683"
+        },
+        {
+          "created_at": "2026-12-18T20:16:13.096826Z",
+          "updated_at": "2026-12-18T20:16:13.096826Z",
+          "id": "81c07ede-2234-47c0-84d7-1dff308d282f",
+          "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+          "restriction_value": 1,
+          "parent_state_id": "32df7594-e067-41d5-86c4-345140344464",
+          "is_parent_uncertainty": true,
+          "child_state_id": "6d3bff58-eefd-4d07-826e-e44e79624828",
+          "is_child_uncertainty": true,
+          "restriction_table_id": "c16ee80c-b8c6-4887-8f21-23ef63446683"
+        },
+        {
+          "created_at": "2026-12-18T20:16:13.096826Z",
+          "updated_at": "2026-12-18T20:16:13.096826Z",
+          "id": "a2a97f50-f98a-4f03-9fc7-49c31f062712",
+          "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+          "restriction_value": 1,
+          "parent_state_id": "32df7594-e067-41d5-86c4-345140344464",
+          "is_parent_uncertainty": true,
+          "child_state_id": "350fb777-bde9-4e48-8ffc-f5f7f411a129",
+          "is_child_uncertainty": true,
+          "restriction_table_id": "c16ee80c-b8c6-4887-8f21-23ef63446683"
+        },
+        {
+          "created_at": "2026-12-18T20:16:13.096826Z",
+          "updated_at": "2026-12-18T20:16:13.096826Z",
+          "id": "ad388629-267b-44da-9ffd-b51cd6dfe84f",
+          "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+          "restriction_value": 1,
+          "parent_state_id": "219c2fc3-4bb8-4ddc-b011-0dbf33b0ad68",
+          "is_parent_uncertainty": true,
+          "child_state_id": "6d3bff58-eefd-4d07-826e-e44e79624828",
+          "is_child_uncertainty": true,
+          "restriction_table_id": "c16ee80c-b8c6-4887-8f21-23ef63446683"
+        }
+      ],
+      "id": "c16ee80c-b8c6-4887-8f21-23ef63446683",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "edge_id": "1abc1ac1-fb0d-41b0-84d3-92515bf3eb3a",
+      "name": ""
+    },
+    {
+      "created_at": "2026-12-18T20:16:13.096827Z",
+      "updated_at": "2026-12-18T20:16:13.096828Z",
+      "restriction_entries": [
+        {
+          "created_at": "2026-12-18T20:16:13.096827Z",
+          "updated_at": "2026-12-18T20:16:13.096827Z",
+          "id": "90d5b626-b67b-47d4-a1d7-19a8efc0e880",
+          "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+          "restriction_value": 1,
+          "parent_state_id": "6ae0c312-bf25-4dcd-be00-d5855da14e75",
+          "is_parent_uncertainty": false,
+          "child_state_id": "9d894468-2065-4912-91bd-423129b6ad4c",
+          "is_child_uncertainty": true,
+          "restriction_table_id": "618eb297-f001-407a-8921-41ea36b8ba25"
+        },
+        {
+          "created_at": "2026-12-18T20:16:13.096827Z",
+          "updated_at": "2026-12-18T20:16:13.096827Z",
+          "id": "300d6ff7-9183-4097-9699-209f545173b6",
+          "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+          "restriction_value": 1,
+          "parent_state_id": "6ae0c312-bf25-4dcd-be00-d5855da14e75",
+          "is_parent_uncertainty": false,
+          "child_state_id": "c8d61803-2ef6-4146-9730-5d8e73fb728b",
+          "is_child_uncertainty": true,
+          "restriction_table_id": "618eb297-f001-407a-8921-41ea36b8ba25"
+        },
+        {
+          "created_at": "2026-12-18T20:16:13.096827Z",
+          "updated_at": "2026-12-18T20:16:13.096827Z",
+          "id": "8ff627f5-1d8e-438b-af2c-987df57c1ffa",
+          "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+          "restriction_value": 1,
+          "parent_state_id": "a3e9cb31-52a8-4be8-9b6f-4cb638141400",
+          "is_parent_uncertainty": false,
+          "child_state_id": "c8d61803-2ef6-4146-9730-5d8e73fb728b",
+          "is_child_uncertainty": true,
+          "restriction_table_id": "618eb297-f001-407a-8921-41ea36b8ba25"
+        },
+        {
+          "created_at": "2026-12-18T20:16:13.096827Z",
+          "updated_at": "2026-12-18T20:16:13.096827Z",
+          "id": "048ee635-f9d6-4979-a357-d4a76592b6e1",
+          "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+          "restriction_value": 1,
+          "parent_state_id": "a3e9cb31-52a8-4be8-9b6f-4cb638141400",
+          "is_parent_uncertainty": false,
+          "child_state_id": "9d894468-2065-4912-91bd-423129b6ad4c",
+          "is_child_uncertainty": true,
+          "restriction_table_id": "618eb297-f001-407a-8921-41ea36b8ba25"
+        }
+      ],
+      "id": "618eb297-f001-407a-8921-41ea36b8ba25",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "edge_id": "9514d94f-654c-4de1-895a-2bf1ff6df3be",
+      "name": ""
+    },
+    {
+      "created_at": "2026-12-18T20:16:13.096827Z",
+      "updated_at": "2026-12-18T20:16:13.096827Z",
+      "restriction_entries": [
+        {
+          "created_at": "2026-12-18T20:16:13.096827Z",
+          "updated_at": "2026-12-18T20:16:13.096827Z",
+          "id": "2946912d-6033-4a19-b936-0d4f29b82a5b",
+          "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+          "restriction_value": 1,
+          "parent_state_id": "bb46197a-4adf-4ff8-a086-7c89cd9c5ba7",
+          "is_parent_uncertainty": true,
+          "child_state_id": "cacc684d-49c4-4c01-9177-145741a8d526",
+          "is_child_uncertainty": true,
+          "restriction_table_id": "9beaea55-1f84-4e00-9ef3-51eaa58c1674"
+        },
+        {
+          "created_at": "2026-12-18T20:16:13.096827Z",
+          "updated_at": "2026-12-18T20:16:13.096827Z",
+          "id": "6319df50-55e7-4b99-a54b-4ab24a00c490",
+          "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+          "restriction_value": 1,
+          "parent_state_id": "b8f01070-f46c-4ac6-acf3-0668845abc27",
+          "is_parent_uncertainty": true,
+          "child_state_id": "f37b9eb0-b89e-47e1-96df-0af0d9697e1b",
+          "is_child_uncertainty": true,
+          "restriction_table_id": "9beaea55-1f84-4e00-9ef3-51eaa58c1674"
+        },
+        {
+          "created_at": "2026-12-18T20:16:13.096826Z",
+          "updated_at": "2026-12-18T20:16:13.096826Z",
+          "id": "b6674cf3-fb37-42ce-8805-59eca9e5b66f",
+          "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+          "restriction_value": 1,
+          "parent_state_id": "bb46197a-4adf-4ff8-a086-7c89cd9c5ba7",
+          "is_parent_uncertainty": true,
+          "child_state_id": "f37b9eb0-b89e-47e1-96df-0af0d9697e1b",
+          "is_child_uncertainty": true,
+          "restriction_table_id": "9beaea55-1f84-4e00-9ef3-51eaa58c1674"
+        },
+        {
+          "created_at": "2026-12-18T20:16:13.096827Z",
+          "updated_at": "2026-12-18T20:16:13.096827Z",
+          "id": "faed92c0-adce-4374-b558-ceec1edf366b",
+          "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+          "restriction_value": 1,
+          "parent_state_id": "b8f01070-f46c-4ac6-acf3-0668845abc27",
+          "is_parent_uncertainty": true,
+          "child_state_id": "cacc684d-49c4-4c01-9177-145741a8d526",
+          "is_child_uncertainty": true,
+          "restriction_table_id": "9beaea55-1f84-4e00-9ef3-51eaa58c1674"
+        }
+      ],
+      "id": "9beaea55-1f84-4e00-9ef3-51eaa58c1674",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "edge_id": "e55654a6-7084-443e-b1f8-72160035c876",
+      "name": ""
+    },
+    {
+      "created_at": "2026-12-18T20:16:13.096828Z",
+      "updated_at": "2026-12-18T20:16:13.096828Z",
+      "restriction_entries": [
+        {
+          "created_at": "2026-12-18T20:16:13.096828Z",
+          "updated_at": "2026-12-18T20:16:13.096828Z",
+          "id": "83008747-9e8a-4ff7-9a64-01b7314a84b4",
+          "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+          "restriction_value": 1,
+          "parent_state_id": "f37b9eb0-b89e-47e1-96df-0af0d9697e1b",
+          "is_parent_uncertainty": true,
+          "child_state_id": "6ae0c312-bf25-4dcd-be00-d5855da14e75",
+          "is_child_uncertainty": false,
+          "restriction_table_id": "8d34890e-a54d-4879-bb54-b69fdb2c5a8e"
+        },
+        {
+          "created_at": "2026-12-18T20:16:13.096828Z",
+          "updated_at": "2026-12-18T20:16:13.096828Z",
+          "id": "0f5fd782-ba55-4a1a-992e-078c290aa234",
+          "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+          "restriction_value": 1,
+          "parent_state_id": "cacc684d-49c4-4c01-9177-145741a8d526",
+          "is_parent_uncertainty": true,
+          "child_state_id": "6ae0c312-bf25-4dcd-be00-d5855da14e75",
+          "is_child_uncertainty": false,
+          "restriction_table_id": "8d34890e-a54d-4879-bb54-b69fdb2c5a8e"
+        },
+        {
+          "created_at": "2026-12-18T20:16:13.096828Z",
+          "updated_at": "2026-12-18T20:16:13.096828Z",
+          "id": "baf72e16-ebd9-42d1-a84a-0f9e0fc6e305",
+          "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+          "restriction_value": 1,
+          "parent_state_id": "cacc684d-49c4-4c01-9177-145741a8d526",
+          "is_parent_uncertainty": true,
+          "child_state_id": "a3e9cb31-52a8-4be8-9b6f-4cb638141400",
+          "is_child_uncertainty": false,
+          "restriction_table_id": "8d34890e-a54d-4879-bb54-b69fdb2c5a8e"
+        },
+        {
+          "created_at": "2026-12-18T20:16:13.096828Z",
+          "updated_at": "2026-12-18T20:16:13.096828Z",
+          "id": "212af4e7-4a45-4a3c-a2af-5a70528808c1",
+          "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+          "restriction_value": 1,
+          "parent_state_id": "f37b9eb0-b89e-47e1-96df-0af0d9697e1b",
+          "is_parent_uncertainty": true,
+          "child_state_id": "a3e9cb31-52a8-4be8-9b6f-4cb638141400",
+          "is_child_uncertainty": false,
+          "restriction_table_id": "8d34890e-a54d-4879-bb54-b69fdb2c5a8e"
+        }
+      ],
+      "id": "8d34890e-a54d-4879-bb54-b69fdb2c5a8e",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "edge_id": "8e22a6cb-eb3d-439b-87a6-d0481c60ce86",
+      "name": ""
+    },
+    {
+      "created_at": "2026-12-18T20:16:13.096826Z",
+      "updated_at": "2026-12-18T20:16:13.096826Z",
+      "restriction_entries": [
+        {
+          "created_at": "2026-12-18T20:16:13.096825Z",
+          "updated_at": "2026-12-18T20:16:13.096825Z",
+          "id": "c50b68ad-b80b-4776-823c-8cf71c306540",
+          "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+          "restriction_value": 1,
+          "parent_state_id": "c4a261d7-e430-41f0-83c0-7d2c5896dcda",
+          "is_parent_uncertainty": true,
+          "child_state_id": "42ba344f-de4b-4176-8824-b188b37ea958",
+          "is_child_uncertainty": false,
+          "restriction_table_id": "8e5adba1-bc2c-4f9f-a9fd-df2db63ffd4a"
+        },
+        {
+          "created_at": "2026-12-18T20:16:13.096825Z",
+          "updated_at": "2026-12-18T20:16:13.096825Z",
+          "id": "2133b012-bb2f-47d2-909b-b55010cddc11",
+          "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+          "restriction_value": 1,
+          "parent_state_id": "c4a261d7-e430-41f0-83c0-7d2c5896dcda",
+          "is_parent_uncertainty": true,
+          "child_state_id": "07d41d61-60c2-4a5a-9302-5384e6be4d38",
+          "is_child_uncertainty": false,
+          "restriction_table_id": "8e5adba1-bc2c-4f9f-a9fd-df2db63ffd4a"
+        },
+        {
+          "created_at": "2026-12-18T20:16:13.096825Z",
+          "updated_at": "2026-12-18T20:16:13.096825Z",
+          "id": "0e4a23bc-3ebe-46ac-908d-c4e530807f6c",
+          "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+          "restriction_value": 1,
+          "parent_state_id": "f8a53482-2a80-492b-86cc-1b585828eec2",
+          "is_parent_uncertainty": true,
+          "child_state_id": "42ba344f-de4b-4176-8824-b188b37ea958",
+          "is_child_uncertainty": false,
+          "restriction_table_id": "8e5adba1-bc2c-4f9f-a9fd-df2db63ffd4a"
+        },
+        {
+          "created_at": "2026-12-18T20:16:13.096825Z",
+          "updated_at": "2026-12-18T20:16:13.096825Z",
+          "id": "0042befd-02fb-4279-9aba-f99adef8192a",
+          "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+          "restriction_value": 1,
+          "parent_state_id": "f8a53482-2a80-492b-86cc-1b585828eec2",
+          "is_parent_uncertainty": true,
+          "child_state_id": "07d41d61-60c2-4a5a-9302-5384e6be4d38",
+          "is_child_uncertainty": false,
+          "restriction_table_id": "8e5adba1-bc2c-4f9f-a9fd-df2db63ffd4a"
+        }
+      ],
+      "id": "8e5adba1-bc2c-4f9f-a9fd-df2db63ffd4a",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "edge_id": "f9fdec05-0ebe-4978-9381-7b9beeb6af7c",
+      "name": ""
+    }
+  ],
+  "policy_table": [
+    {
+      "decision_id": "8072575e-bf92-4713-9e5e-7d570f501ff9",
+      "parent_option_ids": [],
+      "parent_outcome_ids": [
+        "c4a261d7-e430-41f0-83c0-7d2c5896dcda"
+      ],
+      "option_id": "07d41d61-60c2-4a5a-9302-5384e6be4d38",
+      "value": 1
+    },
+    {
+      "decision_id": "8072575e-bf92-4713-9e5e-7d570f501ff9",
+      "parent_option_ids": [],
+      "parent_outcome_ids": [
+        "c4a261d7-e430-41f0-83c0-7d2c5896dcda"
+      ],
+      "option_id": "42ba344f-de4b-4176-8824-b188b37ea958",
+      "value": 0
+    },
+    {
+      "decision_id": "8072575e-bf92-4713-9e5e-7d570f501ff9",
+      "parent_option_ids": [],
+      "parent_outcome_ids": [
+        "f8a53482-2a80-492b-86cc-1b585828eec2"
+      ],
+      "option_id": "07d41d61-60c2-4a5a-9302-5384e6be4d38",
+      "value": 0
+    },
+    {
+      "decision_id": "8072575e-bf92-4713-9e5e-7d570f501ff9",
+      "parent_option_ids": [],
+      "parent_outcome_ids": [
+        "f8a53482-2a80-492b-86cc-1b585828eec2"
+      ],
+      "option_id": "42ba344f-de4b-4176-8824-b188b37ea958",
+      "value": 1
+    },
+    {
+      "decision_id": "fdf586df-dc4a-4d56-8c31-d78cf1ecf812",
+      "parent_option_ids": [],
+      "parent_outcome_ids": [
+        "cacc684d-49c4-4c01-9177-145741a8d526"
+      ],
+      "option_id": "6ae0c312-bf25-4dcd-be00-d5855da14e75",
+      "value": 1
+    },
+    {
+      "decision_id": "fdf586df-dc4a-4d56-8c31-d78cf1ecf812",
+      "parent_option_ids": [],
+      "parent_outcome_ids": [
+        "cacc684d-49c4-4c01-9177-145741a8d526"
+      ],
+      "option_id": "a3e9cb31-52a8-4be8-9b6f-4cb638141400",
+      "value": 0
+    },
+    {
+      "decision_id": "fdf586df-dc4a-4d56-8c31-d78cf1ecf812",
+      "parent_option_ids": [],
+      "parent_outcome_ids": [
+        "f37b9eb0-b89e-47e1-96df-0af0d9697e1b"
+      ],
+      "option_id": "6ae0c312-bf25-4dcd-be00-d5855da14e75",
+      "value": 1
+    },
+    {
+      "decision_id": "fdf586df-dc4a-4d56-8c31-d78cf1ecf812",
+      "parent_option_ids": [],
+      "parent_outcome_ids": [
+        "f37b9eb0-b89e-47e1-96df-0af0d9697e1b"
+      ],
+      "option_id": "a3e9cb31-52a8-4be8-9b6f-4cb638141400",
+      "value": 0
+    },
+    {
+      "decision_id": "5a234b83-0677-41d9-9e23-e53af37a7bd4",
+      "parent_option_ids": [],
+      "parent_outcome_ids": [
+        "350fb777-bde9-4e48-8ffc-f5f7f411a129"
+      ],
+      "option_id": "14ed10db-24af-4b61-9c2c-4faa1ff7f1c3",
+      "value": 1
+    },
+    {
+      "decision_id": "5a234b83-0677-41d9-9e23-e53af37a7bd4",
+      "parent_option_ids": [],
+      "parent_outcome_ids": [
+        "350fb777-bde9-4e48-8ffc-f5f7f411a129"
+      ],
+      "option_id": "7af9c0d3-0a87-4746-9977-84c246012d04",
+      "value": 0
+    },
+    {
+      "decision_id": "5a234b83-0677-41d9-9e23-e53af37a7bd4",
+      "parent_option_ids": [],
+      "parent_outcome_ids": [
+        "6d3bff58-eefd-4d07-826e-e44e79624828"
+      ],
+      "option_id": "14ed10db-24af-4b61-9c2c-4faa1ff7f1c3",
+      "value": 0
+    },
+    {
+      "decision_id": "5a234b83-0677-41d9-9e23-e53af37a7bd4",
+      "parent_option_ids": [],
+      "parent_outcome_ids": [
+        "6d3bff58-eefd-4d07-826e-e44e79624828"
+      ],
+      "option_id": "7af9c0d3-0a87-4746-9977-84c246012d04",
+      "value": 1
+    }
+  ],
+  "strategies": [],
+  "board_nodes": [],
+  "board_sheets": [
+    {
+      "id": "e49085df-053c-4109-ab3c-8c9b9492fe4d",
+      "project_id": "fa1807e7-f890-4e36-98fe-2cbc54eadf58",
+      "name": "Default Board Sheet"
+    }
+  ],
+  "stakeholder_matrix_entries": []
+}

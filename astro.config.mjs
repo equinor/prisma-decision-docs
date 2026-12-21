@@ -82,6 +82,15 @@ export default defineConfig({
 						icon: 'warning',
 						items: [{ autogenerate: { directory: 'troubleshooting' } }],
 					},
+					{
+						label: 'Examples',
+						link: '/examples/',
+						icon: 'pencil',
+						items: [
+							{ autogenerate: { directory: 'examples' } },
+							{ slug: 'examples/resources' },
+						],
+					},
 				]),
 			],
 		}),
